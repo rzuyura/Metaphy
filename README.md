@@ -1,11 +1,17 @@
-# MetaphyDev Official Site
+# UnRenatx Studio Website
 
-Static studio landing page and portfolio for **MetaphyDev**, the original-game development brand directed by **UnRenatx**.
+Public studio website for the independent game-development brand **UnRenatx**.
+
+## Brand hierarchy
+- **UnRenatx** — studio brand.
+- **Metaphy** — original-game brand used for original game projects such as MetaphyProject and MetaphyDungeon.
+- **MZ** — author credit for the original creative work.
+- Creator profile and linked public channels: https://linktr.ee/miyurairza
 
 ## Pages
 - `index.html` — studio landing page and business profile verification meta tag
-- `games.html` — original game overview
-- `portfolio.html` — selected work, capabilities, and director profile
+- `games.html` — Metaphy original games overview
+- `portfolio.html` — game portfolio, brand hierarchy, author profile and creator links
 - `status.html` — development status, QA records, and public score policy
 - `changelog.html` — studio and game version history
 - `games/metaphyproject.html` — MetaphyProject profile
@@ -14,11 +20,11 @@ Static studio landing page and portfolio for **MetaphyDev**, the original-game d
 ## Assets
 - `assets/css/site.css` — responsive visual system and layouts
 - `assets/js/site.js` — mobile navigation and dynamic copyright year
-- `assets/metaphy-mark.svg` — vector brand mark
+- `assets/metaphy-mark.svg` — UnRenatx studio monogram
 
 ## Deployment
 - Cloudflare Pages project: `metaphy`
-- Intended public URL: https://metaphy.pages.dev/
+- Public URL: https://metaphy.pages.dev/
 - Static HTML/CSS/JS. No framework or build step required.
 - Source branch: `openai-business-profile-verification`
 
