@@ -1,5 +1,26 @@
-# Metaphy
+# MetaphyDev Official Site
 
-Official website source for Metaphy.
+Static studio landing page and portfolio for **MetaphyDev**, the original-game development brand directed by **UnRenatx**.
 
-This repository hosts a lightweight static landing page. The website is maintained in the `openai-business-profile-verification` branch.
+## Pages
+- `index.html` — studio landing page and business profile verification meta tag
+- `games.html` — original game overview
+- `portfolio.html` — selected work, capabilities, and director profile
+- `status.html` — development status, QA records, and public score policy
+- `changelog.html` — studio and game version history
+- `games/metaphyproject.html` — MetaphyProject profile
+- `games/metaphydungeon.html` — MetaphyDungeon profile
+
+## Assets
+- `assets/css/site.css` — responsive visual system and layouts
+- `assets/js/site.js` — mobile navigation and dynamic copyright year
+- `assets/metaphy-mark.svg` — vector brand mark
+
+## Deployment
+- Cloudflare Pages project: `metaphy`
+- Intended public URL: https://metaphy.pages.dev/
+- Static HTML/CSS/JS. No framework or build step required.
+- Source branch: `openai-business-profile-verification`
+
+## Accuracy notes
+Internal QA checkpoints are not public review scores. MetaphyProject's CP-006 record is shown as 36/36 checks passed, while CP-007 remains in progress. Public review scores, release dates, storefront links, and commercial availability are not claimed until confirmed. MetaphyDungeon's numbered public build history and public QA record are not yet published.
