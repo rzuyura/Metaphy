@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://metaphy.pages.dev/sitemap.xml
