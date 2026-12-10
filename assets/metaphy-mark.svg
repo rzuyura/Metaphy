@@ -1,1 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="16" fill="#17151f"/><path d="M14 48V15h9l9 15 9-15h9v33h-9V29l-9 14-9-14v19z" fill="#eeeaf7"/><circle cx="49" cy="15" r="5" fill="#d2f36b"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="UnRenatx studio mark">
+  <rect width="64" height="64" rx="16" fill="#17151f"/>
+  <path d="M12 14v20.5C12 43.3 18.5 50 28 50s16-6.7 16-15.5V14" fill="none" stroke="#eeeaf7" stroke-width="6" stroke-linecap="square"/>
+  <path d="M34 50V14h10.5C52 14 56 18.1 56 25s-4.2 11-11.5 11H34m9 0 13 14" fill="none" stroke="#d2f36b" stroke-width="5" stroke-linecap="square" stroke-linejoin="miter"/>
+</svg>
