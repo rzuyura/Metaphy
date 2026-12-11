@@ -48,7 +48,7 @@ Public studio website for **UnRenatx**, the independent studio identity behind o
 The shared experience layer is available on all 12 public routes:
 
 - Appearance: `System` (default), `Light` and `Dark`.
-- Languages: English, Simplified Chinese, Spanish, Hindi, French, Arabic, Brazilian Portuguese, Japanese and Indonesian.
+- Languages: English, Simplified Chinese, Spanish, German, French, Arabic, Brazilian Portuguese, Japanese, Indonesian, Russian, Thai and Vietnamese.
 - Rendering preference: `Standard`, `Medium`, `High` and `Low-Remix`.
 - Preferences are stored locally in the browser under `unrenatx.experience-preferences.v1`. No account or server-side profile is used.
 - `System` follows the operating system's color-scheme preference. Locale defaults to a supported browser language, with English as fallback.
