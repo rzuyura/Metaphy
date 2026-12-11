@@ -1710,7 +1710,8 @@
         "pt-BR": "舞台設定、雰囲気、キャラクターの役割、物語の方向性。",
         "ja": "Мир, атмосфера, роли персонажей и направление повествования.",
         "ru": "ฉาก บรรยากาศ บทบาทตัวละคร และทิศทางการเล่าเรื่อง",
-        "th": "Bối cảnh, bầu không khí, vai trò nhân vật và định hướng tự sự."
+        "th": "Bối cảnh, bầu không khí, vai trò nhân vật và định hướng tự sự.",
+        "vi": "Bối cảnh, bầu không khí, vai trò nhân vật và định hướng tự sự."
     },
     "Playable prototypes, modular architecture and iterative validation.": {
         "id": "Prototipe yang dapat dimainkan, arsitektur modular, dan validasi iteratif.",
@@ -1722,7 +1723,8 @@
         "pt-BR": "プレイ可能なプロトタイプ、モジュール型アーキテクチャ、反復的な検証。",
         "ja": "Играбельные прототипы, модульная архитектура и итеративная проверка.",
         "ru": "ต้นแบบที่เล่นได้ สถาปัตยกรรมแบบโมดูลาร์ และการตรวจสอบแบบวนซ้ำ",
-        "th": "Bản mẫu có thể chơi, kiến trúc mô-đun và xác minh theo từng vòng lặp."
+        "th": "Bản mẫu có thể chơi, kiến trúc mô-đun và xác minh theo từng vòng lặp.",
+        "vi": "Bản mẫu có thể chơi, kiến trúc mô-đun và xác minh theo từng vòng lặp."
     },
     "Asset workflows, versioning, editor tooling and traceable decisions.": {
         "id": "Alur kerja aset, pengelolaan versi, perkakas editor, dan keputusan yang dapat ditelusuri.",
@@ -1734,7 +1736,8 @@
         "pt-BR": "アセットのワークフロー、バージョン管理、エディターツール、追跡可能な意思決定。",
         "ja": "Процессы работы с ресурсами, версии, инструменты редакторов и отслеживаемые решения.",
         "ru": "เวิร์กโฟลว์สินทรัพย์ การจัดการเวอร์ชัน เครื่องมือเอดิเตอร์ และการตัดสินใจที่ตรวจสอบย้อนกลับได้",
-        "th": "Quy trình tài nguyên, quản lý phiên bản, công cụ biên tập và các quyết định có thể truy vết."
+        "th": "Quy trình tài nguyên, quản lý phiên bản, công cụ biên tập và các quyết định có thể truy vết.",
+        "vi": "Quy trình tài nguyên, quản lý phiên bản, công cụ biên tập và các quyết định có thể truy vết."
     },
     "Lightweight creative-tool concepts and prototypes under ASTProject.": {
         "id": "Konsep dan prototipe alat kreatif ringan di bawah ASTProject.",
@@ -1746,7 +1749,8 @@
         "pt-BR": "ASTProjectに属する軽量クリエイティブツールの構想とプロトタイプ。",
         "ja": "Концепции и прототипы лёгких творческих инструментов в рамках ASTProject.",
         "ru": "แนวคิดและต้นแบบเครื่องมือสร้างสรรค์น้ำหนักเบาภายใต้ ASTProject",
-        "th": "Ý tưởng và bản mẫu công cụ sáng tạo nhẹ thuộc ASTProject."
+        "th": "Ý tưởng và bản mẫu công cụ sáng tạo nhẹ thuộc ASTProject.",
+        "vi": "Ý tưởng và bản mẫu công cụ sáng tạo nhẹ thuộc ASTProject."
     },
     "Large worlds are built through small, traceable decisions. The process favours a clear brief, a working implementation, and evidence before declaring a milestone complete.": {
         "id": "Dunia yang luas dibangun melalui keputusan kecil yang dapat ditelusuri. Prosesnya mengutamakan brief yang jelas, implementasi yang berfungsi, dan bukti sebelum menyatakan sebuah milestone selesai.",
@@ -1758,7 +1762,8 @@
         "pt-BR": "大きな世界は、小さく追跡可能な意思決定の積み重ねで作られます。明確な要件、動作する実装、そしてマイルストーン完了を宣言する前の証拠を重視します。",
         "ja": "Большие миры создаются через небольшие отслеживаемые решения. Процесс опирается на чёткое задание, работающую реализацию и доказательства, прежде чем объявлять этап завершённым.",
         "ru": "โลกขนาดใหญ่สร้างขึ้นจากการตัดสินใจเล็ก ๆ ที่ตรวจสอบย้อนกลับได้ กระบวนการให้ความสำคัญกับบรีฟที่ชัดเจน การพัฒนาที่ใช้งานได้ และหลักฐานก่อนประกาศว่าแต่ละหมุดหมายเสร็จสมบูรณ์",
-        "th": "Những thế giới lớn được xây dựng từ các quyết định nhỏ có thể truy vết. Quy trình ưu tiên bản mô tả rõ ràng, phần triển khai hoạt động và bằng chứng trước khi tuyên bố hoàn thành một cột mốc."
+        "th": "Những thế giới lớn được xây dựng từ các quyết định nhỏ có thể truy vết. Quy trình ưu tiên bản mô tả rõ ràng, phần triển khai hoạt động và bằng chứng trước khi tuyên bố hoàn thành một cột mốc.",
+        "vi": "Những thế giới lớn được xây dựng từ các quyết định nhỏ có thể truy vết. Quy trình ưu tiên bản mô tả rõ ràng, phần triển khai hoạt động và bằng chứng trước khi tuyên bố hoàn thành một cột mốc."
     },
     "Clarify the purpose, constraints and system boundaries.": {
         "id": "Perjelas tujuan, batasan, dan batas sistem.",
@@ -1770,7 +1775,8 @@
         "pt-BR": "目的、制約、システムの境界を明確にします。",
         "ja": "Уточнить цель, ограничения и границы системы.",
         "ru": "ทำให้วัตถุประสงค์ ข้อจำกัด และขอบเขตของระบบชัดเจน",
-        "th": "Làm rõ mục đích, các ràng buộc và ranh giới hệ thống."
+        "th": "Làm rõ mục đích, các ràng buộc và ranh giới hệ thống.",
+        "vi": "Làm rõ mục đích, các ràng buộc và ranh giới hệ thống."
     },
     "Create a working slice and iterate in focused steps.": {
         "id": "Buat bagian kerja yang berfungsi dan lakukan iterasi secara terfokus.",
@@ -1782,7 +1788,8 @@
         "pt-BR": "動作する小さな実装を作り、焦点を絞った段階で反復します。",
         "ja": "Создать рабочий фрагмент и последовательно улучшать его целенаправленными итерациями.",
         "ru": "สร้างส่วนงานที่ใช้งานได้และปรับปรุงซ้ำเป็นขั้นตอนอย่างมีเป้าหมาย",
-        "th": "Tạo một phần chức năng và cải tiến theo các bước tập trung."
+        "th": "Tạo một phần chức năng và cải tiến theo các bước tập trung.",
+        "vi": "Tạo một phần chức năng và cải tiến theo các bước tập trung."
     },
     "Record what was tested and keep plans separate from evidence.": {
         "id": "Catat apa yang telah diuji dan pisahkan rencana dari bukti.",
@@ -1794,7 +1801,8 @@
         "pt-BR": "何をテストしたかを記録し、計画と証拠を分けて管理します。",
         "ja": "Фиксировать результаты тестирования и отделять планы от доказательств.",
         "ru": "บันทึกสิ่งที่ทดสอบแล้วและแยกแผนออกจากหลักฐาน",
-        "th": "Ghi lại những gì đã kiểm thử và tách kế hoạch khỏi bằng chứng."
+        "th": "Ghi lại những gì đã kiểm thử và tách kế hoạch khỏi bằng chứng.",
+        "vi": "Ghi lại những gì đã kiểm thử và tách kế hoạch khỏi bằng chứng."
     },
     "Studio, original-game brand and author credit are intentionally distinct. ASTProject is a separate UnRenatx software family, not a Metaphy product.": {
         "id": "Identitas studio, merek game orisinal, dan kredit penulis sengaja dibedakan. ASTProject adalah keluarga perangkat lunak UnRenatx yang terpisah, bukan produk Metaphy.",
@@ -1806,7 +1814,8 @@
         "pt-BR": "スタジオのアイデンティティ、オリジナルゲームブランド、作者クレジットは意図的に区別しています。ASTProjectはUnRenatxの独立したソフトウェアシリーズであり、Metaphyの製品ではありません。",
         "ja": "Идентичность студии, бренд оригинальных игр и авторский кредит намеренно разделены. ASTProject — отдельное семейство программ UnRenatx, а не продукт Metaphy.",
         "ru": "เราแยกอัตลักษณ์สตูดิโอ แบรนด์เกมต้นฉบับ และเครดิตผู้สร้างออกจากกันอย่างชัดเจน ASTProject เป็นกลุ่มซอฟต์แวร์แยกต่างหากของ UnRenatx ไม่ใช่ผลิตภัณฑ์ Metaphy",
-        "th": "Bản sắc studio, thương hiệu trò chơi nguyên bản và ghi nhận tác giả được phân biệt rõ ràng. ASTProject là nhóm phần mềm riêng của UnRenatx, không phải sản phẩm Metaphy."
+        "th": "Bản sắc studio, thương hiệu trò chơi nguyên bản và ghi nhận tác giả được phân biệt rõ ràng. ASTProject là nhóm phần mềm riêng của UnRenatx, không phải sản phẩm Metaphy.",
+        "vi": "Bản sắc studio, thương hiệu trò chơi nguyên bản và ghi nhận tác giả được phân biệt rõ ràng. ASTProject là nhóm phần mềm riêng của UnRenatx, không phải sản phẩm Metaphy."
     },
     "Original-game brand: MetaphyProject and its three titles, with supporting DevTools.": {
         "id": "Merek game orisinal: MetaphyProject beserta tiga judulnya dan DevTools pendukung.",
@@ -1818,7 +1827,8 @@
         "pt-BR": "オリジナルゲームブランド：MetaphyProjectとその3作品、およびそれらを支えるDevTools。",
         "ja": "Бренд оригинальных игр: MetaphyProject и три её проекта с поддерживающими инструментами DevTools.",
         "ru": "แบรนด์เกมต้นฉบับ: MetaphyProject และเกมทั้งสามเรื่อง พร้อม DevTools ที่สนับสนุน",
-        "th": "Thương hiệu trò chơi nguyên bản: MetaphyProject cùng ba tựa game và bộ DevTools hỗ trợ."
+        "th": "Thương hiệu trò chơi nguyên bản: MetaphyProject cùng ba tựa game và bộ DevTools hỗ trợ.",
+        "vi": "Thương hiệu trò chơi nguyên bản: MetaphyProject cùng ba tựa game và bộ DevTools hỗ trợ."
     },
     "Author credit for the original creative work.": {
         "id": "Kredit penulis untuk karya kreatif orisinal.",
@@ -1830,7 +1840,8 @@
         "pt-BR": "オリジナルの創作物に対する作者クレジット。",
         "ja": "Авторский кредит за оригинальную творческую работу.",
         "ru": "เครดิตผู้สร้างผลงานสร้างสรรค์ต้นฉบับ",
-        "th": "Ghi nhận tác giả cho tác phẩm sáng tạo nguyên bản."
+        "th": "Ghi nhận tác giả cho tác phẩm sáng tạo nguyên bản.",
+        "vi": "Ghi nhận tác giả cho tác phẩm sáng tạo nguyên bản."
     },
     "Follow the creator hub for public channels and project updates.": {
         "id": "Ikuti pusat kreator untuk melihat kanal publik dan pembaruan proyek.",
@@ -1842,7 +1853,8 @@
         "pt-BR": "公開チャンネルやプロジェクトの最新情報は、クリエイターハブをご覧ください。",
         "ja": "Следите за публичными каналами и обновлениями проектов в профиле автора.",
         "ru": "ติดตามศูนย์รวมครีเอเตอร์เพื่อดูช่องทางสาธารณะและการอัปเดตโครงการ",
-        "th": "Theo dõi trung tâm nhà sáng tạo để cập nhật các kênh công khai và thông tin dự án."
+        "th": "Theo dõi trung tâm nhà sáng tạo để cập nhật các kênh công khai và thông tin dự án.",
+        "vi": "Theo dõi trung tâm nhà sáng tạo để cập nhật các kênh công khai và thông tin dự án."
     },
     "Product lifecycle and internal QA checkpoints are separate. This dashboard does not count a checkpoint as a game or present internal tests as public player ratings.": {
         "id": "Siklus hidup produk dan checkpoint QA internal merupakan hal yang terpisah. Dasbor ini tidak menghitung checkpoint sebagai game dan tidak menyajikan tes internal sebagai peringkat pemain publik.",
@@ -1854,7 +1866,8 @@
         "pt-BR": "製品のライフサイクルと内部QAチェックポイントは別のものです。このダッシュボードではチェックポイントをゲーム数に含めず、内部テストを一般プレイヤーの評価として表示しません。",
         "ja": "Жизненный цикл продукта и внутренние контрольные точки QA — разные вещи. Эта панель не считает контрольную точку игрой и не выдаёт внутренние тесты за публичные оценки игроков.",
         "ru": "วงจรชีวิตผลิตภัณฑ์และจุดตรวจสอบ QA ภายในเป็นคนละส่วน แดชบอร์ดนี้ไม่นับจุดตรวจสอบเป็นเกม และไม่แสดงผลการทดสอบภายในเป็นคะแนนจากผู้เล่นสาธารณะ",
-        "th": "Vòng đời sản phẩm và các checkpoint QA nội bộ là hai phần riêng biệt. Bảng điều khiển này không tính checkpoint như một trò chơi và không trình bày kiểm thử nội bộ như đánh giá công khai của người chơi."
+        "th": "Vòng đời sản phẩm và các checkpoint QA nội bộ là hai phần riêng biệt. Bảng điều khiển này không tính checkpoint như một trò chơi và không trình bày kiểm thử nội bộ như đánh giá công khai của người chơi.",
+        "vi": "Vòng đời sản phẩm và các checkpoint QA nội bộ là hai phần riêng biệt. Bảng điều khiển này không tính checkpoint như một trò chơi và không trình bày kiểm thử nội bộ như đánh giá công khai của người chơi."
     },
     "MetaphyProject is a family hub for these three titles. It is not a fourth game, and MetaphyDungeon is a legacy dungeon-tool foundation.": {
         "id": "MetaphyProject adalah pusat keluarga bagi ketiga judul ini. Ini bukan game keempat, sedangkan MetaphyDungeon merupakan fondasi alat dungeon warisan.",
@@ -1866,7 +1879,8 @@
         "pt-BR": "MetaphyProjectはこの3作品をまとめるハブです。4作目のゲームではなく、MetaphyDungeonは旧来のダンジョンツール基盤です。",
         "ja": "MetaphyProject — объединяющая площадка для этих трёх игр, а не четвёртая игра. MetaphyDungeon — прежняя основа инструментов для подземелий.",
         "ru": "MetaphyProject เป็นศูนย์รวมเกมทั้งสามเรื่อง ไม่ใช่เกมเรื่องที่สี่ ส่วน MetaphyDungeon เป็นรากฐานเครื่องมือดันเจียนรุ่นเดิม",
-        "th": "MetaphyProject là trung tâm quy tụ ba tựa game này, không phải trò chơi thứ tư; MetaphyDungeon là nền tảng công cụ hầm ngục đời cũ."
+        "th": "MetaphyProject là trung tâm quy tụ ba tựa game này, không phải trò chơi thứ tư; MetaphyDungeon là nền tảng công cụ hầm ngục đời cũ.",
+        "vi": "MetaphyProject là trung tâm quy tụ ba tựa game này, không phải trò chơi thứ tư; MetaphyDungeon là nền tảng công cụ hầm ngục đời cũ."
     },
     "An internal PASS is not a public review score or a release declaration.": {
         "id": "Status PASS internal bukan skor ulasan publik atau pernyataan bahwa game telah dirilis.",
@@ -1878,7 +1892,8 @@
         "pt-BR": "内部テストのPASSは、公開レビューのスコアでもリリースの告知でもありません。",
         "ja": "Внутренний статус PASS не является публичной оценкой или объявлением о выпуске.",
         "ru": "ผล PASS ภายในไม่ใช่คะแนนรีวิวสาธารณะหรือการประกาศวางจำหน่าย",
-        "th": "PASS nội bộ không phải điểm đánh giá công khai hay tuyên bố phát hành."
+        "th": "PASS nội bộ không phải điểm đánh giá công khai hay tuyên bố phát hành.",
+        "vi": "PASS nội bộ không phải điểm đánh giá công khai hay tuyên bố phát hành."
     },
     "A version-first record separated by product family. Planned work is not a shipped changelog entry, and internal QA checkpoints are labelled separately from public releases.": {
         "id": "Catatan yang berorientasi versi dan dipisahkan menurut keluarga produk. Pekerjaan yang direncanakan bukan entri changelog yang sudah dirilis, dan checkpoint QA internal diberi label terpisah dari rilis publik.",
@@ -1890,7 +1905,8 @@
         "pt-BR": "製品ファミリーごとに分けたバージョン中心の記録です。計画中の作業は公開済みの変更履歴ではなく、内部QAチェックポイントは公開リリースと分けて表示します。",
         "ja": "Журнал версий разделён по семействам продуктов. Запланированная работа не считается опубликованной записью изменений, а внутренние контрольные точки QA отмечаются отдельно от публичных релизов.",
         "ru": "บันทึกที่จัดตามเวอร์ชันและแยกตามกลุ่มผลิตภัณฑ์ งานที่วางแผนไว้ไม่ถือเป็นรายการ changelog ที่เผยแพร่แล้ว และจุดตรวจสอบ QA ภายในจะแยกป้ายกำกับจากการเปิดตัวสาธารณะ",
-        "th": "Bản ghi theo phiên bản và tách biệt theo nhóm sản phẩm. Công việc dự kiến không phải mục changelog đã phát hành, còn checkpoint QA nội bộ được gắn nhãn riêng với các bản phát hành công khai."
+        "th": "Bản ghi theo phiên bản và tách biệt theo nhóm sản phẩm. Công việc dự kiến không phải mục changelog đã phát hành, còn checkpoint QA nội bộ được gắn nhãn riêng với các bản phát hành công khai.",
+        "vi": "Bản ghi theo phiên bản và tách biệt theo nhóm sản phẩm. Công việc dự kiến không phải mục changelog đã phát hành, còn checkpoint QA nội bộ được gắn nhãn riêng với các bản phát hành công khai."
     },
     "Public studio landing page, games overview, portfolio, project profiles, status dashboard and version-history foundation.": {
         "id": "Halaman utama studio publik, ringkasan game, portofolio, profil proyek, dasbor status, dan fondasi riwayat versi.",
@@ -1902,7 +1918,8 @@
         "pt-BR": "スタジオの公開トップページ、ゲーム概要、ポートフォリオ、プロジェクトプロフィール、ステータスダッシュボード、バージョン履歴の基盤。",
         "ja": "Публичная главная страница студии, обзор игр, портфолио, страницы проектов, панель статуса и основа истории версий.",
         "ru": "หน้าแรกสาธารณะของสตูดิโอ ภาพรวมเกม พอร์ตโฟลิโอ โปรไฟล์โครงการ แดชบอร์ดสถานะ และรากฐานประวัติเวอร์ชัน",
-        "th": "Trang chủ studio công khai, tổng quan trò chơi, danh mục dự án, hồ sơ dự án, bảng trạng thái và nền tảng lịch sử phiên bản."
+        "th": "Trang chủ studio công khai, tổng quan trò chơi, danh mục dự án, hồ sơ dự án, bảng trạng thái và nền tảng lịch sử phiên bản.",
+        "vi": "Trang chủ studio công khai, tổng quan trò chơi, danh mục dự án, hồ sơ dự án, bảng trạng thái và nền tảng lịch sử phiên bản."
     },
     "MetaphyRe:Memorized, MetaphyUnMemorized and MetaphyRPG are represented as sibling titles under one umbrella. The umbrella is not a fourth game.": {
         "id": "MetaphyRe:Memorized, MetaphyUnMemorized, dan MetaphyRPG ditampilkan sebagai tiga judul sejajar di bawah satu payung. Payung tersebut bukan game keempat.",
@@ -1914,7 +1931,8 @@
         "pt-BR": "MetaphyRe:Memorized、MetaphyUnMemorized、MetaphyRPGは、1つの枠組みの下に並ぶ3つのタイトルとして紹介されています。その枠組み自体は4作目のゲームではありません。",
         "ja": "MetaphyRe:Memorized, MetaphyUnMemorized и MetaphyRPG представлены как три равноправные игры под одной общей концепцией. Эта концепция не является четвёртой игрой.",
         "ru": "MetaphyRe:Memorized, MetaphyUnMemorized และ MetaphyRPG ถูกนำเสนอเป็นชื่อเกมสามเรื่องที่อยู่ในระดับเดียวกันภายใต้กรอบเดียวกัน โดยกรอบดังกล่าวไม่ใช่เกมเรื่องที่สี่",
-        "th": "MetaphyRe:Memorized, MetaphyUnMemorized và MetaphyRPG được thể hiện như ba tựa game ngang hàng dưới cùng một hệ thống. Hệ thống bao quát đó không phải trò chơi thứ tư."
+        "th": "MetaphyRe:Memorized, MetaphyUnMemorized và MetaphyRPG được thể hiện như ba tựa game ngang hàng dưới cùng một hệ thống. Hệ thống bao quát đó không phải trò chơi thứ tư.",
+        "vi": "MetaphyRe:Memorized, MetaphyUnMemorized và MetaphyRPG được thể hiện như ba tựa game ngang hàng dưới cùng một hệ thống. Hệ thống bao quát đó không phải trò chơi thứ tư."
     },
     "Recorded internal checkpoint result: 36 of 36 checks passed. This is an engineering QA record, not a public release or player rating.": {
         "id": "Hasil checkpoint internal yang tercatat: 36 dari 36 pemeriksaan berhasil. Ini adalah catatan QA engineering, bukan rilis publik atau peringkat pemain.",
@@ -1926,7 +1944,8 @@
         "pt-BR": "記録された内部チェックポイントの結果：36項目中36項目に合格。これはエンジニアリングQAの記録であり、公開リリースやプレイヤー評価ではありません。",
         "ja": "Зафиксированный результат внутренней контрольной точки: пройдено 36 из 36 проверок. Это инженерная запись QA, а не публичный релиз или оценка игроков.",
         "ru": "ผลจุดตรวจสอบภายในที่บันทึกไว้: ผ่านการตรวจสอบ 36 จาก 36 รายการ นี่คือบันทึก QA ทางวิศวกรรม ไม่ใช่การเปิดตัวสาธารณะหรือคะแนนจากผู้เล่น",
-        "th": "Kết quả checkpoint nội bộ được ghi nhận: đạt 36/36 lượt kiểm tra. Đây là hồ sơ QA kỹ thuật, không phải bản phát hành công khai hay đánh giá của người chơi."
+        "th": "Kết quả checkpoint nội bộ được ghi nhận: đạt 36/36 lượt kiểm tra. Đây là hồ sơ QA kỹ thuật, không phải bản phát hành công khai hay đánh giá của người chơi.",
+        "vi": "Kết quả checkpoint nội bộ được ghi nhận: đạt 36/36 lượt kiểm tra. Đây là hồ sơ QA kỹ thuật, không phải bản phát hành công khai hay đánh giá của người chơi."
     },
     "MetaphyStudio, MetaphyCE, MetaphyDE and MetaphySE belong to the development-tool family. MetaphyDungeon is retained as a legacy dungeon-editor foundation while naming and migration are reviewed. No public tool release is announced here.": {
         "id": "MetaphyStudio, MetaphyCE, MetaphyDE, dan MetaphySE termasuk keluarga alat pengembangan. MetaphyDungeon dipertahankan sebagai fondasi editor dungeon lama selama penamaan dan migrasi ditinjau. Tidak ada rilis alat publik yang diumumkan di sini.",
@@ -1938,7 +1957,8 @@
         "pt-BR": "MetaphyStudio、MetaphyCE、MetaphyDE、MetaphySEは開発ツールファミリーに属します。名称と移行を検討する間、MetaphyDungeonは旧来のダンジョンエディター基盤として維持されます。ここではツールの公開リリースを発表していません。",
         "ja": "MetaphyStudio, MetaphyCE, MetaphyDE и MetaphySE относятся к семейству инструментов разработки. MetaphyDungeon сохраняется как прежняя основа редактора подземелий, пока пересматриваются название и миграция. Публичный выпуск инструментов здесь не анонсируется.",
         "ru": "MetaphyStudio, MetaphyCE, MetaphyDE และ MetaphySE อยู่ในกลุ่มเครื่องมือพัฒนา โดยคง MetaphyDungeon ไว้เป็นรากฐานเอดิเตอร์ดันเจียนรุ่นเดิมระหว่างทบทวนชื่อและการย้ายระบบ ทั้งนี้ไม่ได้ประกาศเปิดตัวเครื่องมือสู่สาธารณะในที่นี้",
-        "th": "MetaphyStudio, MetaphyCE, MetaphyDE và MetaphySE thuộc nhóm công cụ phát triển. MetaphyDungeon được giữ lại như nền tảng trình chỉnh sửa hầm ngục đời cũ trong khi xem xét tên gọi và việc chuyển đổi. Ở đây không công bố phát hành công cụ công khai."
+        "th": "MetaphyStudio, MetaphyCE, MetaphyDE và MetaphySE thuộc nhóm công cụ phát triển. MetaphyDungeon được giữ lại như nền tảng trình chỉnh sửa hầm ngục đời cũ trong khi xem xét tên gọi và việc chuyển đổi. Ở đây không công bố phát hành công cụ công khai.",
+        "vi": "MetaphyStudio, MetaphyCE, MetaphyDE và MetaphySE thuộc nhóm công cụ phát triển. MetaphyDungeon được giữ lại như nền tảng trình chỉnh sửa hầm ngục đời cũ trong khi xem xét tên gọi và việc chuyển đổi. Ở đây không công bố phát hành công cụ công khai."
     },
     "ASTProject remains a separate UnRenatx Studio software family. Its prototypes and future concepts will receive version entries only when a confirmed milestone is ready to publish.": {
         "id": "ASTProject tetap menjadi keluarga perangkat lunak terpisah milik UnRenatx Studio. Prototipe dan konsep masa depannya baru akan mendapat entri versi ketika milestone yang telah dikonfirmasi siap dipublikasikan.",
@@ -1950,7 +1970,8 @@
         "pt-BR": "ASTProjectは引き続きUnRenatx Studioの独立したソフトウェアシリーズです。プロトタイプや将来構想のバージョン履歴は、確認済みのマイルストーンが公開可能になった時点でのみ追加します。",
         "ja": "ASTProject остаётся отдельным семейством программ UnRenatx Studio. Записи о версиях прототипов и будущих концепций появятся только тогда, когда подтверждённый этап будет готов к публикации.",
         "ru": "ASTProject ยังคงเป็นกลุ่มซอฟต์แวร์แยกต่างหากของ UnRenatx Studio โดยต้นแบบและแนวคิดในอนาคตจะได้รับรายการเวอร์ชันเมื่อมีหมุดหมายที่ยืนยันแล้วและพร้อมเผยแพร่เท่านั้น",
-        "th": "ASTProject vẫn là nhóm phần mềm riêng của UnRenatx Studio. Các bản mẫu và ý tưởng tương lai chỉ được ghi phiên bản khi một cột mốc đã xác nhận sẵn sàng công bố."
+        "th": "ASTProject vẫn là nhóm phần mềm riêng của UnRenatx Studio. Các bản mẫu và ý tưởng tương lai chỉ được ghi phiên bản khi một cột mốc đã xác nhận sẵn sàng công bố.",
+        "vi": "ASTProject vẫn là nhóm phần mềm riêng của UnRenatx Studio. Các bản mẫu và ý tưởng tương lai chỉ được ghi phiên bản khi một cột mốc đã xác nhận sẵn sàng công bố."
     },
     "Version labels and checkpoint states remain conservative. Planned items belong in a roadmap, implemented work must be distinguishable from validated work, and internal tests are never represented as public player ratings.": {
         "id": "Label versi dan status checkpoint tetap digunakan secara hati-hati. Item yang direncanakan ditempatkan dalam roadmap, pekerjaan yang diterapkan harus dapat dibedakan dari pekerjaan yang tervalidasi, dan tes internal tidak pernah disajikan sebagai peringkat pemain publik.",
@@ -1962,7 +1983,8 @@
         "pt-BR": "バージョン表記とチェックポイントの状態は慎重に扱います。計画項目はロードマップに記載し、実装済みの作業と検証済みの作業を区別します。内部テストを一般プレイヤーの評価として扱うことはありません。",
         "ja": "Обозначения версий и статусы контрольных точек остаются сдержанными. Запланированные задачи относятся к дорожной карте, реализованная работа должна отличаться от проверенной, а внутренние тесты никогда не выдаются за публичные оценки игроков.",
         "ru": "ป้ายกำกับเวอร์ชันและสถานะจุดตรวจสอบจะใช้ด้วยความระมัดระวัง รายการที่วางแผนไว้ต้องอยู่ในโรดแมป งานที่นำไปใช้แล้วต้องแยกจากงานที่ผ่านการตรวจสอบ และจะไม่นำผลทดสอบภายในไปแสดงเป็นคะแนนจากผู้เล่นสาธารณะ",
-        "th": "Nhãn phiên bản và trạng thái checkpoint được giữ ở mức thận trọng. Hạng mục dự kiến thuộc roadmap, phần đã triển khai phải phân biệt với phần đã xác minh và kiểm thử nội bộ không bao giờ được trình bày như đánh giá công khai của người chơi."
+        "th": "Nhãn phiên bản và trạng thái checkpoint được giữ ở mức thận trọng. Hạng mục dự kiến thuộc roadmap, phần đã triển khai phải phân biệt với phần đã xác minh và kiểm thử nội bộ không bao giờ được trình bày như đánh giá công khai của người chơi.",
+        "vi": "Nhãn phiên bản và trạng thái checkpoint được giữ ở mức thận trọng. Hạng mục dự kiến thuộc roadmap, phần đã triển khai phải phân biệt với phần đã xác minh và kiểm thử nội bộ không bao giờ được trình bày như đánh giá công khai của người chơi."
     }
 };
 
