@@ -9,7 +9,7 @@
 Deliver a shared website experience layer that works across the 12 public routes:
 
 1. System / Light / Dark appearance preferences.
-2. Nine selectable website languages.
+2. Twelve selectable website languages.
 3. Local browser persistence for user preferences.
 4. A single preferences popup containing four rendering-mode choices.
 5. A small runtime-facing contract so a later renderer can consume these choices without coupling the renderer to the settings UI.
@@ -28,7 +28,7 @@ Deliver a shared website experience layer that works across the 12 public routes
 | \`ja\` | Japanese | Japanese |
 | \`id\` | Bahasa Indonesia | Developer-origin language |
 
-When no saved locale exists, the site attempts to match a supported browser language. English is the fallback when no supported browser language is found. The selector itself offers the nine locales above.
+When no saved locale exists, the site attempts to match a supported browser language. English is the fallback when no supported browser language is found. The selector itself offers the twelve locales above.
 
 **Localization coverage boundary:** the settings interface, shared navigation, and the initial set of key headings and hero phrases have localized entries. Detailed project descriptions and long-form copy without a translation entry remain in English. C2 therefore establishes the locale mechanism and first copy layer; it does not claim that every paragraph on every route has been fully translated.
 
@@ -106,11 +106,11 @@ Preferences stay in local browser storage. They are not sent to an account or se
 - All 12 sitemap routes were read from the development branch.
 - All 12 routes load the shared \`assets/js/site.js\` and \`assets/css/site.css\`.
 - The shared implementation therefore inserts the same settings entry point across the page set without duplicating page-specific controls.
-- The storage key, nine locale identifiers, three theme choices and four rendering choices are defined in the shared script.
+- The storage key, twelve locale identifiers, three theme choices and four rendering choices are defined in the shared script.
 - The script catches local-storage read/write errors and includes an English fallback.
 - The light palette and mobile dialog layout are included in the stylesheet.
 - The shared script passed a JavaScript syntax compilation check.
-- All nine locale dictionaries contain all 26 required preferences-interface labels and descriptions.
+- All twelve locale dictionaries contain all 26 required preferences-interface labels and descriptions.
 - Shared navigation and key actions are included in the localized text catalogue.
 - The source defines three appearance choices, four rendering choices, local-storage error handling, RTL direction for Arabic and the runtime preference-change event.
 
@@ -118,7 +118,7 @@ Preferences stay in local browser storage. They are not sent to an account or se
 
 - No browser rendering or click-through was run.
 - Theme behavior has not yet been checked across operating systems or browser color-scheme changes.
-- Locale changes, RTL flow, persistence after reload, storage-denied behavior and all nine translation outputs still need browser QA.
+- Locale changes, RTL flow, persistence after reload, storage-denied behavior and all twelve translation outputs still need browser QA.
 - Keyboard-only, screen-reader, contrast, 320px/390px/768px/1024px/1280px/1440px viewport checks remain pending.
 - No GPU capability detection or WebGPU/WebGL2 rendering was implemented or tested.
 - No GitHub Actions workflow was run.
