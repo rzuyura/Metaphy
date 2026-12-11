@@ -114,3 +114,6 @@
 @media(prefers-reduced-motion:reduce){
   .experience-open,.experience-render-card{transition:none}
 }
+
+/* Native form controls follow the active site appearance. */
+:root{color-scheme:dark}
