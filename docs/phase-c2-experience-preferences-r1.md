@@ -109,6 +109,10 @@ Preferences stay in local browser storage. They are not sent to an account or se
 - The storage key, nine locale identifiers, three theme choices and four rendering choices are defined in the shared script.
 - The script catches local-storage read/write errors and includes an English fallback.
 - The light palette and mobile dialog layout are included in the stylesheet.
+- The shared script passed a JavaScript syntax compilation check.
+- All nine locale dictionaries contain all 26 required preferences-interface labels and descriptions.
+- Shared navigation and key actions are included in the localized text catalogue.
+- The source defines three appearance choices, four rendering choices, local-storage error handling, RTL direction for Arabic and the runtime preference-change event.
 
 **Not verified yet:**
 
