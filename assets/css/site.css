@@ -46,3 +46,71 @@
 @media(max-width:1180px){.header-cta{display:none}.nav{gap:13px}.nav a{font-size:9px}}
 @media(max-width:900px){.nav{gap:12px}.nav a{font-size:9px}.game-grid-three{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:680px){.game-grid-three{grid-template-columns:1fr}.game-grid-three .game-art{height:245px}.game-grid-three .game-info>p{min-height:0}.ecosystem-entry-grid{grid-template-columns:1fr}.ecosystem-entry{min-height:0;padding:23px}.nav{gap:17px}.nav a{font-size:12px}}
+
+
+/* Phase C2 — persistent experience preferences */
+.experience-open{
+  flex-shrink:0;margin-left:10px;padding:9px 12px;border:1px solid var(--line);
+  border-radius:3px;background:var(--panel);color:var(--ink);font:10px var(--mono);
+  letter-spacing:.04em;white-space:nowrap;cursor:pointer;transition:border-color .2s,color .2s,background .2s
+}
+.experience-open:hover,.experience-open:focus-visible{border-color:var(--acid);color:var(--acid)}
+.experience-dialog{
+  width:min(690px,calc(100vw - 24px));max-width:690px;max-height:calc(100dvh - 24px);
+  margin:auto;padding:0;overflow:auto;border:1px solid var(--line);border-radius:8px;
+  background:var(--panel);color:var(--ink);box-shadow:0 24px 100px rgba(0,0,0,.42)
+}
+.experience-dialog::backdrop{background:rgba(7,6,11,.76);backdrop-filter:blur(7px)}
+.experience-dialog-inner{padding:27px 29px 24px}
+.experience-dialog-head{display:flex;align-items:flex-start;justify-content:space-between;gap:20px;padding-bottom:20px;border-bottom:1px solid var(--line)}
+.experience-dialog-head .eyebrow{margin-bottom:8px}
+.experience-dialog-head h2{font:600 30px/1.08 var(--display);letter-spacing:-.045em;margin:0}
+.experience-close{display:grid;place-items:center;width:34px;height:34px;flex-shrink:0;border:1px solid var(--line);border-radius:3px;background:transparent;color:var(--ink);font-size:24px;line-height:1;cursor:pointer}
+.experience-close:hover,.experience-close:focus-visible{border-color:var(--violet);color:var(--violet)}
+.experience-section{padding:20px 0;border-bottom:1px solid var(--line)}
+.experience-section-copy h3{margin:0 0 4px;font:600 15px var(--display);letter-spacing:-.01em}
+.experience-section-copy p{margin:0 0 13px;font-size:11px;line-height:1.65;color:var(--muted)}
+.experience-choice-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.experience-choice-row button{min-height:39px;padding:8px 10px;border:1px solid var(--line);border-radius:3px;background:var(--panel2);color:var(--muted);font-size:11px;cursor:pointer}
+.experience-choice-row button[aria-pressed="true"]{border-color:var(--acid);background:rgba(210,243,107,.12);color:var(--ink);box-shadow:inset 0 0 0 1px rgba(210,243,107,.16)}
+.experience-language-section select{width:100%;min-height:42px;padding:9px 12px;border:1px solid var(--line);border-radius:3px;background:var(--panel2);color:var(--ink);font:12px var(--body)}
+.experience-render-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.experience-render-card{display:flex;min-height:94px;flex-direction:column;align-items:flex-start;gap:7px;padding:13px 14px;text-align:start;border:1px solid var(--line);border-radius:4px;background:var(--panel2);color:var(--ink);cursor:pointer;transition:border-color .18s,background .18s}
+.experience-render-card:hover,.experience-render-card:focus-visible{border-color:var(--violet)}
+.experience-render-card[aria-pressed="true"]{border-color:var(--acid);background:rgba(210,243,107,.09);box-shadow:inset 0 0 0 1px rgba(210,243,107,.14)}
+.experience-render-name{font:600 14px var(--display);letter-spacing:-.01em}
+.experience-render-desc{font-size:10px;line-height:1.55;color:var(--muted)}
+.experience-dialog-foot{padding-top:16px}
+.experience-dialog-foot p{margin:0 0 7px;color:var(--dim);font-size:9px;line-height:1.6}
+.experience-dialog-foot .experience-save-status{color:var(--acid);font:10px var(--mono);margin-bottom:9px}
+.experience-dialog-foot .experience-runtime-note{color:var(--muted)}
+.experience-dialog-foot .experience-copy-note{margin-top:8px}
+:root[data-theme="light"]{
+  color-scheme:light;
+  --bg:#f5f3f8;--panel:#ffffff;--panel2:#efedf4;--ink:#211d2a;--muted:#625d6d;--dim:#817b8b;
+  --line:rgba(35,29,47,.16);--violet:#7357b8;--acid:#d5ee73
+}
+:root[data-theme="light"] .nav{background:var(--panel)}
+:root[data-theme="light"] .nav a,:root[data-theme="light"] .footer-links a{color:#625d6d}
+:root[data-theme="light"] .nav a:hover,:root[data-theme="light"] .nav a.active,:root[data-theme="light"] .footer-links a:hover{color:#536b0d}
+:root[data-theme="light"] .hero-lede,:root[data-theme="light"] .button-quiet{color:#514b5d}
+:root[data-theme="light"] .games-section,:root[data-theme="light"] .score-board,:root[data-theme="light"] .identity-item,:root[data-theme="light"] .direction-card,:root[data-theme="light"] .ecosystem-entry{background:var(--panel)}
+:root[data-theme="light"] .game-metrics strong,:root[data-theme="light"] .status-table td{color:var(--ink)}
+:root[data-theme="light"] .live-label,:root[data-theme="light"] .ticker-track{color:var(--muted)}
+:root[data-theme="light"] .art-overline,:root[data-theme="light"] .cover-bottom{color:#d9d0e8}
+:root[data-theme="light"] .experience-choice-row button[aria-pressed="true"],:root[data-theme="light"] .experience-render-card[aria-pressed="true"]{background:rgba(139,166,36,.13);border-color:#829b28}
+:root[data-theme="light"] .experience-dialog-foot .experience-save-status{color:#526b0c}
+:root[data-theme="light"] .experience-open:hover,:root[data-theme="light"] .experience-open:focus-visible{color:#526b0c}
+:root[data-theme="light"] .commercial-section{background:#d5ee73;color:#17190f}
+@media(max-width:1180px){.experience-open{margin-left:0}}
+@media(max-width:680px){
+  .experience-dialog-inner{padding:21px 18px 18px}
+  .experience-dialog-head h2{font-size:25px}
+  .experience-section{padding:17px 0}
+  .experience-render-grid{grid-template-columns:1fr}
+  .experience-render-card{min-height:76px}
+  .experience-open{padding:8px 9px;font-size:9px}
+}
+@media(prefers-reduced-motion:reduce){
+  .experience-open,.experience-render-card{transition:none}
+}
