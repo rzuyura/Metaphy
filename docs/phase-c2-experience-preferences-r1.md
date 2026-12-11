@@ -33,7 +33,7 @@ Deliver a shared website experience layer that works across the 12 public routes
 
 When no saved locale exists, the site attempts to match a supported browser language. English is the fallback when no supported browser language is found. The selector itself offers the twelve locales above.
 
-**Localization coverage boundary:** all preference-interface labels and descriptions are translated for the twelve locales. Shared navigation and 30 key heading, hero and action phrases also have entries in each locale. Detailed project descriptions and long-form copy without a translation entry remain in English. This phase establishes the locale mechanism and first copy layer; it does not claim that every paragraph on every route has been fully translated.
+**Localization coverage boundary:** all preference-interface labels and descriptions are translated for the twelve locales. Shared navigation and 36 key heading, hero, action and product-summary phrases also have entries in each locale. Detailed project descriptions and long-form copy without a translation entry remain in English. This phase establishes the locale mechanism and first copy layer; it does not claim that every paragraph on every route has been fully translated.
 ## 3. Appearance behavior
 
 - Fresh preference default: \`system\`.
@@ -105,6 +105,7 @@ Key implementation commits:
 
 - Initial experience layer: `902572e3235eb0dee2b0a83306a6cdfc23934ac5`.
 - Navigation translation catalogue: `df146e7f01c59194348777cc1efbb97718b7b445`.
+- Core product-summary translations across all twelve locales: `72c4f8e0d09ab425b0b13d24bd1022373f2c9f87`.
 - Twelve-language expansion and replacement of the previously supported Hindi locale: `cb8c69ef09f7706f2165ce8567806eb2e3c73785`.
 - Thai label correction: `f38d0d5ac4afff6965b50bd67b53302ce0e8c055`.
 - README language catalog update: `2b58220f5ae6b3d32d465fc3a5c58944e189f60d`.
