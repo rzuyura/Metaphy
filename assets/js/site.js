@@ -53,7 +53,7 @@
       highDesc: 'High-detail target. WebGPU with WebGL2 fallback is planned for the runtime phase.',
       lowRemix: 'Low-Remix',
       lowRemixDesc: 'Lightweight target with reduced effects and visual load.',
-      saved: 'Preferences saved in this browser.',
+      saved: 'Preferences are active in this browser.',
       storageLimited: 'Browser storage is unavailable. Preferences will last for this session only.',
       browserOnly: 'Preferences stay on this device and are not sent to a server.',
       runtimeNote: 'Rendering mode is saved as a preference only. Engine activation is not part of this phase.',
@@ -81,7 +81,7 @@
       highDesc: 'Target detail tinggi. WebGPU dengan fallback WebGL2 direncanakan pada fase runtime.',
       lowRemix: 'Low-Remix',
       lowRemixDesc: 'Target ringan dengan efek dan beban visual yang dikurangi.',
-      saved: 'Preferensi disimpan di browser ini.',
+      saved: 'Preferensi aktif di browser ini.',
       storageLimited: 'Penyimpanan browser tidak tersedia. Preferensi hanya berlaku selama sesi ini.',
       browserOnly: 'Preferensi tersimpan di perangkat ini dan tidak dikirim ke server.',
       runtimeNote: 'Mode rendering hanya disimpan sebagai preferensi. Aktivasi engine belum termasuk fase ini.',
@@ -109,7 +109,7 @@
       highDesc: '高细节目标。运行时阶段计划采用 WebGPU，并以 WebGL2 作为回退方案。',
       lowRemix: 'Low-Remix',
       lowRemixDesc: '轻量化目标，减少特效与视觉负载。',
-      saved: '偏好设置已保存在此浏览器。',
+      saved: '偏好设置已在此浏览器中启用。',
       storageLimited: '浏览器存储不可用，偏好设置仅在本次会话中有效。',
       browserOnly: '偏好设置仅保存在此设备上，不会发送到服务器。',
       runtimeNote: '渲染模式目前仅作为偏好设置保存。本阶段尚未启用图形引擎。',
@@ -137,7 +137,7 @@
       highDesc: 'Objetivo de alto detalle. WebGPU con alternativa WebGL2 está previsto para la fase de runtime.',
       lowRemix: 'Low-Remix',
       lowRemixDesc: 'Objetivo ligero con menos efectos y carga visual.',
-      saved: 'Preferencias guardadas en este navegador.',
+      saved: 'Preferencias activas en este navegador.',
       storageLimited: 'El almacenamiento del navegador no está disponible. Las preferencias solo durarán esta sesión.',
       browserOnly: 'Las preferencias permanecen en este dispositivo y no se envían a un servidor.',
       runtimeNote: 'El modo de renderizado solo se guarda como preferencia. La activación del motor no forma parte de esta fase.',
@@ -165,7 +165,7 @@
       highDesc: 'उच्च विवरण का लक्ष्य। रनटाइम चरण में WebGL2 फ़ॉलबैक के साथ WebGPU की योजना है।',
       lowRemix: 'Low-Remix',
       lowRemixDesc: 'कम प्रभावों और दृश्य भार वाला हल्का विकल्प।',
-      saved: 'प्राथमिकताएँ इस ब्राउज़र में सहेजी गईं।',
+      saved: 'इस ब्राउज़र में प्राथमिकताएँ सक्रिय हैं।',
       storageLimited: 'ब्राउज़र स्टोरेज उपलब्ध नहीं है। प्राथमिकताएँ केवल इस सत्र तक रहेंगी।',
       browserOnly: 'प्राथमिकताएँ इसी डिवाइस पर रहती हैं और सर्वर पर नहीं भेजी जातीं।',
       runtimeNote: 'रेंडरिंग मोड अभी केवल प्राथमिकता के रूप में सहेजा जाता है। इस चरण में ग्राफ़िक्स इंजन सक्रिय नहीं होता।',
@@ -193,7 +193,7 @@
       highDesc: 'Objectif haute fidélité. WebGPU avec repli WebGL2 est prévu pour la phase runtime.',
       lowRemix: 'Low-Remix',
       lowRemixDesc: 'Option légère avec moins d’effets et de charge visuelle.',
-      saved: 'Préférences enregistrées dans ce navigateur.',
+      saved: 'Les préférences sont actives dans ce navigateur.',
       storageLimited: 'Le stockage du navigateur est indisponible. Les préférences ne dureront que pendant cette session.',
       browserOnly: 'Les préférences restent sur cet appareil et ne sont pas envoyées à un serveur.',
       runtimeNote: 'Le mode de rendu est uniquement enregistré comme préférence. L’activation du moteur ne fait pas partie de cette phase.',
@@ -221,7 +221,7 @@
       highDesc: 'هدف عالي التفاصيل. من المخطط استخدام WebGPU مع بديل WebGL2 في مرحلة التشغيل.',
       lowRemix: 'Low-Remix',
       lowRemixDesc: 'هدف خفيف مع تقليل التأثيرات والحمل البصري.',
-      saved: 'تم حفظ التفضيلات في هذا المتصفح.',
+      saved: 'التفضيلات نشطة في هذا المتصفح.',
       storageLimited: 'تخزين المتصفح غير متاح. ستظل التفضيلات صالحة لهذه الجلسة فقط.',
       browserOnly: 'تبقى التفضيلات على هذا الجهاز ولا تُرسل إلى أي خادم.',
       runtimeNote: 'يُحفظ وضع العرض كتفضيل فقط. تفعيل محرك الرسوميات ليس ضمن هذه المرحلة.',
@@ -249,7 +249,7 @@
       highDesc: 'Objetivo de alta fidelidade. WebGPU com alternativa WebGL2 está planejado para a fase de runtime.',
       lowRemix: 'Low-Remix',
       lowRemixDesc: 'Opção leve com menos efeitos e carga visual.',
-      saved: 'Preferências salvas neste navegador.',
+      saved: 'As preferências estão ativas neste navegador.',
       storageLimited: 'O armazenamento do navegador está indisponível. As preferências durarão apenas nesta sessão.',
       browserOnly: 'As preferências ficam neste dispositivo e não são enviadas a um servidor.',
       runtimeNote: 'O modo de renderização é salvo apenas como preferência. A ativação da engine não faz parte desta fase.',
@@ -277,7 +277,7 @@
       highDesc: '高精細を目指す設定。ランタイム段階でWebGPUとWebGL2フォールバックを予定しています。',
       lowRemix: 'Low-Remix',
       lowRemixDesc: 'エフェクトと視覚負荷を抑えた軽量設定。',
-      saved: '設定をこのブラウザーに保存しました。',
+      saved: 'このブラウザーで設定が有効です。',
       storageLimited: 'ブラウザーの保存領域を利用できません。設定はこのセッション中のみ有効です。',
       browserOnly: '設定はこの端末に保存され、サーバーには送信されません。',
       runtimeNote: 'レンダリングモードは設定値として保存されるだけです。この段階では描画エンジンは有効化されません。',
@@ -393,12 +393,13 @@
           : defaults.renderMode
       };
     } catch (error) {
+      storageAvailable = false;
       return defaults;
     }
   }
 
-  let preferences = readPreferences();
   let storageAvailable = true;
+  let preferences = readPreferences();
   let dialog;
   let preferenceButton;
   const systemDark = window.matchMedia ? window.matchMedia('(prefers-color-scheme: dark)') : null;
