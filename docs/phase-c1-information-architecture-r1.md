@@ -233,3 +233,19 @@ Until these are resolved, display neutral descriptions and provisional labels ra
 ## 12. Change boundary
 
 This is a content architecture and routing proposal. It does not modify the live HTML, CSS, JavaScript, Cloudflare Pages configuration or production URL. C1 should be reviewed against the Figma design before implementation begins.
+
+
+## 13. Figma IA board — R1
+
+An editable ecosystem IA board has been added to the existing Figma page **02 — Work & Responsive**. Figma Starter limits this file to three pages, so this is a new top-level frame on the existing page rather than a fourth page.
+
+- **Figma board:** [ECOSYSTEM IA / R1 — Studio, Games, DevTools & Software](https://www.figma.com/design/oONDxFVYjXV7tZXka8d1Zc?node-id=33-23)
+- **Frame ID:** `33:23` · 1840 × 1880
+- **Component source panel:** the companion component-source frame sits beside the board on the same page.
+- **Reusable component sets:** IA Node / Game, IA Node / DevTool, IA Node / AST Software.
+- **Instances:** 3 game cards, 4 DevTool cards, 6 ASTProject cards.
+- **Board sections:** UnRenatx Studio root, MetaphyProject umbrella and three titles, Metaphy DevTools, ASTProject, proposed navigation/routes, legacy MetaphyDungeon handling, and shared experience settings.
+
+Screenshot review was performed after a targeted spacing correction. The card descriptions and metadata now have sufficient wrapping space. A structural readback confirms 147 descendants: 91 text nodes, 21 frames, 22 rectangles and 13 component instances. No image-filled or flattened UI screenshot nodes are present; the board is editable.
+
+This frame documents the architecture proposal. It does not implement website routes or change production source.
