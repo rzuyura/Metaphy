@@ -1,0 +1,131 @@
+# Phase C2 — Experience Preferences & Localization Foundation R1
+
+**Status:** Implemented on the development branch; browser and device validation pending.  
+**Branch:** \`metaphy-portfolio-dev-v2-x\`  
+**Production boundary:** No production branch, Cloudflare setting, stable URL or deployment was changed.
+
+## 1. Objective
+
+Deliver a shared website experience layer that works across the 12 public routes:
+
+1. System / Light / Dark appearance preferences.
+2. Nine selectable website languages.
+3. Local browser persistence for user preferences.
+4. A single preferences popup containing four rendering-mode choices.
+5. A small runtime-facing contract so a later renderer can consume these choices without coupling the renderer to the settings UI.
+
+## 2. Language set
+
+| Locale | Language | Notes |
+|---|---|---|
+| \`en\` | English | Fallback language |
+| \`zh-CN\` | Simplified Chinese | Chinese-language coverage |
+| \`es\` | Spanish | International |
+| \`hi\` | Hindi | International / regional |
+| \`fr\` | French | International |
+| \`ar\` | Arabic | RTL document direction enabled |
+| \`pt-BR\` | Portuguese (Brazil) | Brazilian Portuguese |
+| \`ja\` | Japanese | Japanese |
+| \`id\` | Bahasa Indonesia | Developer-origin language |
+
+When no saved locale exists, the site attempts to match a supported browser language. English is the fallback when no supported browser language is found. The selector itself offers the nine locales above.
+
+**Localization coverage boundary:** the settings interface, shared navigation, and the initial set of key headings and hero phrases have localized entries. Detailed project descriptions and long-form copy without a translation entry remain in English. C2 therefore establishes the locale mechanism and first copy layer; it does not claim that every paragraph on every route has been fully translated.
+
+## 3. Appearance behavior
+
+- Fresh preference default: \`system\`.
+- \`system\` follows \`prefers-color-scheme\` and responds to operating-system theme changes.
+- \`light\` and \`dark\` override the system preference.
+- The original dark palette remains the default visual foundation.
+- Light mode uses the shared semantic color tokens and targeted overrides for the existing dark-surface components.
+- Theme selection is applied immediately and persisted locally.
+
+## 4. Rendering preference catalog
+
+| Mode | Intended direction | C2 behavior |
+|---|---|---|
+| Standard | Broad-compatibility baseline | Saved as preference |
+| Medium | Moderate visual detail and effects | Saved as preference |
+| High | High-detail target, future WebGPU path with WebGL2 fallback | Saved as preference only |
+| Low-Remix | Lightweight target with reduced effects and visual load | Saved as preference only |
+
+The popup deliberately states that render-mode selection is a preference, not an active graphics-engine switch. WebGPU activation, WebGL2 fallback selection, render-quality adaptation and Low-Remix behavior remain in the later runtime phase.
+
+## 5. Persistence and integration contract
+
+Storage key: \`unrenatx.experience-preferences.v1\`
+
+Stored shape:
+
+\`\`\`json
+{
+  "theme": "system",
+  "locale": "en",
+  "renderMode": "standard"
+}
+\`\`\`
+
+The values above are defaults; actual values depend on the visitor's choice and browser locale. Storage failures are caught and fall back to an in-session preference state.
+
+The document root exposes:
+
+- \`data-theme\`: effective visual theme (\`light\` or \`dark\`).
+- \`data-theme-preference\`: selected preference (\`system\`, \`light\` or \`dark\`).
+- \`data-locale\`: selected locale.
+- \`data-render-mode\`: selected render-mode preference.
+
+On preference changes, the site dispatches \`unrenatx:preferenceschange\` with a frozen preference snapshot in \`event.detail\`. Runtime code can also read:
+
+\`\`\`js
+window.UnRenatxExperience.getPreferences()
+\`\`\`
+
+Preferences stay in local browser storage. They are not sent to an account or server.
+
+## 6. UI and accessibility decisions
+
+- A shared Preferences action is inserted into the existing site header on every route.
+- One native \`dialog\` contains appearance, language and four render-mode cards.
+- Theme and render choices expose their current state through \`aria-pressed\`.
+- The language selector is a native \`select\`.
+- The dialog supports native Escape behavior and returns focus through the browser's dialog behavior.
+- Arabic sets document direction to RTL; other supported locales use LTR.
+- Existing reduced-motion CSS remains in place; the new controls do not add animation-dependent behavior.
+
+## 7. Implementation files
+
+- \`assets/js/site.js\` — preference store, locale matching, UI injection, text catalogue, theme application, dialog interactions and runtime event/API.
+- \`assets/css/site.css\` — modal, mode cards, header trigger, light palette and responsive behavior.
+- \`README.md\` — public implementation contract and known boundaries.
+
+## 8. Verification record
+
+**Source-level observations:**
+
+- All 12 sitemap routes were read from the development branch.
+- All 12 routes load the shared \`assets/js/site.js\` and \`assets/css/site.css\`.
+- The shared implementation therefore inserts the same settings entry point across the page set without duplicating page-specific controls.
+- The storage key, nine locale identifiers, three theme choices and four rendering choices are defined in the shared script.
+- The script catches local-storage read/write errors and includes an English fallback.
+- The light palette and mobile dialog layout are included in the stylesheet.
+
+**Not verified yet:**
+
+- No browser rendering or click-through was run.
+- Theme behavior has not yet been checked across operating systems or browser color-scheme changes.
+- Locale changes, RTL flow, persistence after reload, storage-denied behavior and all nine translation outputs still need browser QA.
+- Keyboard-only, screen-reader, contrast, 320px/390px/768px/1024px/1280px/1440px viewport checks remain pending.
+- No GPU capability detection or WebGPU/WebGL2 rendering was implemented or tested.
+- No GitHub Actions workflow was run.
+- No Cloudflare preview or production deployment was created.
+
+This is an implementation record, not an end-to-end PASS.
+
+## 9. Next slice
+
+1. Expand the translation catalogue to cover remaining long-form copy on every public route.
+2. Run lightweight browser QA on a low-memory device before any heavy runtime validation.
+3. Integrate render-mode preferences with the later runtime layer, including Standard / Medium / High and Low-Remix behavior.
+4. Evaluate WebGPU capability detection and WebGL2 fallback only when the runtime phase begins.
+
