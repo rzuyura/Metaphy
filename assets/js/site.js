@@ -763,6 +763,84 @@
         "ru": "Следите, как формируется работа.",
         "th": "ติดตามผลงานที่ค่อย ๆ เป็นรูปเป็นร่าง",
         "vi": "Theo dõi quá trình hình thành các dự án."
+    },
+    "UnRenatx is the studio identity behind original games and creative software. Metaphy is the original-game brand. ASTProject is the studio's separate software family.": {
+        "id": "UnRenatx adalah identitas studio di balik game orisinal dan perangkat lunak kreatif. Metaphy adalah merek game orisinal. ASTProject merupakan keluarga perangkat lunak terpisah milik studio.",
+        "zh-CN": "UnRenatx 是原创游戏和创意软件背后的工作室品牌。Metaphy 是原创游戏品牌。ASTProject 是工作室独立的软件系列。",
+        "es": "UnRenatx es la identidad del estudio detrás de los juegos originales y el software creativo. Metaphy es la marca de juegos originales. ASTProject es la familia de software independiente del estudio.",
+        "de": "UnRenatx ist die Studioidentität hinter Originalspielen und kreativer Software. Metaphy ist die Marke für Originalspiele. ASTProject ist die eigenständige Softwarefamilie des Studios.",
+        "fr": "UnRenatx est l’identité du studio derrière les jeux originaux et les logiciels créatifs. Metaphy est la marque de jeux originaux. ASTProject est la famille logicielle indépendante du studio.",
+        "ar": "UnRenatx هي هوية الاستوديو الذي يقف وراء الألعاب الأصلية والبرمجيات الإبداعية. Metaphy هي علامة الألعاب الأصلية. أما ASTProject فهي عائلة برمجيات مستقلة تابعة للاستوديو.",
+        "pt-BR": "UnRenatx é a identidade do estúdio por trás de jogos originais e softwares criativos. Metaphy é a marca de jogos originais. ASTProject é uma família de softwares independente do estúdio.",
+        "ja": "UnRenatxは、オリジナルゲームとクリエイティブソフトウェアを手がけるスタジオのブランドです。Metaphyはオリジナルゲームのブランドで、ASTProjectはスタジオ独立のソフトウェアシリーズです。",
+        "ru": "UnRenatx — студийный бренд, стоящий за оригинальными играми и творческими программами. Metaphy — бренд оригинальных игр. ASTProject — отдельное семейство программного обеспечения студии.",
+        "th": "UnRenatx คืออัตลักษณ์ของสตูดิโอที่อยู่เบื้องหลังเกมต้นฉบับและซอฟต์แวร์สร้างสรรค์ Metaphy คือแบรนด์เกมต้นฉบับ ส่วน ASTProject คือกลุ่มซอฟต์แวร์อิสระของสตูดิโอ",
+        "vi": "UnRenatx là thương hiệu studio đứng sau các trò chơi nguyên bản và phần mềm sáng tạo. Metaphy là thương hiệu trò chơi nguyên bản. ASTProject là hệ sản phẩm phần mềm độc lập của studio."
+    },
+    "UnRenatx develops original interactive experiences and creative software with clear product identities.": {
+        "id": "UnRenatx mengembangkan pengalaman interaktif orisinal dan perangkat lunak kreatif dengan identitas produk yang jelas.",
+        "zh-CN": "UnRenatx 致力于开发具有明确产品身份的原创互动体验和创意软件。",
+        "es": "UnRenatx desarrolla experiencias interactivas originales y software creativo con identidades de producto bien definidas.",
+        "de": "UnRenatx entwickelt originelle interaktive Erlebnisse und kreative Software mit klaren Produktidentitäten.",
+        "fr": "UnRenatx développe des expériences interactives originales et des logiciels créatifs aux identités de produit bien définies.",
+        "ar": "تطوّر UnRenatx تجارب تفاعلية أصلية وبرمجيات إبداعية بهويات واضحة لكل منتج.",
+        "pt-BR": "A UnRenatx desenvolve experiências interativas originais e softwares criativos com identidades de produto bem definidas.",
+        "ja": "UnRenatxは、明確な製品アイデンティティを持つ独自のインタラクティブ体験とクリエイティブソフトウェアを開発しています。",
+        "ru": "UnRenatx разрабатывает оригинальные интерактивные проекты и творческие программы с чёткой идентичностью каждого продукта.",
+        "th": "UnRenatx พัฒนาประสบการณ์อินเทอร์แอกทีฟต้นฉบับและซอฟต์แวร์สร้างสรรค์ โดยกำหนดอัตลักษณ์ของแต่ละผลิตภัณฑ์อย่างชัดเจน",
+        "vi": "UnRenatx phát triển trải nghiệm tương tác nguyên bản và phần mềm sáng tạo với bản sắc sản phẩm rõ ràng."
+    },
+    "MetaphyProject is the umbrella for these three titles. It is not a fourth game. MetaphyDungeon is a dungeon-tool foundation in the DevTools family.": {
+        "id": "MetaphyProject adalah payung bagi ketiga judul ini, bukan game keempat. MetaphyDungeon merupakan fondasi alat dungeon dalam keluarga DevTools.",
+        "zh-CN": "MetaphyProject 是这三款游戏的总项目，并不是第四款游戏。MetaphyDungeon 是 DevTools 系列中的地牢工具基础。",
+        "es": "MetaphyProject reúne estos tres títulos; no es un cuarto juego. MetaphyDungeon es una base de herramientas de mazmorras dentro de la familia DevTools.",
+        "de": "MetaphyProject ist das Dach für diese drei Titel und kein viertes Spiel. MetaphyDungeon ist eine Grundlage für Dungeon-Tools innerhalb der DevTools-Familie.",
+        "fr": "MetaphyProject regroupe ces trois titres ; ce n’est pas un quatrième jeu. MetaphyDungeon est une base d’outils de donjon au sein de la famille DevTools.",
+        "ar": "MetaphyProject هو المظلّة التي تجمع هذه العناوين الثلاثة، وليس لعبة رابعة. MetaphyDungeon هو أساس لأدوات تصميم الزنزانات ضمن عائلة DevTools.",
+        "pt-BR": "MetaphyProject é o guarda-chuva desses três títulos, não um quarto jogo. MetaphyDungeon é uma base de ferramentas de masmorras dentro da família DevTools.",
+        "ja": "MetaphyProjectはこの3作品をまとめる枠組みであり、4作目のゲームではありません。MetaphyDungeonはDevToolsファミリーに属するダンジョン制作ツールの基盤です。",
+        "ru": "MetaphyProject объединяет эти три игры и не является четвёртой игрой. MetaphyDungeon — основа инструментов для создания подземелий в семействе DevTools.",
+        "th": "MetaphyProject เป็นกรอบรวมเกมทั้งสามเรื่องนี้ ไม่ใช่เกมเรื่องที่สี่ ส่วน MetaphyDungeon เป็นรากฐานเครื่องมือสร้างดันเจียนในกลุ่ม DevTools",
+        "vi": "MetaphyProject là hệ thống bao quát ba tựa game này, không phải trò chơi thứ tư. MetaphyDungeon là nền tảng công cụ tạo hầm ngục thuộc nhóm DevTools."
+    },
+    "Internal validation is separate from public game reviews. A checkpoint is evidence about a defined test run, not a product or player rating.": {
+        "id": "Validasi internal berbeda dari ulasan game publik. Sebuah checkpoint adalah bukti dari rangkaian pengujian tertentu, bukan peringkat produk atau pemain.",
+        "zh-CN": "内部验证与公开游戏评价是两回事。检查点记录的是特定测试运行的证据，并非产品评分或玩家评分。",
+        "es": "La validación interna es distinta de las reseñas públicas. Un punto de control documenta una prueba concreta, no una calificación del producto ni de los jugadores.",
+        "de": "Interne Validierung ist von öffentlichen Spielerezensionen getrennt. Ein Checkpoint dokumentiert einen bestimmten Testlauf und ist weder eine Produkt- noch eine Spielerbewertung.",
+        "fr": "La validation interne est distincte des avis publics sur les jeux. Un point de contrôle documente un test précis, et non une note de produit ou de joueur.",
+        "ar": "يختلف التحقق الداخلي عن مراجعات الألعاب العامة. نقطة التحقق هي دليل على تشغيل اختبار محدد، وليست تقييماً للمنتج أو للاعبين.",
+        "pt-BR": "A validação interna é diferente das avaliações públicas dos jogos. Um checkpoint registra evidências de uma execução de teste específica, não uma nota do produto ou dos jogadores.",
+        "ja": "内部検証は一般公開されるゲームレビューとは異なります。チェックポイントは特定のテスト実行の証拠であり、製品評価やプレイヤー評価ではありません。",
+        "ru": "Внутренняя проверка не является публичным обзором игры. Контрольная точка фиксирует результаты конкретного тестового запуска, а не рейтинг продукта или оценку игроков.",
+        "th": "การตรวจสอบภายในแยกจากรีวิวเกมสาธารณะ จุดตรวจสอบคือหลักฐานจากการทดสอบรอบที่กำหนด ไม่ใช่คะแนนผลิตภัณฑ์หรือคะแนนจากผู้เล่น",
+        "vi": "Việc kiểm định nội bộ khác với đánh giá trò chơi công khai. Một checkpoint là bằng chứng của một lần chạy thử cụ thể, không phải điểm xếp hạng sản phẩm hay đánh giá từ người chơi."
+    },
+    "A story-first, turn-based game experience within the MetaphyProject family. Detailed public information is pending.": {
+        "id": "Pengalaman game berbasis cerita dan turn-based dalam keluarga MetaphyProject. Informasi publik yang lebih rinci masih menunggu konfirmasi.",
+        "zh-CN": "MetaphyProject 系列中的一款以故事为核心的回合制游戏。更多公开信息有待确认。",
+        "es": "Una experiencia narrativa por turnos dentro de la familia MetaphyProject. La información pública detallada está pendiente.",
+        "de": "Ein storyorientiertes, rundenbasiertes Spielerlebnis innerhalb der MetaphyProject-Familie. Detaillierte öffentliche Informationen stehen noch aus.",
+        "fr": "Une expérience narrative au tour par tour au sein de la famille MetaphyProject. Les informations publiques détaillées restent à confirmer.",
+        "ar": "تجربة لعب تعتمد على القصة والأدوار ضمن عائلة MetaphyProject. لا تزال التفاصيل العامة قيد التأكيد.",
+        "pt-BR": "Uma experiência de jogo narrativa e por turnos dentro da família MetaphyProject. As informações públicas detalhadas ainda estão pendentes.",
+        "ja": "MetaphyProjectファミリーに属する、ストーリー重視のターン制ゲームです。詳細な公開情報は準備中です。",
+        "ru": "Сюжетная пошаговая игра во вселенной MetaphyProject. Подробная публичная информация пока готовится.",
+        "th": "ประสบการณ์เกมเน้นเนื้อเรื่องและการเล่นแบบผลัดตาในตระกูล MetaphyProject ข้อมูลสาธารณะโดยละเอียดกำลังรอการยืนยัน",
+        "vi": "Trải nghiệm trò chơi theo lượt, lấy cốt truyện làm trọng tâm trong gia đình MetaphyProject. Thông tin công khai chi tiết sẽ được cập nhật sau."
+    },
+    "A PC-first RPG prototype focused on character systems, combat, progression and procedural worlds.": {
+        "id": "Prototipe RPG yang mengutamakan PC, berfokus pada sistem karakter, pertarungan, progresi, dan dunia prosedural.",
+        "zh-CN": "一款以 PC 为优先平台的 RPG 原型，重点关注角色系统、战斗、成长和程序生成世界。",
+        "es": "Un prototipo de RPG orientado primero a PC, centrado en sistemas de personajes, combate, progresión y mundos procedurales.",
+        "de": "Ein PC-orientierter RPG-Prototyp mit Fokus auf Charaktersysteme, Kampf, Fortschritt und prozedurale Welten.",
+        "fr": "Un prototype de RPG conçu d’abord pour PC, axé sur les systèmes de personnages, le combat, la progression et les mondes procéduraux.",
+        "ar": "نموذج أولي للعبة تقمّص أدوار موجه للحاسوب، يركّز على أنظمة الشخصيات والقتال والتقدم والعوالم المُولّدة إجرائياً.",
+        "pt-BR": "Um protótipo de RPG com foco inicial em PC, centrado em sistemas de personagens, combate, progressão e mundos procedurais.",
+        "ja": "キャラクターシステム、戦闘、成長、プロシージャル生成の世界に重点を置いた、PC向けRPGプロトタイプです。",
+        "ru": "Прототип RPG в первую очередь для ПК, ориентированный на системы персонажей, сражения, развитие и процедурно создаваемые миры.",
+        "th": "ต้นแบบเกม RPG ที่พัฒนาโดยเน้น PC เป็นหลัก มุ่งเน้นระบบตัวละคร การต่อสู้ ความก้าวหน้า และโลกที่สร้างขึ้นแบบโพรซีเยอร์",
+        "vi": "Bản mẫu RPG ưu tiên PC, tập trung vào hệ thống nhân vật, chiến đấu, phát triển và thế giới được tạo theo thủ tục."
     }
 };
 
