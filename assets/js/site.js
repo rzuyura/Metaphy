@@ -287,6 +287,20 @@
   };
 
   const pageCopy = {
+    'Skip to content': { id: 'Lewati ke konten', 'zh-CN': '跳转到内容', es: 'Saltar al contenido', hi: 'मुख्य सामग्री पर जाएँ', fr: 'Aller au contenu', ar: 'انتقل إلى المحتوى', 'pt-BR': 'Pular para o conteúdo', ja: 'コンテンツへスキップ' },
+    'Studio': { id: 'Studio', 'zh-CN': '工作室', es: 'Estudio', hi: 'स्टूडियो', fr: 'Studio', ar: 'الاستوديو', 'pt-BR': 'Estúdio', ja: 'スタジオ' },
+    'Games': { id: 'Game', 'zh-CN': '游戏', es: 'Juegos', hi: 'गेम', fr: 'Jeux', ar: 'الألعاب', 'pt-BR': 'Jogos', ja: 'ゲーム' },
+    'Portfolio': { id: 'Portofolio', 'zh-CN': '作品集', es: 'Portafolio', hi: 'पोर्टफोलियो', fr: 'Portfolio', ar: 'الأعمال', 'pt-BR': 'Portfólio', ja: 'ポートフォリオ' },
+    'Status': { id: 'Status', 'zh-CN': '状态', es: 'Estado', hi: 'स्थिति', fr: 'État', ar: 'الحالة', 'pt-BR': 'Status', ja: 'ステータス' },
+    'Versions': { id: 'Versi', 'zh-CN': '版本', es: 'Versiones', hi: 'संस्करण', fr: 'Versions', ar: 'الإصدارات', 'pt-BR': 'Versões', ja: 'バージョン' },
+    'Explore the work ↗': { id: 'Jelajahi karya ↗', 'zh-CN': '探索作品 ↗', es: 'Explorar el trabajo ↗', hi: 'काम देखें ↗', fr: 'Explorer les projets ↗', ar: 'استكشف الأعمال ↗', 'pt-BR': 'Explore os trabalhos ↗', ja: '作品を見る ↗' },
+    'Explore tools ↗': { id: 'Jelajahi alat ↗', 'zh-CN': '探索工具 ↗', es: 'Explorar herramientas ↗', hi: 'टूल देखें ↗', fr: 'Explorer les outils ↗', ar: 'استكشف الأدوات ↗', 'pt-BR': 'Explorar ferramentas ↗', ja: 'ツールを見る ↗' },
+    'Explore Metaphy games ↗': { id: 'Jelajahi game Metaphy ↗', 'zh-CN': '探索 Metaphy 游戏 ↗', es: 'Explorar juegos de Metaphy ↗', hi: 'Metaphy गेम देखें ↗', fr: 'Explorer les jeux Metaphy ↗', ar: 'استكشف ألعاب Metaphy ↗', 'pt-BR': 'Explorar jogos Metaphy ↗', ja: 'Metaphyのゲームを見る ↗' },
+    'View selected work →': { id: 'Lihat karya pilihan →', 'zh-CN': '查看精选作品 →', es: 'Ver trabajos seleccionados →', hi: 'चुने हुए काम देखें →', fr: 'Voir les projets sélectionnés →', ar: 'عرض الأعمال المختارة →', 'pt-BR': 'Ver trabalhos selecionados →', ja: '注目作品を見る →' },
+    'All games ↗': { id: 'Semua game ↗', 'zh-CN': '全部游戏 ↗', es: 'Todos los juegos ↗', hi: 'सभी गेम ↗', fr: 'Tous les jeux ↗', ar: 'جميع الألعاب ↗', 'pt-BR': 'Todos os jogos ↗', ja: 'すべてのゲーム ↗' },
+    'Game profile ↗': { id: 'Profil game ↗', 'zh-CN': '游戏介绍 ↗', es: 'Perfil del juego ↗', hi: 'गेम प्रोफ़ाइल ↗', fr: 'Fiche du jeu ↗', ar: 'ملف اللعبة ↗', 'pt-BR': 'Perfil do jogo ↗', ja: 'ゲーム紹介 ↗' },
+    'See project status ↗': { id: 'Lihat status proyek ↗', 'zh-CN': '查看项目状态 ↗', es: 'Ver el estado del proyecto ↗', hi: 'प्रोजेक्ट स्थिति देखें ↗', fr: 'Voir l’état du projet ↗', ar: 'اعرض حالة المشروع ↗', 'pt-BR': 'Ver status do projeto ↗', ja: 'プロジェクト状況を見る ↗' },
+    'DevTools': { id: 'DevTools', 'zh-CN': '开发工具', es: 'DevTools', hi: 'डेवटूल्स', fr: 'DevTools', ar: 'أدوات التطوير', 'pt-BR': 'DevTools', ja: '開発ツール' },
     'Build worlds.': {
       id: 'Bangun dunia.', 'zh-CN': '构建世界。', es: 'Construye mundos.', hi: 'दुनियाएँ बनाइए।',
       fr: 'Construire des mondes.', ar: 'ابنِ عوالم.', 'pt-BR': 'Construa mundos.', ja: '世界を創る。'
