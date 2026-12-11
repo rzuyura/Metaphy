@@ -1421,6 +1421,102 @@
         "ja": "Этот URL остаётся доступным, пока оцениваются название и перенос маршрута MetaphyDE. На данном этапе перенаправление не применяется.",
         "ru": "URL นี้ยังคงใช้งานได้ระหว่างประเมินชื่อและการย้ายเส้นทางของ MetaphyDE โดยจะไม่มีการเปลี่ยนเส้นทางในเฟสนี้",
         "th": "URL này vẫn khả dụng trong khi đánh giá tên gọi và việc chuyển đổi đường dẫn MetaphyDE. Giai đoạn này chưa áp dụng chuyển hướng."
+    },
+    "ASTProject is a separate software family developed under UnRenatx Studio. It is not part of the Metaphy original-game brand. The products below distinguish prototypes from future plans and unresolved concepts.": {
+        "id": "ASTProject adalah keluarga perangkat lunak terpisah yang dikembangkan di bawah UnRenatx Studio. ASTProject bukan bagian dari merek game orisinal Metaphy. Produk di bawah ini membedakan prototipe, rencana masa depan, dan konsep yang belum diputuskan.",
+        "zh-CN": "ASTProject es una familia de software independiente desarrollada bajo UnRenatx Studio. No forma parte de la marca de juegos originales Metaphy. Los productos siguientes distinguen entre prototipos, planes futuros y conceptos aún sin resolver.",
+        "es": "ASTProject ist eine eigenständige Softwarefamilie von UnRenatx Studio. Sie gehört nicht zur Marke Metaphy für Originalspiele. Die folgenden Produkte unterscheiden zwischen Prototypen, Zukunftsplänen und noch offenen Konzepten.",
+        "de": "ASTProject est une famille logicielle distincte développée par UnRenatx Studio. Elle ne fait pas partie de la marque de jeux originaux Metaphy. Les produits ci-dessous distinguent les prototypes, les projets futurs et les concepts encore à définir.",
+        "fr": "ASTProject هي عائلة برمجيات مستقلة تطورها UnRenatx Studio. وهي ليست جزءاً من علامة Metaphy للألعاب الأصلية. تميز المنتجات أدناه بين النماذج الأولية والخطط المستقبلية والمفاهيم التي لم تُحسم بعد.",
+        "ar": "ASTProject é uma família de software separada desenvolvida pela UnRenatx Studio. Ela não faz parte da marca de jogos originais Metaphy. Os produtos abaixo distinguem protótipos, planos futuros e conceitos ainda não definidos.",
+        "pt-BR": "ASTProjectはUnRenatx Studioが開発する独立したソフトウェアシリーズです。Metaphyのオリジナルゲームブランドには属しません。以下の製品では、プロトタイプ、将来計画、未確定の構想を区別しています。",
+        "ja": "ASTProject — отдельное семейство программного обеспечения, разрабатываемое UnRenatx Studio. Оно не входит в бренд оригинальных игр Metaphy. Ниже прототипы отделены от будущих планов и ещё не утверждённых концепций.",
+        "ru": "ASTProject เป็นกลุ่มซอฟต์แวร์แยกต่างหากที่พัฒนาโดย UnRenatx Studio ไม่ได้เป็นส่วนหนึ่งของแบรนด์เกมต้นฉบับ Metaphy ผลิตภัณฑ์ด้านล่างแยกให้เห็นระหว่างต้นแบบ แผนในอนาคต และแนวคิดที่ยังไม่ได้ข้อสรุป",
+        "th": "ASTProject là nhóm phần mềm riêng biệt do UnRenatx Studio phát triển. Nó không thuộc thương hiệu trò chơi nguyên bản Metaphy. Các sản phẩm dưới đây phân biệt rõ bản mẫu, kế hoạch tương lai và ý tưởng chưa được chốt."
+    },
+    "A CAD-like application concept. This project has not been uploaded to the public GitHub repository.": {
+        "id": "Konsep aplikasi bergaya CAD. Proyek ini belum diunggah ke repositori GitHub publik.",
+        "zh-CN": "Concepto de aplicación similar a CAD. Este proyecto aún no se ha subido al repositorio público de GitHub.",
+        "es": "Konzept für eine CAD-ähnliche Anwendung. Dieses Projekt wurde noch nicht in das öffentliche GitHub-Repository hochgeladen.",
+        "de": "Concept d’application de type CAO. Ce projet n’a pas encore été téléversé dans le dépôt GitHub public.",
+        "fr": "مفهوم لتطبيق يشبه برامج CAD. لم يُرفع هذا المشروع إلى مستودع GitHub العام بعد.",
+        "ar": "Conceito de aplicativo semelhante a CAD. Este projeto ainda não foi enviado ao repositório público do GitHub.",
+        "pt-BR": "CADに似たアプリケーションの構想です。このプロジェクトはまだ公開GitHubリポジトリにアップロードされていません。",
+        "ja": "Концепция приложения, похожего на CAD. Этот проект ещё не загружен в публичный репозиторий GitHub.",
+        "ru": "แนวคิดแอปพลิเคชันลักษณะคล้าย CAD โครงการนี้ยังไม่ได้อัปโหลดไปยังคลัง GitHub สาธารณะ",
+        "th": "Ý tưởng ứng dụng kiểu CAD. Dự án này chưa được tải lên kho GitHub công khai."
+    },
+    "Novel editor. The canonical public name is still under consideration.": {
+        "id": "Editor novel. Nama publik kanonisnya masih dipertimbangkan.",
+        "zh-CN": "Editor de novelas. El nombre público definitivo aún está en consideración.",
+        "es": "Roman-Editor. Der endgültige öffentliche Name wird noch geprüft.",
+        "de": "Éditeur de romans. Le nom public officiel est encore à l’étude.",
+        "fr": "محرر للروايات. لا يزال الاسم العام المعتمد قيد الدراسة.",
+        "ar": "Editor de romances. O nome público oficial ainda está em avaliação.",
+        "pt-BR": "小説エディターです。正式な公開名称はまだ検討中です。",
+        "ja": "Редактор романов. Окончательное публичное название ещё рассматривается.",
+        "ru": "เอดิเตอร์สำหรับเขียนนิยาย โดยชื่อทางการสำหรับเผยแพร่ยังอยู่ระหว่างการพิจารณา",
+        "th": "Trình biên tập tiểu thuyết. Tên chính thức để công bố vẫn đang được cân nhắc."
+    },
+    "Future software concept. Its product type has not yet been defined.": {
+        "id": "Konsep perangkat lunak masa depan. Jenis produknya belum ditentukan.",
+        "zh-CN": "Concepto de software futuro. Su tipo de producto aún no está definido.",
+        "es": "Zukünftiges Softwarekonzept. Die Produktart wurde noch nicht festgelegt.",
+        "de": "Concept de logiciel futur. Le type de produit n’a pas encore été défini.",
+        "fr": "مفهوم برمجي مستقبلي. لم يُحدد نوع المنتج بعد.",
+        "ar": "Conceito de software futuro. O tipo de produto ainda não foi definido.",
+        "pt-BR": "将来に向けたソフトウェア構想です。製品の種類はまだ定義されていません。",
+        "ja": "Будущая концепция программного обеспечения. Тип продукта ещё не определён.",
+        "ru": "แนวคิดซอฟต์แวร์ในอนาคต โดยยังไม่ได้กำหนดประเภทผลิตภัณฑ์",
+        "th": "Ý tưởng phần mềm trong tương lai. Loại sản phẩm vẫn chưa được xác định."
+    },
+    "Image editor prototype. Future ambitions are not presented as current implemented features.": {
+        "id": "Prototipe editor gambar. Ambisi pengembangan di masa depan tidak disajikan sebagai fitur yang sudah diterapkan saat ini.",
+        "zh-CN": "Prototipo de editor de imágenes. Las ambiciones futuras no se presentan como funciones ya implementadas.",
+        "es": "Prototyp eines Bildeditors. Zukünftige Ziele werden nicht als bereits implementierte Funktionen dargestellt.",
+        "de": "Prototype d’éditeur d’images. Les ambitions futures ne sont pas présentées comme des fonctionnalités déjà implémentées.",
+        "fr": "نموذج أولي لمحرر صور. لا تُعرض الطموحات المستقبلية على أنها ميزات منفذة حالياً.",
+        "ar": "Protótipo de editor de imagens. As ambições futuras não são apresentadas como recursos já implementados.",
+        "pt-BR": "画像エディターのプロトタイプです。将来の目標を、現時点で実装済みの機能として紹介していません。",
+        "ja": "Прототип графического редактора. Будущие планы не представлены как уже реализованные функции.",
+        "ru": "ต้นแบบโปรแกรมแก้ไขภาพ โดยไม่นำเสนอเป้าหมายในอนาคตราวกับเป็นฟีเจอร์ที่พัฒนาเสร็จแล้ว",
+        "th": "Bản mẫu trình chỉnh sửa hình ảnh. Các mục tiêu tương lai không được trình bày như tính năng đã triển khai hiện tại."
+    },
+    "Planned rigging tool under the ASTProject software family.": {
+        "id": "Alat rigging yang direncanakan dalam keluarga perangkat lunak ASTProject.",
+        "zh-CN": "Herramienta de rigging prevista dentro de la familia de software ASTProject.",
+        "es": "Geplantes Rigging-Tool innerhalb der ASTProject-Softwarefamilie.",
+        "de": "Outil de rigging prévu au sein de la famille logicielle ASTProject.",
+        "fr": "أداة للهيكلة والتحريك مخطط لها ضمن عائلة برمجيات ASTProject.",
+        "ar": "Ferramenta de rigging planejada para a família de software ASTProject.",
+        "pt-BR": "ASTProjectソフトウェアシリーズで計画されているリギングツールです。",
+        "ja": "Планируемый инструмент риггинга в семействе программ ASTProject.",
+        "ru": "เครื่องมือริกกิงที่วางแผนไว้ภายใต้กลุ่มซอฟต์แวร์ ASTProject",
+        "th": "Công cụ rigging được lên kế hoạch trong nhóm phần mềm ASTProject."
+    },
+    "Planned super-lightweight video editor. SL means Super Lightweight.": {
+        "id": "Editor video super ringan yang direncanakan. SL berarti Super Lightweight.",
+        "zh-CN": "Editor de vídeo superligero previsto. SL significa Super Lightweight.",
+        "es": "Geplanter besonders leichter Videoeditor. SL steht für Super Lightweight.",
+        "de": "Éditeur vidéo ultra-léger prévu. SL signifie Super Lightweight.",
+        "fr": "محرر فيديو خفيف للغاية قيد التخطيط. يشير SL إلى Super Lightweight.",
+        "ar": "Editor de vídeo superleve planejado. SL significa Super Lightweight.",
+        "pt-BR": "超軽量ビデオエディターとして計画されています。SLはSuper Lightweightの略です。",
+        "ja": "Планируемый сверхлёгкий видеоредактор. SL означает Super Lightweight.",
+        "ru": "โปรแกรมตัดต่อวิดีโอน้ำหนักเบาพิเศษที่วางแผนไว้ SL ย่อมาจาก Super Lightweight",
+        "th": "Trình chỉnh sửa video siêu nhẹ đang được lên kế hoạch. SL là viết tắt của Super Lightweight."
+    },
+    "ASTProject belongs to UnRenatx Studio, not to Metaphy. Product descriptions and development states will be expanded only when confirmed.": {
+        "id": "ASTProject berada di bawah UnRenatx Studio, bukan Metaphy. Deskripsi produk dan status pengembangannya hanya akan diperluas setelah dikonfirmasi.",
+        "zh-CN": "ASTProject pertenece a UnRenatx Studio, no a Metaphy. Las descripciones de productos y sus estados de desarrollo solo se ampliarán cuando estén confirmados.",
+        "es": "ASTProject gehört zu UnRenatx Studio, nicht zu Metaphy. Produktbeschreibungen und Entwicklungsstände werden erst nach Bestätigung erweitert.",
+        "de": "ASTProject appartient à UnRenatx Studio, et non à Metaphy. Les descriptions des produits et leur état de développement ne seront détaillés qu’après confirmation.",
+        "fr": "تنتمي ASTProject إلى UnRenatx Studio وليس إلى Metaphy. لن تُوسّع أوصاف المنتجات وحالات تطويرها إلا بعد تأكيدها.",
+        "ar": "ASTProject pertence à UnRenatx Studio, não à Metaphy. As descrições dos produtos e seus estados de desenvolvimento só serão ampliados após confirmação.",
+        "pt-BR": "ASTProjectはMetaphyではなくUnRenatx Studioに属します。製品説明や開発状況は、確認が取れた場合にのみ詳しく掲載します。",
+        "ja": "ASTProject относится к UnRenatx Studio, а не к Metaphy. Описания продуктов и статусы разработки будут расширяться только после подтверждения.",
+        "ru": "ASTProject อยู่ภายใต้ UnRenatx Studio ไม่ใช่ Metaphy โดยจะเพิ่มรายละเอียดผลิตภัณฑ์และสถานะการพัฒนาเมื่อได้รับการยืนยันแล้วเท่านั้น",
+        "th": "ASTProject thuộc UnRenatx Studio, không thuộc Metaphy. Mô tả sản phẩm và trạng thái phát triển chỉ được mở rộng khi đã xác nhận."
     }
 };
 
