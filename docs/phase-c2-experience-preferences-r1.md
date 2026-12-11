@@ -1,6 +1,6 @@
 # Phase C2 — Experience Preferences & Localization Foundation R1
 
-**Status:** Implemented on the development branch; browser and device validation pending.  
+**Status:** C2 preferences and core localization implemented on the development branch. Isolated Chromium interaction checks completed; broader accessibility and low-memory device QA remain pending.  
 **Branch:** \`metaphy-portfolio-dev-v2-x\`  
 **Production boundary:** No production branch, Cloudflare setting, stable URL or deployment was changed.
 
@@ -33,7 +33,7 @@ Deliver a shared website experience layer that works across the 12 public routes
 
 When no saved locale exists, the site attempts to match a supported browser language. English is the fallback when no supported browser language is found. The selector itself offers the twelve locales above.
 
-**Localization coverage boundary:** all preference-interface labels and descriptions are translated for the twelve locales. Shared navigation and 36 key heading, hero, action and product-summary phrases also have entries in each locale. Detailed project descriptions and long-form copy without a translation entry remain in English. This phase establishes the locale mechanism and first copy layer; it does not claim that every paragraph on every route has been fully translated.
+**Localization coverage boundary:** all 26 preference-interface labels/descriptions are translated for the twelve locales. The page-copy catalogue contains 124 entries, including 94 unique long-form text strings extracted from the 12 public routes. Every one of those 94 long-form strings has a non-empty translation in all 11 non-English locales. Some short labels, SEO metadata, page titles, Open Graph descriptions, and text fragments not present in the catalogue may still remain in English; a full metadata and short-label localization audit is still pending.
 ## 3. Appearance behavior
 
 - Fresh preference default: \`system\`.
@@ -105,12 +105,20 @@ Key implementation commits:
 
 - Initial experience layer: `902572e3235eb0dee2b0a83306a6cdfc23934ac5`.
 - Navigation translation catalogue: `df146e7f01c59194348777cc1efbb97718b7b445`.
+- Studio overview and product taxonomy translations: `ba9852ea9e849eb67ba754a4a03b20e2b1828e48`.
+- MetaphyProject and game-profile translations: `f944d8671568a7e3b917a3b7582b577d20b23fa6`.
+- RPG, DevTools and legacy Dungeon translations: `c1b6911adaa4e17a9c7a538afd281986ca12f2d8`.
+- ASTProject catalogue translations: `022e7ce29d9b428f1e3b7d122ec8949ef8baebaf`.
+- Portfolio and creative-method translations: `a6f241a090213ec2a347e987da2f47ca95a9638a`.
+- Status and changelog translations: `df2f1c77ff3b6b09f4d0371cd8308745126a05a9`.
+- Vietnamese coverage completion patches: `cd7826b915a07c5a2820ee927a15786f497cc2fc`, `ee998306dcfbee32d4c1ea2cfe00b7cfbe2665a3`, `0785620b19110813ffef409ce6f8999ae10992de`, `f81aef52dc82f00e4d4ce3dbb159c6121f9685c0`.
 - Core product-summary translations across all twelve locales: `72c4f8e0d09ab425b0b13d24bd1022373f2c9f87`.
 - Documentation coverage update: `c69bf742cbd5875d96c7c52ad21d526263770af2`.
 - Twelve-language expansion and replacement of the previously supported Hindi locale: `cb8c69ef09f7706f2165ce8567806eb2e3c73785`.
 - Thai label correction: `f38d0d5ac4afff6965b50bd67b53302ce0e8c055`.
 - README language catalog update: `2b58220f5ae6b3d32d465fc3a5c58944e189f60d`; 36-phrase coverage update: `0c9083baf78f6e0d1ee3f0da5ac627d1342e824a`.
 - C2 language table and simulated-flow verification update: `b59ef04b3241472c3503d725dae932d7ae579dec`.
+- Mobile ticker overflow hardening: final CSS commit `4cb4a72ba8a78613cffc6a5c3fb51d6023cd95c5` (intermediate investigation commit `313ffd56093bcaa858b47d3a1534013c793263b8`).
 ## 8. Verification record
 
 **Source-level observations:**
@@ -124,7 +132,8 @@ Key implementation commits:
 - The shared script passed a JavaScript syntax compilation check.
 - All twelve locale dictionaries contain all 26 required preferences-interface labels and descriptions.
 - Shared navigation and key actions are included in the localized text catalogue.
-- All 36 content-catalogue entries have a non-empty translation for each of the 11 non-English locales.
+- The source catalogue contains 124 page-copy entries; all 94 unique long-form text nodes extracted from the 12 public routes are mapped.
+- All 124 catalogue entries have non-empty values for all 11 non-English locales.
 - The source defines three appearance choices, four rendering choices, local-storage error handling, RTL direction for Arabic and the runtime preference-change event.
 
 **Simulated preference-flow checks (mock DOM / browser APIs):**
@@ -137,24 +146,44 @@ Key implementation commits:
 - A legacy saved `hi` locale is rejected and falls back to a supported locale; no Hindi locale option or Hindi translation entries remain in the code.
 - System appearance responds to a simulated operating-system color-scheme change.
 
-These are logic-level checks with mocked DOM/browser APIs, not real-browser visual or accessibility QA.
+**Simulated preference-flow checks (mock DOM / browser APIs):**
+
+- Fresh browser locale `de-DE` resolves to `de`.
+- Choosing Dark, Russian and Low-Remix updates the preference state and stores the expected JSON under the local storage key.
+- Reinitializing the script with the same storage restores Dark / Russian / Low-Remix.
+- Selecting Arabic applies document direction `rtl`.
+- A browser storage exception is handled and the session-only warning is surfaced.
+- A legacy saved `hi` locale is rejected and falls back to a supported locale; no Hindi locale option or Hindi translation entries remain in the code.
+- System appearance responds to a simulated operating-system color-scheme change.
+
+**Isolated Chromium checks against the exact development-branch source (not a deployment):**
+
+- Settings dialog opened successfully with exactly three theme choices, four render choices and twelve language options; Hindi was absent.
+- System appearance followed simulated `prefers-color-scheme` changes from Light to Dark and back to Light.
+- Explicit Dark and Light choices applied their respective page palettes.
+- German and Vietnamese headings changed to their localized text; Arabic applied RTL document direction.
+- Theme / locale / render-mode preferences were saved in local storage and restored after a page reload.
+- Escape closed the native preferences dialog.
+- At a 390×844 viewport the preferences dialog remained within the viewport. The animated ticker enlarged the document's reported `scrollWidth`, but root clipping and `.site-shell` clipping kept horizontal scroll position at zero.
+- A 1440px desktop viewport also reported no horizontal page movement during the scroll attempt.
+- No JavaScript page errors were recorded in the isolated browser run.
+
+These browser checks used an isolated Chromium session and source fetched from immutable GitHub commits. They do not constitute QA on the user's 4 GB PC.
 
 **Not verified yet:**
 
-- No browser rendering or click-through was run.
-- Theme behavior has not yet been checked across operating systems or browser color-scheme changes.
-- Locale changes, RTL flow, persistence after reload, storage-denied behavior and all twelve translation outputs still need browser QA.
-- Keyboard-only, screen-reader, contrast, 320px/390px/768px/1024px/1280px/1440px viewport checks remain pending.
-- No GPU capability detection or WebGPU/WebGL2 rendering was implemented or tested.
+- Full keyboard-only navigation through the whole site, screen-reader behavior, contrast checks and manual visual QA across all 12 routes.
+- Full localization of page titles, SEO/Open Graph metadata, all short labels and every split inline text fragment. The 94 long-form content strings are translated, but this remaining audit is not complete.
+- QA on the user's low-memory PC or a representative physical low-memory device.
+- GPU capability detection, WebGPU activation, WebGL2 fallback or actual Low-Remix rendering behavior.
 - No GitHub Actions workflow was run.
 - No Cloudflare preview or production deployment was created.
 
-This is an implementation record, not an end-to-end PASS.
+This is a source and isolated-browser validation record, not a full cross-device end-to-end PASS.
 
 ## 9. Next slice
 
-1. Expand the translation catalogue to cover remaining long-form copy on every public route.
-2. Run lightweight browser QA on a low-memory device before any heavy runtime validation.
-3. Integrate render-mode preferences with the later runtime layer, including Standard / Medium / High and Low-Remix behavior.
-4. Evaluate WebGPU capability detection and WebGL2 fallback only when the runtime phase begins.
+1. Finish the metadata and remaining short-label localization audit.
+2. Run accessibility and broader viewport checks in a supported browser/device environment; keep heavy runtime tests off the user's 4 GB PC.
+3. Begin the separate renderer phase only after the C2 preference and accessibility contract is signed off: Standard / Medium / High, WebGPU with WebGL2 fallback, and Low-Remix behavior.
 
