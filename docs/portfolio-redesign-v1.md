@@ -47,9 +47,13 @@ The page should communicate creative and technical range without pretending plan
 - `assets/js/portfolio.js` (new)
 - `docs/portfolio-redesign-v1.md` (new)
 
+## Preview deployment
+
+Cloudflare Pages project `metaphy` previously had preview deployments disabled. The project is now configured to generate preview deployments only for `metaphy-portfolio-dev-v1-x`; the production branch remains `openai-business-profile-verification`. This isolates the portfolio preview from the public production site.
+
 ## Verification status
 
-Not yet browser-tested in this environment. Before production merge, manually check:
+Source changes are committed. Browser layout and interaction checks are not yet complete. Before production merge, manually check:
 - Desktop layout around 1440 px and 1280 px.
 - Tablet layout around 768 px.
 - Mobile layout around 390 px and 320 px.
