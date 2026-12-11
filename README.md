@@ -56,6 +56,6 @@ The shared experience layer is available on all 12 public routes:
 
 **Runtime boundary:** render-mode selection is a saved preference only. WebGPU activation, WebGL2 fallback and Low-Remix rendering behavior are not implemented in C2; they belong to the later runtime phase.
 
-**Localization boundary:** the preference UI, shared navigation and initial key headings/hero copy have localized entries. Text not yet present in the translation catalogue intentionally remains in English; this phase does not claim complete long-form translation coverage.
+**Localization boundary:** the preference UI has all 26 interface labels/descriptions translated across all 12 languages. Shared navigation and 36 key heading, hero, action and product-summary phrases also have entries in every locale. Detailed project paragraphs not yet in the translation catalogue intentionally remain in English; full long-form translation coverage is still pending.
 
 Implementation record: [`docs/phase-c2-experience-preferences-r1.md`](docs/phase-c2-experience-preferences-r1.md).
