@@ -18,20 +18,22 @@ Deliver a shared website experience layer that works across the 12 public routes
 
 | Locale | Language | Notes |
 |---|---|---|
-| \`en\` | English | Fallback language |
-| \`zh-CN\` | Simplified Chinese | Chinese-language coverage |
-| \`es\` | Spanish | International |
-| \`hi\` | Hindi | International / regional |
-| \`fr\` | French | International |
-| \`ar\` | Arabic | RTL document direction enabled |
-| \`pt-BR\` | Portuguese (Brazil) | Brazilian Portuguese |
-| \`ja\` | Japanese | Japanese |
-| \`id\` | Bahasa Indonesia | Developer-origin language |
+| `en` | English | Fallback language |
+| `zh-CN` | Simplified Chinese | Chinese-language coverage |
+| `es` | Spanish | International |
+| `de` | German | International |
+| `fr` | French | International |
+| `ar` | Arabic | RTL document direction enabled |
+| `pt-BR` | Portuguese (Brazil) | International |
+| `ja` | Japanese | Japanese |
+| `id` | Bahasa Indonesia | Developer-origin language |
+| `ru` | Russian | International |
+| `th` | Thai | International / regional |
+| `vi` | Vietnamese | International / regional |
 
 When no saved locale exists, the site attempts to match a supported browser language. English is the fallback when no supported browser language is found. The selector itself offers the twelve locales above.
 
-**Localization coverage boundary:** the settings interface, shared navigation, and the initial set of key headings and hero phrases have localized entries. Detailed project descriptions and long-form copy without a translation entry remain in English. C2 therefore establishes the locale mechanism and first copy layer; it does not claim that every paragraph on every route has been fully translated.
-
+**Localization coverage boundary:** all preference-interface labels and descriptions are translated for the twelve locales. Shared navigation and 30 key heading, hero and action phrases also have entries in each locale. Detailed project descriptions and long-form copy without a translation entry remain in English. This phase establishes the locale mechanism and first copy layer; it does not claim that every paragraph on every route has been fully translated.
 ## 3. Appearance behavior
 
 - Fresh preference default: \`system\`.
@@ -113,6 +115,18 @@ Preferences stay in local browser storage. They are not sent to an account or se
 - All twelve locale dictionaries contain all 26 required preferences-interface labels and descriptions.
 - Shared navigation and key actions are included in the localized text catalogue.
 - The source defines three appearance choices, four rendering choices, local-storage error handling, RTL direction for Arabic and the runtime preference-change event.
+
+**Simulated preference-flow checks (mock DOM / browser APIs):**
+
+- Fresh browser locale `de-DE` resolves to `de`.
+- Choosing Dark, Russian and Low-Remix updates the preference state and stores the expected JSON under the local storage key.
+- Reinitializing the script with the same storage restores Dark / Russian / Low-Remix.
+- Selecting Arabic applies document direction `rtl`.
+- A browser storage exception is handled and the session-only warning is surfaced.
+- A legacy saved `hi` locale is rejected and falls back to a supported locale; no Hindi locale option or Hindi translation entries remain in the code.
+- System appearance responds to a simulated operating-system color-scheme change.
+
+These are logic-level checks with mocked DOM/browser APIs, not real-browser visual or accessibility QA.
 
 **Not verified yet:**
 
