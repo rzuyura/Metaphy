@@ -19,3 +19,30 @@
 .creator-links a:hover{border-color:var(--acid);color:var(--acid)}
 @media(max-width:900px){.identity-grid{grid-template-columns:1fr 1fr}}
 @media(max-width:680px){.identity-grid{grid-template-columns:1fr}.identity-item{min-height:0;padding:23px}.identity-heading{margin-bottom:25px}}
+
+/* Phase C1 — ecosystem information architecture */
+.nav{gap:clamp(12px,1.55vw,22px)}
+.nav a{font-size:10px;white-space:nowrap}
+.game-grid-three{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.game-grid-three .game-art{height:220px;padding:18px 20px}
+.game-grid-three .cover-glyph{font-size:112px;top:44px}
+.game-grid-three .cover-name{left:20px;bottom:57px;font-size:17px}
+.game-grid-three .cover-bottom{right:18px;bottom:20px;font-size:6px}
+.game-grid-three .game-info{padding:19px}
+.game-grid-three .game-title-row{align-items:flex-start;flex-direction:column;gap:8px}
+.game-grid-three .game-title-row h3{font-size:19px}
+.game-grid-three .game-info>p{min-height:82px;font-size:11px}
+.game-grid-three .game-metrics{grid-template-columns:1fr 1fr;gap:10px}
+.game-grid-three .game-metrics div:last-child{grid-column:1/-1}
+.art-unmemorized:before{background:radial-gradient(circle at 52% 50%,rgba(90,125,190,.35),transparent 42%),linear-gradient(130deg,#1e293c,#14141a 70%)}
+.ecosystem-grid-section{padding-top:80px;padding-bottom:95px}
+.ecosystem-entry-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.ecosystem-entry{padding:29px;background:var(--panel);border:1px solid var(--line);display:flex;flex-direction:column;align-items:flex-start;min-height:250px}
+.ecosystem-entry h3{font:600 clamp(27px,3vw,36px)/1.08 var(--display);letter-spacing:-.05em;margin:4px 0 14px}
+.ecosystem-entry p:not(.eyebrow){font-size:12px;line-height:1.85;color:var(--muted);margin:0 0 22px;max-width:560px}
+.ecosystem-entry .text-link{margin-top:auto}
+.ecosystem-entry-ast{background:linear-gradient(140deg,rgba(173,148,255,.09),transparent 65%),var(--panel)}
+.portfolio-ecosystem-links{margin-top:25px}
+@media(max-width:1180px){.header-cta{display:none}.nav{gap:13px}.nav a{font-size:9px}}
+@media(max-width:900px){.nav{gap:12px}.nav a{font-size:9px}.game-grid-three{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.game-grid-three{grid-template-columns:1fr}.game-grid-three .game-art{height:245px}.game-grid-three .game-info>p{min-height:0}.ecosystem-entry-grid{grid-template-columns:1fr}.ecosystem-entry{min-height:0;padding:23px}.nav{gap:17px}.nav a{font-size:12px}}

@@ -2,9 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://metaphy.pages.dev/</loc></url>
   <url><loc>https://metaphy.pages.dev/games.html</loc></url>
+  <url><loc>https://metaphy.pages.dev/games/metaphyproject.html</loc></url>
+  <url><loc>https://metaphy.pages.dev/games/metaphy-rememorized.html</loc></url>
+  <url><loc>https://metaphy.pages.dev/games/metaphy-unmemorized.html</loc></url>
+  <url><loc>https://metaphy.pages.dev/games/metaphy-rpg.html</loc></url>
+  <url><loc>https://metaphy.pages.dev/devtools.html</loc></url>
+  <url><loc>https://metaphy.pages.dev/games/metaphydungeon.html</loc></url>
+  <url><loc>https://metaphy.pages.dev/astproject.html</loc></url>
   <url><loc>https://metaphy.pages.dev/portfolio.html</loc></url>
   <url><loc>https://metaphy.pages.dev/status.html</loc></url>
   <url><loc>https://metaphy.pages.dev/changelog.html</loc></url>
-  <url><loc>https://metaphy.pages.dev/games/metaphyproject.html</loc></url>
-  <url><loc>https://metaphy.pages.dev/games/metaphydungeon.html</loc></url>
 </urlset>
