@@ -1424,7 +1424,8 @@
         "pt-BR": "既存ルートは継続性を保つために維持されています。MetaphyDungeonはMetaphy開発ツールエコシステムに属する旧来のダンジョン編集基盤であり、MetaphyProjectの独立したゲームタイトルではありません。",
         "ja": "Этот существующий маршрут сохранён для совместимости. MetaphyDungeon — прежняя основа редактирования подземелий в экосистеме инструментов разработки Metaphy, а не отдельная игра MetaphyProject.",
         "ru": "คงเส้นทางเดิมนี้ไว้เพื่อความต่อเนื่อง MetaphyDungeon เป็นรากฐานการแก้ไขดันเจียนรุ่นเดิมในระบบนิเวศเครื่องมือพัฒนา Metaphy ไม่ใช่ชื่อเกมแยกต่างหากภายใต้ MetaphyProject",
-        "th": "Đường dẫn hiện có này được giữ lại để đảm bảo tính liên tục. MetaphyDungeon là nền tảng chỉnh sửa hầm ngục đời cũ trong hệ sinh thái công cụ phát triển Metaphy, không phải tựa game riêng thuộc MetaphyProject."
+        "th": "Đường dẫn hiện có này được giữ lại để đảm bảo tính liên tục. MetaphyDungeon là nền tảng chỉnh sửa hầm ngục đời cũ trong hệ sinh thái công cụ phát triển Metaphy, không phải tựa game riêng thuộc MetaphyProject.",
+        "vi": "Đường dẫn hiện có này được giữ lại để đảm bảo tính liên tục. MetaphyDungeon là nền tảng chỉnh sửa hầm ngục đời cũ trong hệ sinh thái công cụ phát triển Metaphy, không phải tựa game riêng thuộc MetaphyProject."
     },
     "The foundation supports dungeon authoring and reusable systems for MetaphyRPG. Its public product naming relationship to the planned MetaphyDE route is still being resolved, so this compatibility page remains available while the information architecture is migrated.": {
         "id": "Fondasi ini mendukung pembuatan dungeon dan sistem yang dapat digunakan kembali untuk MetaphyRPG. Hubungan nama produk publiknya dengan rute MetaphyDE yang direncanakan masih ditentukan, sehingga halaman kompatibilitas ini tetap tersedia selama migrasi arsitektur informasi.",
@@ -1436,7 +1437,8 @@
         "pt-BR": "この基盤はMetaphyRPG向けのダンジョン制作と再利用可能なシステムを支えます。MetaphyDE予定ルートとの公開上の製品名の関係はまだ調整中のため、情報アーキテクチャの移行中も互換ページを維持します。",
         "ja": "Основа поддерживает создание подземелий и повторно используемые системы для MetaphyRPG. Публичная связь названия продукта с планируемым маршрутом MetaphyDE ещё уточняется, поэтому эта страница совместимости остаётся доступной во время миграции информационной архитектуры.",
         "ru": "รากฐานนี้รองรับการสร้างดันเจียนและระบบที่นำกลับมาใช้ใหม่ได้สำหรับ MetaphyRPG ความสัมพันธ์ของชื่อผลิตภัณฑ์ต่อสาธารณะกับเส้นทาง MetaphyDE ที่วางแผนไว้ยังอยู่ระหว่างการสรุป จึงคงหน้าความเข้ากันได้นี้ไว้ระหว่างย้ายสถาปัตยกรรมข้อมูล",
-        "th": "Nền tảng này hỗ trợ tạo hầm ngục và các hệ thống có thể tái sử dụng cho MetaphyRPG. Mối quan hệ tên sản phẩm công khai với đường dẫn MetaphyDE dự kiến vẫn đang được xác định, vì vậy trang tương thích này tiếp tục hoạt động trong quá trình chuyển đổi kiến trúc thông tin."
+        "th": "Nền tảng này hỗ trợ tạo hầm ngục và các hệ thống có thể tái sử dụng cho MetaphyRPG. Mối quan hệ tên sản phẩm công khai với đường dẫn MetaphyDE dự kiến vẫn đang được xác định, vì vậy trang tương thích này tiếp tục hoạt động trong quá trình chuyển đổi kiến trúc thông tin.",
+        "vi": "Nền tảng này hỗ trợ tạo hầm ngục và các hệ thống có thể tái sử dụng cho MetaphyRPG. Mối quan hệ tên sản phẩm công khai với đường dẫn MetaphyDE dự kiến vẫn đang được xác định, vì vậy trang tương thích này tiếp tục hoạt động trong quá trình chuyển đổi kiến trúc thông tin."
     },
     "This URL remains available while the MetaphyDE naming and route migration are evaluated. No redirect is applied in this phase.": {
         "id": "URL ini tetap tersedia selama penamaan dan migrasi rute MetaphyDE dievaluasi. Tidak ada pengalihan yang diterapkan pada fase ini.",
@@ -1448,7 +1450,8 @@
         "pt-BR": "MetaphyDEの名称とルート移行を検討している間、このURLは引き続き利用できます。この段階ではリダイレクトを適用しません。",
         "ja": "Этот URL остаётся доступным, пока оцениваются название и перенос маршрута MetaphyDE. На данном этапе перенаправление не применяется.",
         "ru": "URL นี้ยังคงใช้งานได้ระหว่างประเมินชื่อและการย้ายเส้นทางของ MetaphyDE โดยจะไม่มีการเปลี่ยนเส้นทางในเฟสนี้",
-        "th": "URL này vẫn khả dụng trong khi đánh giá tên gọi và việc chuyển đổi đường dẫn MetaphyDE. Giai đoạn này chưa áp dụng chuyển hướng."
+        "th": "URL này vẫn khả dụng trong khi đánh giá tên gọi và việc chuyển đổi đường dẫn MetaphyDE. Giai đoạn này chưa áp dụng chuyển hướng.",
+        "vi": "URL này vẫn khả dụng trong khi đánh giá tên gọi và việc chuyển đổi đường dẫn MetaphyDE. Giai đoạn này chưa áp dụng chuyển hướng."
     },
     "ASTProject is a separate software family developed under UnRenatx Studio. It is not part of the Metaphy original-game brand. The products below distinguish prototypes from future plans and unresolved concepts.": {
         "id": "ASTProject adalah keluarga perangkat lunak terpisah yang dikembangkan di bawah UnRenatx Studio. ASTProject bukan bagian dari merek game orisinal Metaphy. Produk di bawah ini membedakan prototipe, rencana masa depan, dan konsep yang belum diputuskan.",
@@ -1460,7 +1463,8 @@
         "pt-BR": "ASTProjectはUnRenatx Studioが開発する独立したソフトウェアシリーズです。Metaphyのオリジナルゲームブランドには属しません。以下の製品では、プロトタイプ、将来計画、未確定の構想を区別しています。",
         "ja": "ASTProject — отдельное семейство программного обеспечения, разрабатываемое UnRenatx Studio. Оно не входит в бренд оригинальных игр Metaphy. Ниже прототипы отделены от будущих планов и ещё не утверждённых концепций.",
         "ru": "ASTProject เป็นกลุ่มซอฟต์แวร์แยกต่างหากที่พัฒนาโดย UnRenatx Studio ไม่ได้เป็นส่วนหนึ่งของแบรนด์เกมต้นฉบับ Metaphy ผลิตภัณฑ์ด้านล่างแยกให้เห็นระหว่างต้นแบบ แผนในอนาคต และแนวคิดที่ยังไม่ได้ข้อสรุป",
-        "th": "ASTProject là nhóm phần mềm riêng biệt do UnRenatx Studio phát triển. Nó không thuộc thương hiệu trò chơi nguyên bản Metaphy. Các sản phẩm dưới đây phân biệt rõ bản mẫu, kế hoạch tương lai và ý tưởng chưa được chốt."
+        "th": "ASTProject là nhóm phần mềm riêng biệt do UnRenatx Studio phát triển. Nó không thuộc thương hiệu trò chơi nguyên bản Metaphy. Các sản phẩm dưới đây phân biệt rõ bản mẫu, kế hoạch tương lai và ý tưởng chưa được chốt.",
+        "vi": "ASTProject là nhóm phần mềm riêng biệt do UnRenatx Studio phát triển. Nó không thuộc thương hiệu trò chơi nguyên bản Metaphy. Các sản phẩm dưới đây phân biệt rõ bản mẫu, kế hoạch tương lai và ý tưởng chưa được chốt."
     },
     "A CAD-like application concept. This project has not been uploaded to the public GitHub repository.": {
         "id": "Konsep aplikasi bergaya CAD. Proyek ini belum diunggah ke repositori GitHub publik.",
@@ -1472,7 +1476,8 @@
         "pt-BR": "CADに似たアプリケーションの構想です。このプロジェクトはまだ公開GitHubリポジトリにアップロードされていません。",
         "ja": "Концепция приложения, похожего на CAD. Этот проект ещё не загружен в публичный репозиторий GitHub.",
         "ru": "แนวคิดแอปพลิเคชันลักษณะคล้าย CAD โครงการนี้ยังไม่ได้อัปโหลดไปยังคลัง GitHub สาธารณะ",
-        "th": "Ý tưởng ứng dụng kiểu CAD. Dự án này chưa được tải lên kho GitHub công khai."
+        "th": "Ý tưởng ứng dụng kiểu CAD. Dự án này chưa được tải lên kho GitHub công khai.",
+        "vi": "Ý tưởng ứng dụng dạng CAD. Dự án này chưa được tải lên kho GitHub công khai."
     },
     "Novel editor. The canonical public name is still under consideration.": {
         "id": "Editor novel. Nama publik kanonisnya masih dipertimbangkan.",
@@ -1484,7 +1489,8 @@
         "pt-BR": "小説エディターです。正式な公開名称はまだ検討中です。",
         "ja": "Редактор романов. Окончательное публичное название ещё рассматривается.",
         "ru": "เอดิเตอร์สำหรับเขียนนิยาย โดยชื่อทางการสำหรับเผยแพร่ยังอยู่ระหว่างการพิจารณา",
-        "th": "Trình biên tập tiểu thuyết. Tên chính thức để công bố vẫn đang được cân nhắc."
+        "th": "Trình biên tập tiểu thuyết. Tên chính thức để công bố vẫn đang được cân nhắc.",
+        "vi": "Trình biên tập tiểu thuyết. Tên chính thức để công bố vẫn đang được cân nhắc."
     },
     "Future software concept. Its product type has not yet been defined.": {
         "id": "Konsep perangkat lunak masa depan. Jenis produknya belum ditentukan.",
@@ -1496,7 +1502,8 @@
         "pt-BR": "将来に向けたソフトウェア構想です。製品の種類はまだ定義されていません。",
         "ja": "Будущая концепция программного обеспечения. Тип продукта ещё не определён.",
         "ru": "แนวคิดซอฟต์แวร์ในอนาคต โดยยังไม่ได้กำหนดประเภทผลิตภัณฑ์",
-        "th": "Ý tưởng phần mềm trong tương lai. Loại sản phẩm vẫn chưa được xác định."
+        "th": "Ý tưởng phần mềm trong tương lai. Loại sản phẩm vẫn chưa được xác định.",
+        "vi": "Ý tưởng phần mềm trong tương lai. Loại sản phẩm vẫn chưa được xác định."
     },
     "Image editor prototype. Future ambitions are not presented as current implemented features.": {
         "id": "Prototipe editor gambar. Ambisi pengembangan di masa depan tidak disajikan sebagai fitur yang sudah diterapkan saat ini.",
@@ -1508,7 +1515,8 @@
         "pt-BR": "画像エディターのプロトタイプです。将来の目標を、現時点で実装済みの機能として紹介していません。",
         "ja": "Прототип графического редактора. Будущие планы не представлены как уже реализованные функции.",
         "ru": "ต้นแบบโปรแกรมแก้ไขภาพ โดยไม่นำเสนอเป้าหมายในอนาคตราวกับเป็นฟีเจอร์ที่พัฒนาเสร็จแล้ว",
-        "th": "Bản mẫu trình chỉnh sửa hình ảnh. Các mục tiêu tương lai không được trình bày như tính năng đã triển khai hiện tại."
+        "th": "Bản mẫu trình chỉnh sửa hình ảnh. Các mục tiêu tương lai không được trình bày như tính năng đã triển khai hiện tại.",
+        "vi": "Bản mẫu trình chỉnh sửa hình ảnh. Các mục tiêu tương lai không được trình bày như tính năng đã triển khai hiện tại."
     },
     "Planned rigging tool under the ASTProject software family.": {
         "id": "Alat rigging yang direncanakan dalam keluarga perangkat lunak ASTProject.",
@@ -1520,7 +1528,8 @@
         "pt-BR": "ASTProjectソフトウェアシリーズで計画されているリギングツールです。",
         "ja": "Планируемый инструмент риггинга в семействе программ ASTProject.",
         "ru": "เครื่องมือริกกิงที่วางแผนไว้ภายใต้กลุ่มซอฟต์แวร์ ASTProject",
-        "th": "Công cụ rigging được lên kế hoạch trong nhóm phần mềm ASTProject."
+        "th": "Công cụ rigging được lên kế hoạch trong nhóm phần mềm ASTProject.",
+        "vi": "Công cụ rigging được lên kế hoạch trong nhóm phần mềm ASTProject."
     },
     "Planned super-lightweight video editor. SL means Super Lightweight.": {
         "id": "Editor video super ringan yang direncanakan. SL berarti Super Lightweight.",
@@ -1532,7 +1541,8 @@
         "pt-BR": "超軽量ビデオエディターとして計画されています。SLはSuper Lightweightの略です。",
         "ja": "Планируемый сверхлёгкий видеоредактор. SL означает Super Lightweight.",
         "ru": "โปรแกรมตัดต่อวิดีโอน้ำหนักเบาพิเศษที่วางแผนไว้ SL ย่อมาจาก Super Lightweight",
-        "th": "Trình chỉnh sửa video siêu nhẹ đang được lên kế hoạch. SL là viết tắt của Super Lightweight."
+        "th": "Trình chỉnh sửa video siêu nhẹ đang được lên kế hoạch. SL là viết tắt của Super Lightweight.",
+        "vi": "Trình chỉnh sửa video siêu nhẹ đang được lên kế hoạch. SL là viết tắt của Super Lightweight."
     },
     "ASTProject belongs to UnRenatx Studio, not to Metaphy. Product descriptions and development states will be expanded only when confirmed.": {
         "id": "ASTProject berada di bawah UnRenatx Studio, bukan Metaphy. Deskripsi produk dan status pengembangannya hanya akan diperluas setelah dikonfirmasi.",
@@ -1544,7 +1554,8 @@
         "pt-BR": "ASTProjectはMetaphyではなくUnRenatx Studioに属します。製品説明や開発状況は、確認が取れた場合にのみ詳しく掲載します。",
         "ja": "ASTProject относится к UnRenatx Studio, а не к Metaphy. Описания продуктов и статусы разработки будут расширяться только после подтверждения.",
         "ru": "ASTProject อยู่ภายใต้ UnRenatx Studio ไม่ใช่ Metaphy โดยจะเพิ่มรายละเอียดผลิตภัณฑ์และสถานะการพัฒนาเมื่อได้รับการยืนยันแล้วเท่านั้น",
-        "th": "ASTProject thuộc UnRenatx Studio, không thuộc Metaphy. Mô tả sản phẩm và trạng thái phát triển chỉ được mở rộng khi đã xác nhận."
+        "th": "ASTProject thuộc UnRenatx Studio, không thuộc Metaphy. Mô tả sản phẩm và trạng thái phát triển chỉ được mở rộng khi đã xác nhận.",
+        "vi": "ASTProject thuộc UnRenatx Studio, không thuộc Metaphy. Mô tả sản phẩm và trạng thái phát triển chỉ được mở rộng khi đã xác nhận."
     },
     "Selected work across original games, development tools and creative software. Each project keeps its own identity and maturity status.": {
         "id": "Kumpulan karya terpilih yang mencakup game orisinal, alat pengembangan, dan perangkat lunak kreatif. Setiap proyek mempertahankan identitas dan status kematangannya sendiri.",
@@ -1556,7 +1567,8 @@
         "pt-BR": "オリジナルゲーム、開発ツール、クリエイティブソフトウェアの主な作品を紹介します。各プロジェクトは独自のアイデンティティと成熟度を保っています。",
         "ja": "Подборка работ: оригинальные игры, инструменты разработки и творческое ПО. Каждый проект сохраняет собственную идентичность и стадию зрелости.",
         "ru": "ผลงานคัดสรรจากเกมต้นฉบับ เครื่องมือพัฒนา และซอฟต์แวร์สร้างสรรค์ แต่ละโครงการยังคงมีอัตลักษณ์และระดับความพร้อมของตนเอง",
-        "th": "Các dự án tiêu biểu gồm trò chơi nguyên bản, công cụ phát triển và phần mềm sáng tạo. Mỗi dự án giữ bản sắc và mức độ hoàn thiện riêng."
+        "th": "Các dự án tiêu biểu gồm trò chơi nguyên bản, công cụ phát triển và phần mềm sáng tạo. Mỗi dự án giữ bản sắc và mức độ hoàn thiện riêng.",
+        "vi": "Các dự án tiêu biểu gồm trò chơi nguyên bản, công cụ phát triển và phần mềm sáng tạo. Mỗi dự án giữ bản sắc và mức độ hoàn thiện riêng."
     },
     "The work spans three areas: original games, tools that support game development, and separate creative software concepts. Planned scope is kept distinct from prototypes and validated implementation.": {
         "id": "Karya ini mencakup tiga bidang: game orisinal, alat pendukung pengembangan game, dan konsep perangkat lunak kreatif yang terpisah. Ruang lingkup yang direncanakan dibedakan dari prototipe dan implementasi yang telah divalidasi.",
@@ -1568,7 +1580,8 @@
         "pt-BR": "作品は3つの領域にまたがります。オリジナルゲーム、ゲーム開発を支えるツール、そして独立したクリエイティブソフトウェア構想です。計画段階の範囲は、プロトタイプや検証済みの実装と明確に区別しています。",
         "ja": "Работа охватывает три направления: оригинальные игры, инструменты поддержки разработки игр и отдельные концепции творческого ПО. Планируемый объём отделён от прототипов и проверенной реализации.",
         "ru": "ผลงานครอบคลุมสามด้าน ได้แก่ เกมต้นฉบับ เครื่องมือสนับสนุนการพัฒนาเกม และแนวคิดซอฟต์แวร์สร้างสรรค์ที่แยกต่างหาก โดยแยกขอบเขตที่วางแผนไว้ออกจากต้นแบบและการพัฒนาที่ผ่านการตรวจสอบแล้ว",
-        "th": "Công việc bao gồm ba mảng: trò chơi nguyên bản, công cụ hỗ trợ phát triển game và các ý tưởng phần mềm sáng tạo độc lập. Phạm vi dự kiến được phân biệt với bản mẫu và phần triển khai đã xác minh."
+        "th": "Công việc bao gồm ba mảng: trò chơi nguyên bản, công cụ hỗ trợ phát triển game và các ý tưởng phần mềm sáng tạo độc lập. Phạm vi dự kiến được phân biệt với bản mẫu và phần triển khai đã xác minh.",
+        "vi": "Công việc bao gồm ba mảng: trò chơi nguyên bản, công cụ hỗ trợ phát triển game và các ý tưởng phần mềm sáng tạo độc lập. Phạm vi dự kiến được phân biệt với bản mẫu và phần triển khai đã xác minh."
     },
     "A systems-focused RPG prototype built around responsive character control, readable combat, progression and procedural dungeon foundations.": {
         "id": "Prototipe RPG yang berfokus pada sistem, dibangun di sekitar kontrol karakter yang responsif, pertarungan yang mudah dibaca, progresi, dan fondasi dungeon prosedural.",
@@ -1580,7 +1593,8 @@
         "pt-BR": "応答性の高いキャラクター操作、分かりやすい戦闘、成長要素、プロシージャル生成ダンジョンの基盤を中心に構築する、システム重視のRPGプロトタイプです。",
         "ja": "Системный прототип RPG с отзывчивым управлением персонажем, понятными боями, развитием и основой процедурных подземелий.",
         "ru": "ต้นแบบ RPG ที่เน้นระบบ โดยสร้างขึ้นบนพื้นฐานการควบคุมตัวละครที่ตอบสนองดี การต่อสู้ที่เข้าใจง่าย ความก้าวหน้า และรากฐานดันเจียนแบบโพรซีเยอร์",
-        "th": "Bản mẫu RPG tập trung vào hệ thống, xoay quanh điều khiển nhân vật phản hồi nhanh, chiến đấu dễ theo dõi, phát triển và nền tảng hầm ngục tạo theo thủ tục."
+        "th": "Bản mẫu RPG tập trung vào hệ thống, xoay quanh điều khiển nhân vật phản hồi nhanh, chiến đấu dễ theo dõi, phát triển và nền tảng hầm ngục tạo theo thủ tục.",
+        "vi": "Bản mẫu RPG tập trung vào hệ thống, xoay quanh điều khiển nhân vật phản hồi nhanh, chiến đấu dễ theo dõi, phát triển và nền tảng hầm ngục tạo theo thủ tục."
     },
     "Movement, combat feedback, skills and character identity.": {
         "id": "Pergerakan, umpan balik pertarungan, kemampuan, dan identitas karakter.",
@@ -1592,7 +1606,8 @@
         "pt-BR": "移動、戦闘フィードバック、スキル、キャラクターの個性。",
         "ja": "Движение, обратная связь в бою, навыки и индивидуальность персонажа.",
         "ru": "การเคลื่อนไหว การตอบสนองของการต่อสู้ ทักษะ และอัตลักษณ์ตัวละคร",
-        "th": "Di chuyển, phản hồi chiến đấu, kỹ năng và bản sắc nhân vật."
+        "th": "Di chuyển, phản hồi chiến đấu, kỹ năng và bản sắc nhân vật.",
+        "vi": "Di chuyển, phản hồi chiến đấu, kỹ năng và bản sắc nhân vật."
     },
     "Character and dungeon editing tools are a separate supporting ecosystem.": {
         "id": "Alat penyuntingan karakter dan dungeon merupakan ekosistem pendukung yang terpisah.",
@@ -1604,7 +1619,8 @@
         "pt-BR": "キャラクターとダンジョンの編集ツールは、独立した支援エコシステムです。",
         "ja": "Инструменты редактирования персонажей и подземелий образуют отдельную вспомогательную экосистему.",
         "ru": "เครื่องมือแก้ไขตัวละครและดันเจียนเป็นระบบนิเวศสนับสนุนแยกต่างหาก",
-        "th": "Công cụ chỉnh sửa nhân vật và hầm ngục là một hệ sinh thái hỗ trợ riêng."
+        "th": "Công cụ chỉnh sửa nhân vật và hầm ngục là một hệ sinh thái hỗ trợ riêng.",
+        "vi": "Công cụ chỉnh sửa nhân vật và hầm ngục là một hệ sinh thái hỗ trợ riêng."
     },
     "The existing dungeon-editing foundation and reusable systems for authoring and bringing generated spaces into the RPG. It is not a separate game title.": {
         "id": "Fondasi penyuntingan dungeon yang sudah ada beserta sistem authoring yang dapat digunakan kembali untuk membawa ruang hasil generasi ke dalam RPG. Ini bukan judul game tersendiri.",
@@ -1616,7 +1632,8 @@
         "pt-BR": "既存のダンジョン編集基盤と、生成した空間を制作してRPGに取り込むための再利用可能なシステムです。独立したゲームタイトルではありません。",
         "ja": "Существующая основа редактора подземелий и повторно используемые системы для создания генерируемых пространств и переноса их в RPG. Это не отдельная игра.",
         "ru": "รากฐานการแก้ไขดันเจียนเดิมและระบบที่นำกลับมาใช้ได้สำหรับสร้างพื้นที่ที่สร้างขึ้นและนำเข้าสู่เกม RPG สิ่งนี้ไม่ใช่ชื่อเกมแยกต่างหาก",
-        "th": "Nền tảng chỉnh sửa hầm ngục hiện có cùng các hệ thống tái sử dụng để tạo và đưa không gian được sinh vào RPG. Đây không phải một tựa game riêng."
+        "th": "Nền tảng chỉnh sửa hầm ngục hiện có cùng các hệ thống tái sử dụng để tạo và đưa không gian được sinh vào RPG. Đây không phải một tựa game riêng.",
+        "vi": "Nền tảng chỉnh sửa hầm ngục hiện có cùng các hệ thống tái sử dụng để tạo và đưa không gian được sinh vào RPG. Đây không phải một tựa game riêng."
     },
     "MetaphyStudio, MetaphyCE, MetaphyDE and MetaphySE sit in the development-tool family. RCTD2 is a subsystem, not a standalone product.": {
         "id": "MetaphyStudio, MetaphyCE, MetaphyDE, dan MetaphySE berada dalam keluarga alat pengembangan. RCTD2 adalah subsistem, bukan produk mandiri.",
@@ -1628,7 +1645,8 @@
         "pt-BR": "MetaphyStudio、MetaphyCE、MetaphyDE、MetaphySEは開発ツールファミリーに属します。RCTD2はサブシステムであり、単独製品ではありません。",
         "ja": "MetaphyStudio, MetaphyCE, MetaphyDE и MetaphySE относятся к семейству инструментов разработки. RCTD2 — подсистема, а не самостоятельный продукт.",
         "ru": "MetaphyStudio, MetaphyCE, MetaphyDE และ MetaphySE อยู่ในกลุ่มเครื่องมือพัฒนา ส่วน RCTD2 เป็นระบบย่อย ไม่ใช่ผลิตภัณฑ์เดี่ยว",
-        "th": "MetaphyStudio, MetaphyCE, MetaphyDE và MetaphySE thuộc nhóm công cụ phát triển. RCTD2 là một hệ thống phụ, không phải sản phẩm độc lập."
+        "th": "MetaphyStudio, MetaphyCE, MetaphyDE và MetaphySE thuộc nhóm công cụ phát triển. RCTD2 là một hệ thống phụ, không phải sản phẩm độc lập.",
+        "vi": "MetaphyStudio, MetaphyCE, MetaphyDE và MetaphySE thuộc nhóm công cụ phát triển. RCTD2 là một hệ thống phụ, không phải sản phẩm độc lập."
     },
     "A separate software family, ranging from an image-editor prototype to future writing, CAD, rigging and video-tool plans.": {
         "id": "Keluarga perangkat lunak terpisah, mulai dari prototipe editor gambar hingga rencana alat penulisan, CAD, rigging, dan video di masa depan.",
@@ -1640,7 +1658,8 @@
         "pt-BR": "画像エディターのプロトタイプから、将来の文章作成、CAD、リギング、動画ツールの計画までを含む独立したソフトウェアシリーズです。",
         "ja": "Отдельное семейство программ: от прототипа графического редактора до будущих планов инструментов для письма, CAD, риггинга и видео.",
         "ru": "กลุ่มซอฟต์แวร์แยกต่างหาก ตั้งแต่ต้นแบบโปรแกรมแก้ไขภาพไปจนถึงแผนเครื่องมือเขียน CAD ริกกิง และวิดีโอในอนาคต",
-        "th": "Một nhóm phần mềm riêng biệt, từ bản mẫu trình chỉnh sửa hình ảnh đến kế hoạch tương lai cho công cụ viết, CAD, rigging và video."
+        "th": "Một nhóm phần mềm riêng biệt, từ bản mẫu trình chỉnh sửa hình ảnh đến kế hoạch tương lai cho công cụ viết, CAD, rigging và video.",
+        "vi": "Một nhóm phần mềm riêng biệt, từ bản mẫu trình chỉnh sửa hình ảnh đến kế hoạch tương lai cho công cụ viết, CAD, rigging và video."
     },
     "The work moves between creative direction and technical structure. Each discipline is presented as a work area, not as a claim that every product is complete.": {
         "id": "Pekerjaan ini bergerak di antara arahan kreatif dan struktur teknis. Setiap disiplin disajikan sebagai bidang kerja, bukan klaim bahwa semua produk telah selesai.",
@@ -1652,7 +1671,8 @@
         "pt-BR": "この取り組みは、クリエイティブな方向性と技術的な構造の両方にまたがります。各分野は作業領域として紹介しており、すべての製品が完成していると主張するものではありません。",
         "ja": "Работа объединяет творческое направление и техническую структуру. Каждая дисциплина представлена как область деятельности, а не как заявление о завершённости всех продуктов.",
         "ru": "งานนี้เชื่อมโยงระหว่างทิศทางสร้างสรรค์กับโครงสร้างทางเทคนิค โดยนำเสนอแต่ละสาขาเป็นพื้นที่ทำงาน ไม่ใช่การอ้างว่าผลิตภัณฑ์ทุกชิ้นเสร็จสมบูรณ์แล้ว",
-        "th": "Công việc kết hợp định hướng sáng tạo và cấu trúc kỹ thuật. Mỗi lĩnh vực được trình bày như một mảng công việc, không phải khẳng định rằng mọi sản phẩm đều đã hoàn thiện."
+        "th": "Công việc kết hợp định hướng sáng tạo và cấu trúc kỹ thuật. Mỗi lĩnh vực được trình bày như một mảng công việc, không phải khẳng định rằng mọi sản phẩm đều đã hoàn thiện.",
+        "vi": "Công việc kết hợp định hướng sáng tạo và cấu trúc kỹ thuật. Mỗi lĩnh vực được trình bày như một mảng công việc, không phải khẳng định rằng mọi sản phẩm đều đã hoàn thiện."
     },
     "Core loops, combat logic, progression and resource decisions.": {
         "id": "Core loop, logika pertarungan, progresi, dan keputusan pengelolaan sumber daya.",
@@ -1664,7 +1684,8 @@
         "pt-BR": "コアループ、戦闘ロジック、成長、リソース管理の判断。",
         "ja": "Основные игровые циклы, логика боя, развитие и решения по управлению ресурсами.",
         "ru": "วงจรการเล่นหลัก ตรรกะการต่อสู้ ความก้าวหน้า และการตัดสินใจเกี่ยวกับทรัพยากร",
-        "th": "Vòng lặp cốt lõi, logic chiến đấu, phát triển và quyết định quản lý tài nguyên."
+        "th": "Vòng lặp cốt lõi, logic chiến đấu, phát triển và quyết định quản lý tài nguyên.",
+        "vi": "Vòng lặp cốt lõi, logic chiến đấu, phát triển và quyết định quản lý tài nguyên."
     },
     "HUDs, menus, editor workflows and readable interaction states.": {
         "id": "HUD, menu, alur kerja editor, dan status interaksi yang mudah dipahami.",
@@ -1676,7 +1697,8 @@
         "pt-BR": "HUD、メニュー、エディターワークフロー、分かりやすいインタラクション状態。",
         "ja": "HUD, меню, рабочие процессы редакторов и понятные состояния взаимодействия.",
         "ru": "HUD เมนู เวิร์กโฟลว์ของเอดิเตอร์ และสถานะการโต้ตอบที่เข้าใจง่าย",
-        "th": "HUD, menu, quy trình làm việc của trình biên tập và trạng thái tương tác dễ hiểu."
+        "th": "HUD, menu, quy trình làm việc của trình biên tập và trạng thái tương tác dễ hiểu.",
+        "vi": "HUD, menu, quy trình làm việc của trình biên tập và trạng thái tương tác dễ hiểu."
     },
     "Setting, atmosphere, character roles and narrative direction.": {
         "id": "Latar, atmosfer, peran karakter, dan arah naratif.",
