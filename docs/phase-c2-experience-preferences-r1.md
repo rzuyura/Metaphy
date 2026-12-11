@@ -97,10 +97,18 @@ Preferences stay in local browser storage. They are not sent to an account or se
 
 ## 7. Implementation files
 
-- \`assets/js/site.js\` — preference store, locale matching, UI injection, text catalogue, theme application, dialog interactions and runtime event/API.
-- \`assets/css/site.css\` — modal, mode cards, header trigger, light palette and responsive behavior.
-- \`README.md\` — public implementation contract and known boundaries.
+- `assets/js/site.js` — shared preference store, 12-locale interface/catalogue, locale matching, theme application, dialog interactions and runtime event/API.
+- `assets/css/site.css` — modal, mode cards, header trigger, light palette and responsive behavior.
+- `README.md` — public implementation contract and known boundaries.
 
+Key implementation commits:
+
+- Initial experience layer: `902572e3235eb0dee2b0a83306a6cdfc23934ac5`.
+- Navigation translation catalogue: `df146e7f01c59194348777cc1efbb97718b7b445`.
+- Twelve-language expansion and replacement of the previously supported Hindi locale: `cb8c69ef09f7706f2165ce8567806eb2e3c73785`.
+- Thai label correction: `f38d0d5ac4afff6965b50bd67b53302ce0e8c055`.
+- README language catalog update: `2b58220f5ae6b3d32d465fc3a5c58944e189f60d`.
+- C2 language table and simulated-flow verification update: `b59ef04b3241472c3503d725dae932d7ae579dec`.
 ## 8. Verification record
 
 **Source-level observations:**
