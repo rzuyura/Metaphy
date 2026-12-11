@@ -853,7 +853,7 @@
         "ja": "UnRenatx Studio — ゲーム、開発ツール、クリエイティブソフトウェア",
         "ru": "Студия UnRenatx — игры, инструменты разработки и творческие программы",
         "th": "UnRenatx Studio — เกม เครื่องมือพัฒนา และซอฟต์แวร์สร้างสรรค์",
-        "vi": "UnRenatx Studio — Trò chơi, công cụ phát triển và phần mềm sáng tạo"
+        "vi": "UnRenatx Studio — Trò chơi, DevTools và phần mềm sáng tạo"
     },
     "Independent creative studio · Original IP & software": {
         "id": "Studio kreatif independen · IP orisinal & perangkat lunak",
@@ -1060,7 +1060,8 @@
         "pt-BR": "Metaphy DevToolsには、キャラクター、ダンジョン、ストーリーを編集するシステムが含まれます。これらは開発ツールであり、追加のゲームではありません。",
         "ja": "Metaphy DevTools включает системы редактирования персонажей, подземелий и историй. Это инструменты разработки, а не дополнительные игры.",
         "ru": "Metaphy DevTools ประกอบด้วยระบบแก้ไขตัวละคร ดันเจียน และเรื่องราว สิ่งเหล่านี้เป็นเครื่องมือพัฒนา ไม่ใช่เกมเพิ่มเติม",
-        "th": "Metaphy DevTools bao gồm các hệ thống chỉnh sửa nhân vật, hầm ngục và cốt truyện. Đây là công cụ phát triển, không phải các trò chơi bổ sung."
+        "th": "Metaphy DevTools bao gồm các hệ thống chỉnh sửa nhân vật, hầm ngục và cốt truyện. Đây là công cụ phát triển, không phải các trò chơi bổ sung.",
+        "vi": "Metaphy DevTools bao gồm các hệ thống chỉnh sửa nhân vật, hầm ngục và cốt truyện. Đây là công cụ phát triển, không phải các trò chơi bổ sung."
     },
     "MetaphyProject is the creative umbrella for three distinct Metaphy game titles. Each title has its own identity, direction and public profile. This page introduces the family; it is not a separate fourth game.": {
         "id": "MetaphyProject adalah payung kreatif bagi tiga judul game Metaphy yang berbeda. Masing-masing memiliki identitas, arah, dan profil publik sendiri. Halaman ini memperkenalkan keluarga tersebut, bukan game keempat.",
@@ -1072,7 +1073,8 @@
         "pt-BR": "MetaphyProjectは、異なる3つのMetaphyゲームタイトルをまとめるクリエイティブな枠組みです。各タイトルは独自のアイデンティティ、方向性、公開プロフィールを持ちます。このページはシリーズを紹介するもので、4作目のゲームではありません。",
         "ja": "MetaphyProject — творческое объединение трёх разных игр Metaphy. У каждой игры собственная идентичность, направление и публичный профиль. Эта страница представляет семейство, а не отдельную четвёртую игру.",
         "ru": "MetaphyProject เป็นกรอบสร้างสรรค์ที่รวมชื่อเกม Metaphy สามเรื่องซึ่งแตกต่างกัน แต่ละเรื่องมีอัตลักษณ์ แนวทาง และโปรไฟล์สาธารณะของตนเอง หน้านี้แนะนำกลุ่มเกม ไม่ใช่เกมเรื่องที่สี่",
-        "th": "MetaphyProject là hệ thống sáng tạo bao quát ba tựa game Metaphy riêng biệt. Mỗi tựa game có bản sắc, định hướng và hồ sơ công khai riêng. Trang này giới thiệu nhóm game, không phải một trò chơi thứ tư."
+        "th": "MetaphyProject là hệ thống sáng tạo bao quát ba tựa game Metaphy riêng biệt. Mỗi tựa game có bản sắc, định hướng và hồ sơ công khai riêng. Trang này giới thiệu nhóm game, không phải một trò chơi thứ tư.",
+        "vi": "MetaphyProject là hệ thống sáng tạo bao quát ba tựa game Metaphy riêng biệt. Mỗi tựa game có bản sắc, định hướng và hồ sơ công khai riêng. Trang này giới thiệu nhóm game, không phải một trò chơi thứ tư."
     },
     "The MetaphyProject family brings together MetaphyRe:Memorized, MetaphyUnMemorized and MetaphyRPG. Shared branding does not make them one game; each title is developed and described separately.": {
         "id": "Keluarga MetaphyProject menyatukan MetaphyRe:Memorized, MetaphyUnMemorized, dan MetaphyRPG. Merek bersama tidak menjadikan ketiganya satu game; setiap judul dikembangkan dan dijelaskan secara terpisah.",
@@ -1084,7 +1086,8 @@
         "pt-BR": "MetaphyProjectファミリーにはMetaphyRe:Memorized、MetaphyUnMemorized、MetaphyRPGが含まれます。ブランドを共有していても1つのゲームではなく、それぞれ個別に開発・紹介されます。",
         "ja": "Семейство MetaphyProject объединяет MetaphyRe:Memorized, MetaphyUnMemorized и MetaphyRPG. Общий бренд не превращает их в одну игру: каждый проект разрабатывается и описывается отдельно.",
         "ru": "ตระกูล MetaphyProject รวบรวม MetaphyRe:Memorized, MetaphyUnMemorized และ MetaphyRPG การใช้แบรนด์ร่วมกันไม่ได้ทำให้ทั้งสามเป็นเกมเดียว แต่ละเรื่องพัฒนาและอธิบายแยกจากกัน",
-        "th": "Gia đình MetaphyProject tập hợp MetaphyRe:Memorized, MetaphyUnMemorized và MetaphyRPG. Việc dùng chung thương hiệu không biến chúng thành một trò chơi; mỗi tựa game được phát triển và mô tả riêng."
+        "th": "Gia đình MetaphyProject tập hợp MetaphyRe:Memorized, MetaphyUnMemorized và MetaphyRPG. Việc dùng chung thương hiệu không biến chúng thành một trò chơi; mỗi tựa game được phát triển và mô tả riêng.",
+        "vi": "Gia đình MetaphyProject tập hợp MetaphyRe:Memorized, MetaphyUnMemorized và MetaphyRPG. Việc dùng chung thương hiệu không biến chúng thành một trò chơi; mỗi tựa game được phát triển và mô tả riêng."
     },
     "MetaphyCE, MetaphyDE, MetaphySE and MetaphyStudio are part of the Metaphy development-tool family. They are not included in the game-title count.": {
         "id": "MetaphyCE, MetaphyDE, MetaphySE, dan MetaphyStudio termasuk dalam keluarga alat pengembangan Metaphy. Mereka tidak dihitung sebagai judul game.",
@@ -1096,7 +1099,8 @@
         "pt-BR": "MetaphyCE、MetaphyDE、MetaphySE、MetaphyStudioはMetaphyの開発ツールファミリーに属します。ゲームタイトルの数には含まれません。",
         "ja": "MetaphyCE, MetaphyDE, MetaphySE и MetaphyStudio входят в семейство инструментов разработки Metaphy. Они не учитываются как игровые проекты.",
         "ru": "MetaphyCE, MetaphyDE, MetaphySE และ MetaphyStudio อยู่ในกลุ่มเครื่องมือพัฒนา Metaphy ไม่นับรวมเป็นจำนวนชื่อเกม",
-        "th": "MetaphyCE, MetaphyDE, MetaphySE và MetaphyStudio thuộc nhóm công cụ phát triển Metaphy. Chúng không được tính vào số lượng tựa game."
+        "th": "MetaphyCE, MetaphyDE, MetaphySE và MetaphyStudio thuộc nhóm công cụ phát triển Metaphy. Chúng không được tính vào số lượng tựa game.",
+        "vi": "MetaphyCE, MetaphyDE, MetaphySE và MetaphyStudio thuộc nhóm công cụ phát triển Metaphy. Chúng không được tính vào số lượng tựa game."
     },
     "A distinct original game within the MetaphyProject family. Its official public synopsis, world description and feature list have not yet been published.": {
         "id": "Game orisinal tersendiri dalam keluarga MetaphyProject. Sinopsis resmi untuk publik, deskripsi dunia, dan daftar fiturnya belum diterbitkan.",
@@ -1108,7 +1112,8 @@
         "pt-BR": "MetaphyProjectファミリーに属する独立したオリジナルゲームです。公式の公開概要、世界観の説明、機能一覧はまだ公開されていません。",
         "ja": "Самостоятельная оригинальная игра в семействе MetaphyProject. Официальное публичное описание, описание мира и список функций пока не опубликованы.",
         "ru": "เกมต้นฉบับแยกต่างหากในตระกูล MetaphyProject โดยยังไม่มีการเผยแพร่เรื่องย่ออย่างเป็นทางการ คำอธิบายโลก และรายการคุณสมบัติ",
-        "th": "Một trò chơi nguyên bản riêng biệt trong gia đình MetaphyProject. Phần tóm tắt chính thức, mô tả thế giới và danh sách tính năng vẫn chưa được công bố."
+        "th": "Một trò chơi nguyên bản riêng biệt trong gia đình MetaphyProject. Phần tóm tắt chính thức, mô tả thế giới và danh sách tính năng vẫn chưa được công bố.",
+        "vi": "Một trò chơi nguyên bản riêng biệt trong gia đình MetaphyProject. Phần tóm tắt chính thức, mô tả thế giới và danh sách tính năng vẫn chưa được công bố."
     },
     "MetaphyRe:Memorized is one of the three game titles under MetaphyProject. This profile intentionally avoids inventing a synopsis, mechanics, release date or platform details that are not yet approved for public communication.": {
         "id": "MetaphyRe:Memorized adalah salah satu dari tiga judul game di bawah MetaphyProject. Profil ini sengaja tidak mengarang sinopsis, mekanik, tanggal rilis, atau detail platform yang belum disetujui untuk komunikasi publik.",
@@ -1120,7 +1125,8 @@
         "pt-BR": "MetaphyRe:MemorizedはMetaphyProjectに属する3つのゲームタイトルの1つです。このプロフィールでは、一般公開が承認されていないあらすじ、ゲームシステム、発売日、対応プラットフォームの情報を意図的に作り出していません。",
         "ja": "MetaphyRe:Memorized — одна из трёх игр MetaphyProject. В этом профиле намеренно не выдумываются сюжет, механики, дата выпуска или сведения о платформах, ещё не одобренные для публичного распространения.",
         "ru": "MetaphyRe:Memorized เป็นหนึ่งในสามชื่อเกมภายใต้ MetaphyProject โปรไฟล์นี้ตั้งใจไม่สร้างเรื่องย่อ กลไกการเล่น วันวางจำหน่าย หรือรายละเอียดแพลตฟอร์มที่ยังไม่ได้รับอนุมัติให้สื่อสารต่อสาธารณะ",
-        "th": "MetaphyRe:Memorized là một trong ba tựa game thuộc MetaphyProject. Hồ sơ này chủ động không tự tạo phần tóm tắt, cơ chế chơi, ngày phát hành hay thông tin nền tảng khi những nội dung đó chưa được duyệt để công bố."
+        "th": "MetaphyRe:Memorized là một trong ba tựa game thuộc MetaphyProject. Hồ sơ này chủ động không tự tạo phần tóm tắt, cơ chế chơi, ngày phát hành hay thông tin nền tảng khi những nội dung đó chưa được duyệt để công bố.",
+        "vi": "MetaphyRe:Memorized là một trong ba tựa game thuộc MetaphyProject. Hồ sơ này chủ động không tự tạo phần tóm tắt, cơ chế chơi, ngày phát hành hay thông tin nền tảng khi những nội dung đó chưa được duyệt để công bố."
     },
     "Further world, story and feature information will be published when the direction is confirmed.": {
         "id": "Informasi lebih lanjut tentang dunia, cerita, dan fitur akan diterbitkan setelah arahnya dikonfirmasi.",
