@@ -1793,6 +1793,126 @@
         "ja": "Следите за публичными каналами и обновлениями проектов в профиле автора.",
         "ru": "ติดตามศูนย์รวมครีเอเตอร์เพื่อดูช่องทางสาธารณะและการอัปเดตโครงการ",
         "th": "Theo dõi trung tâm nhà sáng tạo để cập nhật các kênh công khai và thông tin dự án."
+    },
+    "Product lifecycle and internal QA checkpoints are separate. This dashboard does not count a checkpoint as a game or present internal tests as public player ratings.": {
+        "id": "Siklus hidup produk dan checkpoint QA internal merupakan hal yang terpisah. Dasbor ini tidak menghitung checkpoint sebagai game dan tidak menyajikan tes internal sebagai peringkat pemain publik.",
+        "zh-CN": "El ciclo de vida del producto y los puntos de control de QA interno son distintos. Este panel no cuenta un checkpoint como juego ni presenta pruebas internas como valoraciones públicas de jugadores.",
+        "es": "Produktlebenszyklus und interne QA-Checkpoints sind getrennte Dinge. Dieses Dashboard zählt einen Checkpoint nicht als Spiel und stellt interne Tests nicht als öffentliche Spielerbewertungen dar.",
+        "de": "Le cycle de vie du produit et les points de contrôle qualité internes sont distincts. Ce tableau de bord ne compte pas un point de contrôle comme un jeu et ne présente pas les tests internes comme des notes publiques de joueurs.",
+        "fr": "دورة حياة المنتج ونقاط التحقق الداخلية للجودة أمران منفصلان. لا يحتسب هذا العرض نقطة التحقق كلعبة ولا يعرض الاختبارات الداخلية كتقييمات عامة من اللاعبين.",
+        "ar": "O ciclo de vida do produto e os checkpoints internos de QA são distintos. Este painel não conta um checkpoint como jogo nem apresenta testes internos como avaliações públicas de jogadores.",
+        "pt-BR": "製品のライフサイクルと内部QAチェックポイントは別のものです。このダッシュボードではチェックポイントをゲーム数に含めず、内部テストを一般プレイヤーの評価として表示しません。",
+        "ja": "Жизненный цикл продукта и внутренние контрольные точки QA — разные вещи. Эта панель не считает контрольную точку игрой и не выдаёт внутренние тесты за публичные оценки игроков.",
+        "ru": "วงจรชีวิตผลิตภัณฑ์และจุดตรวจสอบ QA ภายในเป็นคนละส่วน แดชบอร์ดนี้ไม่นับจุดตรวจสอบเป็นเกม และไม่แสดงผลการทดสอบภายในเป็นคะแนนจากผู้เล่นสาธารณะ",
+        "th": "Vòng đời sản phẩm và các checkpoint QA nội bộ là hai phần riêng biệt. Bảng điều khiển này không tính checkpoint như một trò chơi và không trình bày kiểm thử nội bộ như đánh giá công khai của người chơi."
+    },
+    "MetaphyProject is a family hub for these three titles. It is not a fourth game, and MetaphyDungeon is a legacy dungeon-tool foundation.": {
+        "id": "MetaphyProject adalah pusat keluarga bagi ketiga judul ini. Ini bukan game keempat, sedangkan MetaphyDungeon merupakan fondasi alat dungeon warisan.",
+        "zh-CN": "MetaphyProject es el centro que agrupa estos tres títulos. No es un cuarto juego, y MetaphyDungeon es una base heredada de herramientas para mazmorras.",
+        "es": "MetaphyProject ist die gemeinsame Plattform für diese drei Titel. Es ist kein viertes Spiel, und MetaphyDungeon ist eine ältere Grundlage für Dungeon-Tools.",
+        "de": "MetaphyProject est le regroupement de ces trois titres. Ce n’est pas un quatrième jeu, et MetaphyDungeon est une ancienne base d’outils de donjon.",
+        "fr": "MetaphyProject هو مركز يجمع هذه العناوين الثلاثة. وليس لعبة رابعة، بينما MetaphyDungeon هو أساس قديم لأدوات الزنزانات.",
+        "ar": "MetaphyProject é o hub que reúne esses três títulos. Não é um quarto jogo, e MetaphyDungeon é uma base legada de ferramentas de masmorras.",
+        "pt-BR": "MetaphyProjectはこの3作品をまとめるハブです。4作目のゲームではなく、MetaphyDungeonは旧来のダンジョンツール基盤です。",
+        "ja": "MetaphyProject — объединяющая площадка для этих трёх игр, а не четвёртая игра. MetaphyDungeon — прежняя основа инструментов для подземелий.",
+        "ru": "MetaphyProject เป็นศูนย์รวมเกมทั้งสามเรื่อง ไม่ใช่เกมเรื่องที่สี่ ส่วน MetaphyDungeon เป็นรากฐานเครื่องมือดันเจียนรุ่นเดิม",
+        "th": "MetaphyProject là trung tâm quy tụ ba tựa game này, không phải trò chơi thứ tư; MetaphyDungeon là nền tảng công cụ hầm ngục đời cũ."
+    },
+    "An internal PASS is not a public review score or a release declaration.": {
+        "id": "Status PASS internal bukan skor ulasan publik atau pernyataan bahwa game telah dirilis.",
+        "zh-CN": "Un PASS interno no es una puntuación de reseñas públicas ni una declaración de lanzamiento.",
+        "es": "Ein internes PASS ist weder eine öffentliche Bewertung noch eine Veröffentlichungserklärung.",
+        "de": "Un PASS interne n’est ni une note d’avis public ni une annonce de sortie.",
+        "fr": "إن نتيجة PASS الداخلية ليست تقييماً عاماً ولا إعلاناً عن الإصدار.",
+        "ar": "Um PASS interno não é uma nota de avaliação pública nem uma declaração de lançamento.",
+        "pt-BR": "内部テストのPASSは、公開レビューのスコアでもリリースの告知でもありません。",
+        "ja": "Внутренний статус PASS не является публичной оценкой или объявлением о выпуске.",
+        "ru": "ผล PASS ภายในไม่ใช่คะแนนรีวิวสาธารณะหรือการประกาศวางจำหน่าย",
+        "th": "PASS nội bộ không phải điểm đánh giá công khai hay tuyên bố phát hành."
+    },
+    "A version-first record separated by product family. Planned work is not a shipped changelog entry, and internal QA checkpoints are labelled separately from public releases.": {
+        "id": "Catatan yang berorientasi versi dan dipisahkan menurut keluarga produk. Pekerjaan yang direncanakan bukan entri changelog yang sudah dirilis, dan checkpoint QA internal diberi label terpisah dari rilis publik.",
+        "zh-CN": "Un registro centrado en versiones y separado por familia de productos. El trabajo planificado no es una entrada de cambios publicada, y los checkpoints de QA interno se etiquetan por separado de los lanzamientos públicos.",
+        "es": "Ein versionsorientiertes Protokoll, getrennt nach Produktfamilien. Geplante Arbeiten sind keine veröffentlichten Changelog-Einträge, und interne QA-Checkpoints werden getrennt von öffentlichen Releases gekennzeichnet.",
+        "de": "Un historique organisé par version et séparé par famille de produits. Le travail prévu n’est pas une entrée de journal des modifications publiée, et les points de contrôle qualité internes sont distingués des sorties publiques.",
+        "fr": "سجل يركز على الإصدارات ومقسم حسب عائلة المنتج. العمل المخطط ليس إدخالاً في سجل تغييرات منشور، وتُوسم نقاط التحقق الداخلية للجودة بشكل منفصل عن الإصدارات العامة.",
+        "ar": "Um registro organizado por versão e separado por família de produtos. Trabalho planejado não é uma entrada de changelog publicada, e os checkpoints internos de QA são identificados separadamente dos lançamentos públicos.",
+        "pt-BR": "製品ファミリーごとに分けたバージョン中心の記録です。計画中の作業は公開済みの変更履歴ではなく、内部QAチェックポイントは公開リリースと分けて表示します。",
+        "ja": "Журнал версий разделён по семействам продуктов. Запланированная работа не считается опубликованной записью изменений, а внутренние контрольные точки QA отмечаются отдельно от публичных релизов.",
+        "ru": "บันทึกที่จัดตามเวอร์ชันและแยกตามกลุ่มผลิตภัณฑ์ งานที่วางแผนไว้ไม่ถือเป็นรายการ changelog ที่เผยแพร่แล้ว และจุดตรวจสอบ QA ภายในจะแยกป้ายกำกับจากการเปิดตัวสาธารณะ",
+        "th": "Bản ghi theo phiên bản và tách biệt theo nhóm sản phẩm. Công việc dự kiến không phải mục changelog đã phát hành, còn checkpoint QA nội bộ được gắn nhãn riêng với các bản phát hành công khai."
+    },
+    "Public studio landing page, games overview, portfolio, project profiles, status dashboard and version-history foundation.": {
+        "id": "Halaman utama studio publik, ringkasan game, portofolio, profil proyek, dasbor status, dan fondasi riwayat versi.",
+        "zh-CN": "Página pública del estudio, resumen de juegos, portafolio, perfiles de proyectos, panel de estado y base del historial de versiones.",
+        "es": "Öffentliche Studio-Startseite, Spieleübersicht, Portfolio, Projektprofile, Status-Dashboard und Grundlage für die Versionshistorie.",
+        "de": "Page d’accueil publique du studio, aperçu des jeux, portfolio, profils de projets, tableau de bord des statuts et base de l’historique des versions.",
+        "fr": "الصفحة العامة للاستوديو ونظرة عامة على الألعاب ومعرض الأعمال وملفات المشاريع ولوحة الحالة وأساس سجل الإصدارات.",
+        "ar": "Página pública do estúdio, visão geral dos jogos, portfólio, perfis de projetos, painel de status e base do histórico de versões.",
+        "pt-BR": "スタジオの公開トップページ、ゲーム概要、ポートフォリオ、プロジェクトプロフィール、ステータスダッシュボード、バージョン履歴の基盤。",
+        "ja": "Публичная главная страница студии, обзор игр, портфолио, страницы проектов, панель статуса и основа истории версий.",
+        "ru": "หน้าแรกสาธารณะของสตูดิโอ ภาพรวมเกม พอร์ตโฟลิโอ โปรไฟล์โครงการ แดชบอร์ดสถานะ และรากฐานประวัติเวอร์ชัน",
+        "th": "Trang chủ studio công khai, tổng quan trò chơi, danh mục dự án, hồ sơ dự án, bảng trạng thái và nền tảng lịch sử phiên bản."
+    },
+    "MetaphyRe:Memorized, MetaphyUnMemorized and MetaphyRPG are represented as sibling titles under one umbrella. The umbrella is not a fourth game.": {
+        "id": "MetaphyRe:Memorized, MetaphyUnMemorized, dan MetaphyRPG ditampilkan sebagai tiga judul sejajar di bawah satu payung. Payung tersebut bukan game keempat.",
+        "zh-CN": "MetaphyRe:Memorized, MetaphyUnMemorized y MetaphyRPG aparecen como títulos hermanos bajo un mismo paraguas. Ese conjunto no es un cuarto juego.",
+        "es": "MetaphyRe:Memorized, MetaphyUnMemorized und MetaphyRPG werden als gleichrangige Titel unter einem gemeinsamen Dach dargestellt. Dieses Dach ist kein viertes Spiel.",
+        "de": "MetaphyRe:Memorized, MetaphyUnMemorized et MetaphyRPG sont présentés comme trois titres frères sous un même ensemble. Cet ensemble n’est pas un quatrième jeu.",
+        "fr": "تُعرض MetaphyRe:Memorized وMetaphyUnMemorized وMetaphyRPG كعناوين متوازية تحت مظلة واحدة. هذه المظلة ليست لعبة رابعة.",
+        "ar": "MetaphyRe:Memorized, MetaphyUnMemorized e MetaphyRPG são apresentados como títulos irmãos sob um único guarda-chuva. Esse conjunto não é um quarto jogo.",
+        "pt-BR": "MetaphyRe:Memorized、MetaphyUnMemorized、MetaphyRPGは、1つの枠組みの下に並ぶ3つのタイトルとして紹介されています。その枠組み自体は4作目のゲームではありません。",
+        "ja": "MetaphyRe:Memorized, MetaphyUnMemorized и MetaphyRPG представлены как три равноправные игры под одной общей концепцией. Эта концепция не является четвёртой игрой.",
+        "ru": "MetaphyRe:Memorized, MetaphyUnMemorized และ MetaphyRPG ถูกนำเสนอเป็นชื่อเกมสามเรื่องที่อยู่ในระดับเดียวกันภายใต้กรอบเดียวกัน โดยกรอบดังกล่าวไม่ใช่เกมเรื่องที่สี่",
+        "th": "MetaphyRe:Memorized, MetaphyUnMemorized và MetaphyRPG được thể hiện như ba tựa game ngang hàng dưới cùng một hệ thống. Hệ thống bao quát đó không phải trò chơi thứ tư."
+    },
+    "Recorded internal checkpoint result: 36 of 36 checks passed. This is an engineering QA record, not a public release or player rating.": {
+        "id": "Hasil checkpoint internal yang tercatat: 36 dari 36 pemeriksaan berhasil. Ini adalah catatan QA engineering, bukan rilis publik atau peringkat pemain.",
+        "zh-CN": "Resultado registrado del checkpoint interno: 36 de 36 comprobaciones superadas. Es un registro de QA técnico, no un lanzamiento público ni una valoración de jugadores.",
+        "es": "Dokumentiertes Ergebnis des internen Checkpoints: 36 von 36 Prüfungen bestanden. Dies ist ein technischer QA-Nachweis und weder eine öffentliche Veröffentlichung noch eine Spielerbewertung.",
+        "de": "Résultat enregistré du point de contrôle interne : 36 vérifications sur 36 réussies. Il s’agit d’un relevé d’assurance qualité technique, pas d’une sortie publique ni d’une note de joueur.",
+        "fr": "النتيجة المسجلة لنقطة التحقق الداخلية: اجتياز 36 اختباراً من أصل 36. هذا سجل ضمان جودة هندسي وليس إصداراً عاماً أو تقييماً من اللاعبين.",
+        "ar": "Resultado registrado do checkpoint interno: 36 de 36 verificações aprovadas. Este é um registro de QA de engenharia, não um lançamento público nem uma avaliação de jogadores.",
+        "pt-BR": "記録された内部チェックポイントの結果：36項目中36項目に合格。これはエンジニアリングQAの記録であり、公開リリースやプレイヤー評価ではありません。",
+        "ja": "Зафиксированный результат внутренней контрольной точки: пройдено 36 из 36 проверок. Это инженерная запись QA, а не публичный релиз или оценка игроков.",
+        "ru": "ผลจุดตรวจสอบภายในที่บันทึกไว้: ผ่านการตรวจสอบ 36 จาก 36 รายการ นี่คือบันทึก QA ทางวิศวกรรม ไม่ใช่การเปิดตัวสาธารณะหรือคะแนนจากผู้เล่น",
+        "th": "Kết quả checkpoint nội bộ được ghi nhận: đạt 36/36 lượt kiểm tra. Đây là hồ sơ QA kỹ thuật, không phải bản phát hành công khai hay đánh giá của người chơi."
+    },
+    "MetaphyStudio, MetaphyCE, MetaphyDE and MetaphySE belong to the development-tool family. MetaphyDungeon is retained as a legacy dungeon-editor foundation while naming and migration are reviewed. No public tool release is announced here.": {
+        "id": "MetaphyStudio, MetaphyCE, MetaphyDE, dan MetaphySE termasuk keluarga alat pengembangan. MetaphyDungeon dipertahankan sebagai fondasi editor dungeon lama selama penamaan dan migrasi ditinjau. Tidak ada rilis alat publik yang diumumkan di sini.",
+        "zh-CN": "MetaphyStudio, MetaphyCE, MetaphyDE y MetaphySE pertenecen a la familia de herramientas de desarrollo. MetaphyDungeon se conserva como base heredada del editor de mazmorras mientras se revisan el nombre y la migración. Aquí no se anuncia ningún lanzamiento público de herramientas.",
+        "es": "MetaphyStudio, MetaphyCE, MetaphyDE und MetaphySE gehören zur Familie der Entwicklungstools. MetaphyDungeon bleibt als ältere Dungeon-Editor-Grundlage erhalten, während Benennung und Migration geprüft werden. Hier wird keine öffentliche Tool-Veröffentlichung angekündigt.",
+        "de": "MetaphyStudio, MetaphyCE, MetaphyDE et MetaphySE appartiennent à la famille des outils de développement. MetaphyDungeon est conservé comme ancienne base d’éditeur de donjons pendant l’examen du nom et de la migration. Aucune sortie publique d’outil n’est annoncée ici.",
+        "fr": "تنتمي MetaphyStudio وMetaphyCE وMetaphyDE وMetaphySE إلى عائلة أدوات التطوير. ويُحتفظ بـ MetaphyDungeon كأساس قديم لمحرر الزنزانات أثناء مراجعة التسمية والترحيل. ولا يُعلن هنا عن إصدار عام لأي أداة.",
+        "ar": "MetaphyStudio, MetaphyCE, MetaphyDE e MetaphySE pertencem à família de ferramentas de desenvolvimento. MetaphyDungeon é mantido como uma base legada de editor de masmorras enquanto o nome e a migração são revisados. Nenhum lançamento público de ferramenta é anunciado aqui.",
+        "pt-BR": "MetaphyStudio、MetaphyCE、MetaphyDE、MetaphySEは開発ツールファミリーに属します。名称と移行を検討する間、MetaphyDungeonは旧来のダンジョンエディター基盤として維持されます。ここではツールの公開リリースを発表していません。",
+        "ja": "MetaphyStudio, MetaphyCE, MetaphyDE и MetaphySE относятся к семейству инструментов разработки. MetaphyDungeon сохраняется как прежняя основа редактора подземелий, пока пересматриваются название и миграция. Публичный выпуск инструментов здесь не анонсируется.",
+        "ru": "MetaphyStudio, MetaphyCE, MetaphyDE และ MetaphySE อยู่ในกลุ่มเครื่องมือพัฒนา โดยคง MetaphyDungeon ไว้เป็นรากฐานเอดิเตอร์ดันเจียนรุ่นเดิมระหว่างทบทวนชื่อและการย้ายระบบ ทั้งนี้ไม่ได้ประกาศเปิดตัวเครื่องมือสู่สาธารณะในที่นี้",
+        "th": "MetaphyStudio, MetaphyCE, MetaphyDE và MetaphySE thuộc nhóm công cụ phát triển. MetaphyDungeon được giữ lại như nền tảng trình chỉnh sửa hầm ngục đời cũ trong khi xem xét tên gọi và việc chuyển đổi. Ở đây không công bố phát hành công cụ công khai."
+    },
+    "ASTProject remains a separate UnRenatx Studio software family. Its prototypes and future concepts will receive version entries only when a confirmed milestone is ready to publish.": {
+        "id": "ASTProject tetap menjadi keluarga perangkat lunak terpisah milik UnRenatx Studio. Prototipe dan konsep masa depannya baru akan mendapat entri versi ketika milestone yang telah dikonfirmasi siap dipublikasikan.",
+        "zh-CN": "ASTProject sigue siendo una familia de software independiente de UnRenatx Studio. Sus prototipos y conceptos futuros solo recibirán entradas de versión cuando haya un hito confirmado listo para publicarse.",
+        "es": "ASTProject bleibt eine eigenständige Softwarefamilie von UnRenatx Studio. Für Prototypen und Zukunftskonzepte werden erst dann Versionseinträge erstellt, wenn ein bestätigter Meilenstein zur Veröffentlichung bereit ist.",
+        "de": "ASTProject reste une famille logicielle indépendante d’UnRenatx Studio. Ses prototypes et concepts futurs ne recevront des entrées de version que lorsqu’une étape confirmée sera prête à être publiée.",
+        "fr": "تظل ASTProject عائلة برمجيات مستقلة تابعة لـ UnRenatx Studio. ولن تحصل نماذجها الأولية ومفاهيمها المستقبلية على إدخالات إصدارات إلا عندما تصبح مرحلة مؤكدة جاهزة للنشر.",
+        "ar": "ASTProject continua sendo uma família de software separada da UnRenatx Studio. Seus protótipos e conceitos futuros só receberão entradas de versão quando um marco confirmado estiver pronto para publicação.",
+        "pt-BR": "ASTProjectは引き続きUnRenatx Studioの独立したソフトウェアシリーズです。プロトタイプや将来構想のバージョン履歴は、確認済みのマイルストーンが公開可能になった時点でのみ追加します。",
+        "ja": "ASTProject остаётся отдельным семейством программ UnRenatx Studio. Записи о версиях прототипов и будущих концепций появятся только тогда, когда подтверждённый этап будет готов к публикации.",
+        "ru": "ASTProject ยังคงเป็นกลุ่มซอฟต์แวร์แยกต่างหากของ UnRenatx Studio โดยต้นแบบและแนวคิดในอนาคตจะได้รับรายการเวอร์ชันเมื่อมีหมุดหมายที่ยืนยันแล้วและพร้อมเผยแพร่เท่านั้น",
+        "th": "ASTProject vẫn là nhóm phần mềm riêng của UnRenatx Studio. Các bản mẫu và ý tưởng tương lai chỉ được ghi phiên bản khi một cột mốc đã xác nhận sẵn sàng công bố."
+    },
+    "Version labels and checkpoint states remain conservative. Planned items belong in a roadmap, implemented work must be distinguishable from validated work, and internal tests are never represented as public player ratings.": {
+        "id": "Label versi dan status checkpoint tetap digunakan secara hati-hati. Item yang direncanakan ditempatkan dalam roadmap, pekerjaan yang diterapkan harus dapat dibedakan dari pekerjaan yang tervalidasi, dan tes internal tidak pernah disajikan sebagai peringkat pemain publik.",
+        "zh-CN": "Las etiquetas de versión y los estados de los checkpoints se mantienen prudentes. Los elementos planificados pertenecen a la hoja de ruta, el trabajo implementado debe distinguirse del validado y las pruebas internas nunca se presentan como valoraciones públicas de jugadores.",
+        "es": "Versionsbezeichnungen und Checkpoint-Status bleiben zurückhaltend. Geplante Punkte gehören in eine Roadmap, implementierte Arbeit muss von validierter Arbeit unterscheidbar sein, und interne Tests werden niemals als öffentliche Spielerbewertungen dargestellt.",
+        "de": "Les libellés de version et les états des points de contrôle restent prudents. Les éléments prévus appartiennent à une feuille de route, le travail implémenté doit être distingué du travail validé et les tests internes ne sont jamais présentés comme des notes publiques de joueurs.",
+        "fr": "تظل تسميات الإصدارات وحالات نقاط التحقق متحفظة. توضع العناصر المخطط لها في خارطة الطريق، ويجب تمييز العمل المنفذ عن العمل الذي تم التحقق منه، ولا تُعرض الاختبارات الداخلية أبداً كتقييمات عامة من اللاعبين.",
+        "ar": "Os rótulos de versão e os estados dos checkpoints permanecem conservadores. Itens planejados pertencem ao roteiro, o trabalho implementado deve ser distinguido do trabalho validado e testes internos nunca são apresentados como avaliações públicas de jogadores.",
+        "pt-BR": "バージョン表記とチェックポイントの状態は慎重に扱います。計画項目はロードマップに記載し、実装済みの作業と検証済みの作業を区別します。内部テストを一般プレイヤーの評価として扱うことはありません。",
+        "ja": "Обозначения версий и статусы контрольных точек остаются сдержанными. Запланированные задачи относятся к дорожной карте, реализованная работа должна отличаться от проверенной, а внутренние тесты никогда не выдаются за публичные оценки игроков.",
+        "ru": "ป้ายกำกับเวอร์ชันและสถานะจุดตรวจสอบจะใช้ด้วยความระมัดระวัง รายการที่วางแผนไว้ต้องอยู่ในโรดแมป งานที่นำไปใช้แล้วต้องแยกจากงานที่ผ่านการตรวจสอบ และจะไม่นำผลทดสอบภายในไปแสดงเป็นคะแนนจากผู้เล่นสาธารณะ",
+        "th": "Nhãn phiên bản và trạng thái checkpoint được giữ ở mức thận trọng. Hạng mục dự kiến thuộc roadmap, phần đã triển khai phải phân biệt với phần đã xác minh và kiểm thử nội bộ không bao giờ được trình bày như đánh giá công khai của người chơi."
     }
 };
 
