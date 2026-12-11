@@ -1138,7 +1138,8 @@
         "pt-BR": "世界観、ストーリー、機能に関する追加情報は、方向性が確定した時点で公開されます。",
         "ja": "Дополнительная информация о мире, сюжете и функциях будет опубликована после подтверждения направления проекта.",
         "ru": "ข้อมูลเพิ่มเติมเกี่ยวกับโลก เรื่องราว และคุณสมบัติจะเผยแพร่เมื่อยืนยันทิศทางของโครงการแล้ว",
-        "th": "Thông tin bổ sung về thế giới, cốt truyện và tính năng sẽ được công bố khi định hướng được xác nhận."
+        "th": "Thông tin bổ sung về thế giới, cốt truyện và tính năng sẽ được công bố khi định hướng được xác nhận.",
+        "vi": "Thông tin bổ sung về thế giới, cốt truyện và tính năng sẽ được công bố khi định hướng được xác nhận."
     },
     "METAPHYPROJECT / GAME 02 · TURN-BASED NARRATIVE": {
         "id": "METAPHYPROJECT / GAME 02 · NARASI BERBASIS GILIRAN",
@@ -1150,7 +1151,8 @@
         "pt-BR": "METAPHYPROJECT / ゲーム02 · ターン制ナラティブ",
         "ja": "METAPHYPROJECT / ИГРА 02 · ПОШАГОВОЕ ПОВЕСТВОВАНИЕ",
         "ru": "METAPHYPROJECT / เกม 02 · เนื้อเรื่องแบบผลัดตา",
-        "th": "METAPHYPROJECT / GAME 02 · KỂ CHUYỆN THEO LƯỢT"
+        "th": "METAPHYPROJECT / GAME 02 · KỂ CHUYỆN THEO LƯỢT",
+        "vi": "METAPHYPROJECT / GAME 02 · KỂ CHUYỆN THEO LƯỢT"
     },
     "A story-first, turn-based game experience within the MetaphyProject family. Further world, feature and release details will be published when confirmed.": {
         "id": "Pengalaman game berbasis cerita dan turn-based dalam keluarga MetaphyProject. Detail dunia, fitur, dan rilis akan dipublikasikan setelah dikonfirmasi.",
@@ -1162,7 +1164,8 @@
         "pt-BR": "MetaphyProjectファミリーに属する、ストーリー重視のターン制ゲーム体験です。世界観、機能、リリースに関する詳細は確定後に公開されます。",
         "ja": "Сюжетная пошаговая игра в семействе MetaphyProject. Дополнительные сведения о мире, функциях и выпуске будут опубликованы после подтверждения.",
         "ru": "ประสบการณ์เกมเน้นเรื่องราวและการเล่นแบบผลัดตาในตระกูล MetaphyProject รายละเอียดโลก คุณสมบัติ และการวางจำหน่ายจะเผยแพร่เมื่อได้รับการยืนยัน",
-        "th": "Trải nghiệm trò chơi theo lượt, lấy cốt truyện làm trọng tâm trong gia đình MetaphyProject. Thông tin về thế giới, tính năng và phát hành sẽ được công bố khi xác nhận."
+        "th": "Trải nghiệm trò chơi theo lượt, lấy cốt truyện làm trọng tâm trong gia đình MetaphyProject. Thông tin về thế giới, tính năng và phát hành sẽ được công bố khi xác nhận.",
+        "vi": "Trải nghiệm trò chơi theo lượt, lấy cốt truyện làm trọng tâm trong gia đình MetaphyProject. Thông tin về thế giới, tính năng và phát hành sẽ được công bố khi xác nhận."
     },
     "MetaphyUnMemorized is a distinct game title under MetaphyProject. Its intended main experience is story-first and turn-based. The detailed synopsis, systems and public schedule are not published yet.": {
         "id": "MetaphyUnMemorized adalah judul game tersendiri di bawah MetaphyProject. Pengalaman utamanya direncanakan berfokus pada cerita dan sistem turn-based. Sinopsis terperinci, sistem, dan jadwal publik belum diterbitkan.",
@@ -1174,7 +1177,8 @@
         "pt-BR": "MetaphyUnMemorizedはMetaphyProjectに属する独立したゲームタイトルです。主な体験はストーリー重視のターン制を想定しています。詳細なあらすじ、システム、公開スケジュールはまだ発表されていません。",
         "ja": "MetaphyUnMemorized — самостоятельная игра в составе MetaphyProject. Основной игровой процесс задуман как сюжетный и пошаговый. Подробный синопсис, системы и публичный график пока не опубликованы.",
         "ru": "MetaphyUnMemorized เป็นชื่อเกมแยกต่างหากภายใต้ MetaphyProject โดยประสบการณ์หลักที่วางแผนไว้เน้นเรื่องราวและระบบผลัดตา ยังไม่มีการเผยแพร่เรื่องย่อโดยละเอียด ระบบต่าง ๆ และกำหนดการสาธารณะ",
-        "th": "MetaphyUnMemorized là một tựa game riêng thuộc MetaphyProject. Trải nghiệm chính dự kiến tập trung vào cốt truyện và lối chơi theo lượt. Phần tóm tắt chi tiết, hệ thống và lịch trình công khai chưa được công bố."
+        "th": "MetaphyUnMemorized là một tựa game riêng thuộc MetaphyProject. Trải nghiệm chính dự kiến tập trung vào cốt truyện và lối chơi theo lượt. Phần tóm tắt chi tiết, hệ thống và lịch trình công khai chưa được công bố.",
+        "vi": "MetaphyUnMemorized là một tựa game riêng thuộc MetaphyProject. Trải nghiệm chính dự kiến tập trung vào cốt truyện và lối chơi theo lượt. Phần tóm tắt chi tiết, hệ thống và lịch trình công khai chưa được công bố."
     },
     "Character, world and gameplay information will be added when approved for public communication.": {
         "id": "Informasi karakter, dunia, dan gameplay akan ditambahkan setelah disetujui untuk komunikasi publik.",
@@ -1186,7 +1190,8 @@
         "pt-BR": "キャラクター、世界観、ゲームプレイに関する情報は、一般公開の承認後に追加されます。",
         "ja": "Информация о персонажах, мире и игровом процессе будет добавлена после одобрения для публичного распространения.",
         "ru": "ข้อมูลเกี่ยวกับตัวละคร โลก และรูปแบบการเล่นจะเพิ่มเข้ามาเมื่อได้รับอนุมัติให้เผยแพร่ต่อสาธารณะ",
-        "th": "Thông tin về nhân vật, thế giới và lối chơi sẽ được bổ sung khi được phê duyệt để công bố công khai."
+        "th": "Thông tin về nhân vật, thế giới và lối chơi sẽ được bổ sung khi được phê duyệt để công bố công khai.",
+        "vi": "Thông tin về nhân vật, thế giới và lối chơi sẽ được bổ sung khi được phê duyệt để công bố công khai."
     },
     "An original PC-first RPG prototype under the Metaphy brand, developed within UnRenatx Studio. The design direction focuses on responsive character systems, readable combat, progression and procedural worlds.": {
         "id": "Prototipe RPG orisinal yang mengutamakan PC di bawah merek Metaphy, dikembangkan dalam UnRenatx Studio. Arah desainnya berfokus pada sistem karakter yang responsif, pertarungan yang mudah dibaca, progresi, dan dunia prosedural.",
@@ -1198,7 +1203,8 @@
         "pt-BR": "UnRenatx Studioで開発されている、MetaphyブランドのPC優先オリジナルRPGプロトタイプです。反応のよいキャラクターシステム、分かりやすい戦闘、成長要素、プロシージャル生成の世界を設計の中心に据えています。",
         "ja": "Оригинальный прототип RPG под брендом Metaphy, в первую очередь рассчитанный на ПК и разрабатываемый в UnRenatx Studio. Дизайн сосредоточен на отзывчивых системах персонажей, понятных боях, развитии и процедурно создаваемых мирах.",
         "ru": "ต้นแบบเกม RPG ต้นฉบับภายใต้แบรนด์ Metaphy ที่เน้น PC เป็นหลัก พัฒนาโดย UnRenatx Studio แนวทางการออกแบบมุ่งเน้นระบบตัวละครที่ตอบสนองดี การต่อสู้ที่เข้าใจง่าย ความก้าวหน้า และโลกที่สร้างขึ้นแบบโพรซีเยอร์",
-        "th": "Bản mẫu RPG nguyên bản ưu tiên PC dưới thương hiệu Metaphy, được phát triển trong UnRenatx Studio. Định hướng thiết kế tập trung vào hệ thống nhân vật phản hồi nhanh, chiến đấu dễ theo dõi, phát triển nhân vật và thế giới tạo theo thủ tục."
+        "th": "Bản mẫu RPG nguyên bản ưu tiên PC dưới thương hiệu Metaphy, được phát triển trong UnRenatx Studio. Định hướng thiết kế tập trung vào hệ thống nhân vật phản hồi nhanh, chiến đấu dễ theo dõi, phát triển nhân vật và thế giới tạo theo thủ tục.",
+        "vi": "Bản mẫu RPG nguyên bản ưu tiên PC dưới thương hiệu Metaphy, được phát triển trong UnRenatx Studio. Định hướng thiết kế tập trung vào hệ thống nhân vật phản hồi nhanh, chiến đấu dễ theo dõi, phát triển nhân vật và thế giới tạo theo thủ tục."
     },
     "The current work establishes the core play experience and the technical foundations for a coherent RPG. The project is developed iteratively, with checkpoints that distinguish implemented behavior from tested results.": {
         "id": "Pekerjaan saat ini membangun pengalaman bermain inti dan fondasi teknis untuk RPG yang terpadu. Proyek dikembangkan secara bertahap, dengan checkpoint yang membedakan perilaku yang sudah diterapkan dari hasil yang benar-benar diuji.",
@@ -1210,7 +1216,8 @@
         "pt-BR": "現在の開発では、一貫性のあるRPGの中核となるプレイ体験と技術基盤を構築しています。プロジェクトは反復的に進められ、チェックポイントによって実装済みの動作と実際にテストされた結果を区別します。",
         "ja": "Текущая работа формирует основное игровое впечатление и техническую основу цельной RPG. Проект развивается итеративно, а контрольные точки помогают отличать реализованное поведение от проверенных результатов.",
         "ru": "งานปัจจุบันสร้างประสบการณ์การเล่นหลักและรากฐานทางเทคนิคสำหรับเกม RPG ที่เป็นหนึ่งเดียว โครงการพัฒนาแบบเป็นรอบ โดยมีจุดตรวจสอบเพื่อแยกพฤติกรรมที่นำไปใช้แล้วออกจากผลลัพธ์ที่ผ่านการทดสอบ",
-        "th": "Công việc hiện tại xây dựng trải nghiệm chơi cốt lõi và nền tảng kỹ thuật cho một RPG nhất quán. Dự án được phát triển theo từng vòng lặp, với các checkpoint phân biệt hành vi đã triển khai và kết quả đã được kiểm thử."
+        "th": "Công việc hiện tại xây dựng trải nghiệm chơi cốt lõi và nền tảng kỹ thuật cho một RPG nhất quán. Dự án được phát triển theo từng vòng lặp, với các checkpoint phân biệt hành vi đã triển khai và kết quả đã được kiểm thử.",
+        "vi": "Công việc hiện tại xây dựng trải nghiệm chơi cốt lõi và nền tảng kỹ thuật cho một RPG nhất quán. Dự án được phát triển theo từng vòng lặp, với các checkpoint phân biệt hành vi đã triển khai và kết quả đã được kiểm thử."
     },
     "Responsive movement and a controller foundation for distinct character behaviors and animation states.": {
         "id": "Pergerakan responsif dan fondasi controller untuk berbagai perilaku karakter serta state animasi.",
@@ -1222,7 +1229,8 @@
         "pt-BR": "多様なキャラクターの動作やアニメーション状態に対応する、応答性の高い移動とコントローラー基盤。",
         "ja": "Отзывчивое управление движением и основа контроллера для разных моделей поведения персонажей и состояний анимации.",
         "ru": "การเคลื่อนไหวที่ตอบสนองดีและพื้นฐานคอนโทรลเลอร์สำหรับพฤติกรรมตัวละครและสถานะแอนิเมชันที่หลากหลาย",
-        "th": "Di chuyển phản hồi nhanh và nền tảng điều khiển cho các hành vi nhân vật cũng như trạng thái hoạt ảnh khác nhau."
+        "th": "Di chuyển phản hồi nhanh và nền tảng điều khiển cho các hành vi nhân vật cũng như trạng thái hoạt ảnh khác nhau.",
+        "vi": "Di chuyển phản hồi nhanh và nền tảng điều khiển cho các hành vi nhân vật cũng như trạng thái hoạt ảnh khác nhau."
     },
     "Readable combat feedback, defensive actions, stamina and magic management, and deliberate player decisions.": {
         "id": "Umpan balik pertarungan yang jelas, aksi bertahan, pengelolaan stamina dan sihir, serta keputusan pemain yang terarah.",
@@ -1234,7 +1242,8 @@
         "pt-BR": "分かりやすい戦闘フィードバック、防御アクション、スタミナと魔法の管理、そしてプレイヤーによる意図的な判断。",
         "ja": "Понятная обратная связь в бою, защитные действия, управление выносливостью и магией, а также осознанные решения игрока.",
         "ru": "ข้อมูลตอบกลับการต่อสู้ที่ชัดเจน การกระทำเชิงป้องกัน การจัดการพลังความอึดและเวทมนตร์ รวมถึงการตัดสินใจของผู้เล่นอย่างรอบคอบ",
-        "th": "Phản hồi chiến đấu rõ ràng, hành động phòng thủ, quản lý thể lực và phép thuật, cùng những quyết định có chủ đích của người chơi."
+        "th": "Phản hồi chiến đấu rõ ràng, hành động phòng thủ, quản lý thể lực và phép thuật, cùng những quyết định có chủ đích của người chơi.",
+        "vi": "Phản hồi chiến đấu rõ ràng, hành động phòng thủ, quản lý thể lực và phép thuật, cùng những quyết định có chủ đích của người chơi."
     },
     "Character growth and class direction built around meaningful unlocks.": {
         "id": "Perkembangan karakter dan arah kelas yang dibangun berdasarkan pembukaan kemampuan yang bermakna.",
@@ -1246,7 +1255,8 @@
         "pt-BR": "意味のあるアンロックを軸としたキャラクター成長とクラスの方向性。",
         "ja": "Развитие персонажа и направление классов строятся вокруг значимых открываемых возможностей.",
         "ru": "การเติบโตของตัวละครและแนวทางคลาสที่สร้างขึ้นจากการปลดล็อกที่มีความหมาย",
-        "th": "Phát triển nhân vật và định hướng lớp nhân vật xoay quanh những nội dung mở khóa có ý nghĩa."
+        "th": "Phát triển nhân vật và định hướng lớp nhân vật xoay quanh những nội dung mở khóa có ý nghĩa.",
+        "vi": "Phát triển nhân vật và định hướng lớp nhân vật xoay quanh những nội dung mở khóa có ý nghĩa."
     },
     "PC-first layouts and readable HUD systems with low-overhead presentation.": {
         "id": "Tata letak yang mengutamakan PC dan sistem HUD yang mudah dibaca dengan penyajian ringan.",
@@ -1258,7 +1268,8 @@
         "pt-BR": "PCを優先したレイアウトと、負荷を抑えた見やすいHUDシステム。",
         "ja": "Макеты в первую очередь для ПК и понятные HUD-системы с низкой нагрузкой на ресурсы.",
         "ru": "เลย์เอาต์ที่เน้น PC เป็นหลักและระบบ HUD ที่อ่านง่ายโดยใช้การนำเสนอที่ไม่หนักเครื่อง",
-        "th": "Bố cục ưu tiên PC và hệ thống HUD dễ đọc với cách trình bày tiết kiệm tài nguyên."
+        "th": "Bố cục ưu tiên PC và hệ thống HUD dễ đọc với cách trình bày tiết kiệm tài nguyên.",
+        "vi": "Bố cục ưu tiên PC và hệ thống HUD dễ đọc với cách trình bày tiết kiệm tài nguyên."
     },
     "Procedural dungeon foundations, elevation, encounters and progression spaces.": {
         "id": "Fondasi dungeon prosedural, elevasi, encounter, dan ruang progresi.",
@@ -1270,7 +1281,8 @@
         "pt-BR": "プロシージャル生成ダンジョンの基盤、高低差、遭遇イベント、進行エリア。",
         "ja": "Основы процедурных подземелий, уровни высоты, встречи и пространства развития.",
         "ru": "รากฐานดันเจียนแบบโพรซีเยอร์ ระดับความสูง การเผชิญหน้า และพื้นที่สำหรับความก้าวหน้า",
-        "th": "Nền tảng hầm ngục tạo theo thủ tục, độ cao, các cuộc chạm trán và không gian phát triển."
+        "th": "Nền tảng hầm ngục tạo theo thủ tục, độ cao, các cuộc chạm trán và không gian phát triển.",
+        "vi": "Nền tảng hầm ngục tạo theo thủ tục, độ cao, các cuộc chạm trán và không gian phát triển."
     },
     "Character and dungeon editing workflows are developed as a separate supporting-tool ecosystem.": {
         "id": "Alur kerja penyuntingan karakter dan dungeon dikembangkan sebagai ekosistem alat pendukung yang terpisah.",
@@ -1282,7 +1294,8 @@
         "pt-BR": "キャラクターやダンジョンの編集ワークフローは、独立した支援ツールのエコシステムとして開発されています。",
         "ja": "Процессы редактирования персонажей и подземелий разрабатываются как отдельная экосистема вспомогательных инструментов.",
         "ru": "เวิร์กโฟลว์การแก้ไขตัวละครและดันเจียนได้รับการพัฒนาเป็นระบบนิเวศเครื่องมือสนับสนุนแยกต่างหาก",
-        "th": "Quy trình chỉnh sửa nhân vật và hầm ngục được phát triển thành một hệ sinh thái công cụ hỗ trợ riêng."
+        "th": "Quy trình chỉnh sửa nhân vật và hầm ngục được phát triển thành một hệ sinh thái công cụ hỗ trợ riêng.",
+        "vi": "Quy trình chỉnh sửa nhân vật và hầm ngục được phát triển thành một hệ sinh thái công cụ hỗ trợ riêng."
     },
     "Internal QA is not a public player rating or a release claim.": {
         "id": "QA internal bukanlah peringkat pemain publik ataupun klaim bahwa game telah dirilis.",
@@ -1294,7 +1307,8 @@
         "pt-BR": "内部QAは、一般公開されるプレイヤー評価でも、リリースを示すものでもありません。",
         "ja": "Внутренняя проверка качества не является публичной оценкой игроков или заявлением о выпуске игры.",
         "ru": "การประกันคุณภาพภายในไม่ใช่คะแนนจากผู้เล่นสาธารณะหรือการประกาศวางจำหน่าย",
-        "th": "QA nội bộ không phải là đánh giá công khai của người chơi hay tuyên bố phát hành."
+        "th": "QA nội bộ không phải là đánh giá công khai của người chơi hay tuyên bố phát hành.",
+        "vi": "QA nội bộ không phải là đánh giá công khai của người chơi hay tuyên bố phát hành."
     },
     "Metaphy DevTools is the editor and supporting-system family for Metaphy games. These products help create characters, dungeons and stories. They are development tools, not additional game titles.": {
         "id": "Metaphy DevTools adalah keluarga editor dan sistem pendukung untuk game Metaphy. Produk-produk ini membantu membuat karakter, dungeon, dan cerita. Semuanya merupakan alat pengembangan, bukan judul game tambahan.",
@@ -1306,7 +1320,8 @@
         "pt-BR": "Metaphy DevToolsは、Metaphyゲーム向けのエディターと支援システムのファミリーです。キャラクター、ダンジョン、ストーリーの制作を支援する開発ツールであり、追加のゲームタイトルではありません。",
         "ja": "Metaphy DevTools — семейство редакторов и вспомогательных систем для игр Metaphy. Эти продукты помогают создавать персонажей, подземелья и истории. Это инструменты разработки, а не дополнительные игровые проекты.",
         "ru": "Metaphy DevTools เป็นกลุ่มเอดิเตอร์และระบบสนับสนุนสำหรับเกม Metaphy ผลิตภัณฑ์เหล่านี้ช่วยสร้างตัวละคร ดันเจียน และเรื่องราว โดยเป็นเครื่องมือพัฒนา ไม่ใช่ชื่อเกมเพิ่มเติม",
-        "th": "Metaphy DevTools là nhóm trình biên tập và hệ thống hỗ trợ cho các trò chơi Metaphy. Những sản phẩm này giúp tạo nhân vật, hầm ngục và cốt truyện. Đây là công cụ phát triển, không phải các tựa game bổ sung."
+        "th": "Metaphy DevTools là nhóm trình biên tập và hệ thống hỗ trợ cho các trò chơi Metaphy. Những sản phẩm này giúp tạo nhân vật, hầm ngục và cốt truyện. Đây là công cụ phát triển, không phải các tựa game bổ sung.",
+        "vi": "Metaphy DevTools là nhóm trình biên tập và hệ thống hỗ trợ cho các trò chơi Metaphy. Những sản phẩm này giúp tạo nhân vật, hầm ngục và cốt truyện. Đây là công cụ phát triển, không phải các tựa game bổ sung."
     },
     "Planned umbrella editor for the Metaphy series. The first RE + CE instance still needs a precise scope definition.": {
         "id": "Editor payung yang direncanakan untuk seri Metaphy. Cakupan pasti untuk instansi RE + CE pertama masih perlu ditentukan.",
@@ -1318,7 +1333,8 @@
         "pt-BR": "Metaphyシリーズ向けに計画されている統合エディターです。最初のRE + CE構成の正確な範囲は、まだ定義する必要があります。",
         "ja": "Планируемый универсальный редактор для серии Metaphy. Точные границы первой версии RE + CE ещё предстоит определить.",
         "ru": "เอดิเตอร์แบบครอบคลุมที่วางแผนไว้สำหรับซีรีส์ Metaphy โดยยังต้องกำหนดขอบเขตที่ชัดเจนของอินสแตนซ์ RE + CE แรก",
-        "th": "Trình biên tập tổng hợp được lên kế hoạch cho dòng Metaphy. Phạm vi chính xác của phiên bản RE + CE đầu tiên vẫn cần được xác định."
+        "th": "Trình biên tập tổng hợp được lên kế hoạch cho dòng Metaphy. Phạm vi chính xác của phiên bản RE + CE đầu tiên vẫn cần được xác định.",
+        "vi": "Trình biên tập tổng hợp được lên kế hoạch cho dòng Metaphy. Phạm vi chính xác của phiên bản RE + CE đầu tiên vẫn cần được xác định."
     },
     "Character Editor for MetaphyRPG. UCC and StudioNewRCTD2 are iterations in this same editor development line, not separate products.": {
         "id": "Character Editor untuk MetaphyRPG. UCC dan StudioNewRCTD2 adalah iterasi dalam jalur pengembangan editor yang sama, bukan produk terpisah.",
@@ -1330,7 +1346,8 @@
         "pt-BR": "MetaphyRPG向けのキャラクターエディターです。UCCとStudioNewRCTD2は同じエディター開発ラインの反復であり、別製品ではありません。",
         "ja": "Редактор персонажей для MetaphyRPG. UCC и StudioNewRCTD2 — итерации одной линии разработки редактора, а не отдельные продукты.",
         "ru": "Character Editor สำหรับ MetaphyRPG โดย UCC และ StudioNewRCTD2 เป็นการพัฒนาต่อยอดในสายเอดิเตอร์เดียวกัน ไม่ใช่ผลิตภัณฑ์แยกกัน",
-        "th": "Trình chỉnh sửa nhân vật cho MetaphyRPG. UCC và StudioNewRCTD2 là các phiên bản phát triển trong cùng một dòng editor, không phải sản phẩm riêng."
+        "th": "Trình chỉnh sửa nhân vật cho MetaphyRPG. UCC và StudioNewRCTD2 là các phiên bản phát triển trong cùng một dòng editor, không phải sản phẩm riêng.",
+        "vi": "Trình chỉnh sửa nhân vật cho MetaphyRPG. UCC và StudioNewRCTD2 là các phiên bản phát triển trong cùng một dòng editor, không phải sản phẩm riêng."
     },
     "Dungeon Editor direction for MetaphyRPG. The canonical public relationship to the existing MetaphyDungeon foundation is still being resolved.": {
         "id": "Arah Dungeon Editor untuk MetaphyRPG. Hubungan publik kanonis dengan fondasi MetaphyDungeon yang ada masih dalam proses penentuan.",
@@ -1342,7 +1359,8 @@
         "pt-BR": "MetaphyRPG向けのダンジョンエディター構想です。既存のMetaphyDungeon基盤との正式な公開上の関係は、まだ調整中です。",
         "ja": "Направление Dungeon Editor для MetaphyRPG. Официальная публичная связь с существующей основой MetaphyDungeon ещё уточняется.",
         "ru": "แนวทาง Dungeon Editor สำหรับ MetaphyRPG โดยความสัมพันธ์อย่างเป็นทางการต่อสาธารณะกับรากฐาน MetaphyDungeon ที่มีอยู่ยังอยู่ระหว่างการกำหนด",
-        "th": "Định hướng Dungeon Editor cho MetaphyRPG. Mối quan hệ chính thức khi công bố với nền tảng MetaphyDungeon hiện có vẫn đang được làm rõ."
+        "th": "Định hướng Dungeon Editor cho MetaphyRPG. Mối quan hệ chính thức khi công bố với nền tảng MetaphyDungeon hiện có vẫn đang được làm rõ.",
+        "vi": "Định hướng Dungeon Editor cho MetaphyRPG. Mối quan hệ chính thức khi công bố với nền tảng MetaphyDungeon hiện có vẫn đang được làm rõ."
     },
     "A character editing / rigging-related subsystem inside MetaphyCE and intended to be applied to MetaphyDE.": {
         "id": "Subsistem penyuntingan karakter/rigging di dalam MetaphyCE yang direncanakan juga diterapkan pada MetaphyDE.",
@@ -1354,7 +1372,8 @@
         "pt-BR": "MetaphyCE内のキャラクター編集／リギング関連サブシステムで、MetaphyDEへの適用も想定されています。",
         "ja": "Подсистема редактирования персонажей и риггинга внутри MetaphyCE, которую также планируется применить в MetaphyDE.",
         "ru": "ระบบย่อยด้านการแก้ไขตัวละครและริกกิงภายใน MetaphyCE ซึ่งมีแผนจะนำไปใช้กับ MetaphyDE ด้วย",
-        "th": "Một hệ thống phụ liên quan đến chỉnh sửa nhân vật và rigging bên trong MetaphyCE, dự kiến cũng được áp dụng cho MetaphyDE."
+        "th": "Một hệ thống phụ liên quan đến chỉnh sửa nhân vật và rigging bên trong MetaphyCE, dự kiến cũng được áp dụng cho MetaphyDE.",
+        "vi": "Một hệ thống phụ liên quan đến chỉnh sửa nhân vật và rigging bên trong MetaphyCE, dự kiến cũng được áp dụng cho MetaphyDE."
     },
     "Visual effects and character animation functionality support the game and editor workflows. They are not currently listed as independent top-level products.": {
         "id": "Fungsi efek visual dan animasi karakter mendukung alur kerja game serta editor. Saat ini keduanya tidak dicantumkan sebagai produk tingkat atas yang berdiri sendiri.",
@@ -1366,7 +1385,8 @@
         "pt-BR": "視覚効果とキャラクターアニメーション機能は、ゲームやエディターのワークフローを支援します。現時点では独立した上位製品として掲載していません。",
         "ja": "Функции визуальных эффектов и анимации персонажей поддерживают рабочие процессы игры и редакторов. Сейчас они не представлены как самостоятельные продукты верхнего уровня.",
         "ru": "ฟังก์ชันเอฟเฟกต์ภาพและแอนิเมชันตัวละครช่วยสนับสนุนเวิร์กโฟลว์ของเกมและเอดิเตอร์ ปัจจุบันยังไม่ได้ระบุเป็นผลิตภัณฑ์ระดับบนที่แยกต่างหาก",
-        "th": "Các chức năng hiệu ứng hình ảnh và hoạt ảnh nhân vật hỗ trợ quy trình làm việc của trò chơi và trình biên tập. Hiện chúng chưa được liệt kê như sản phẩm độc lập cấp cao."
+        "th": "Các chức năng hiệu ứng hình ảnh và hoạt ảnh nhân vật hỗ trợ quy trình làm việc của trò chơi và trình biên tập. Hiện chúng chưa được liệt kê như sản phẩm độc lập cấp cao.",
+        "vi": "Các chức năng hiệu ứng hình ảnh và hoạt ảnh nhân vật hỗ trợ quy trình làm việc của trò chơi và trình biên tập. Hiện chúng chưa được liệt kê như sản phẩm độc lập cấp cao."
     },
     "Existing dungeon editor foundation retained under its legacy route while the public MetaphyDE naming relationship is evaluated.": {
         "id": "Fondasi editor dungeon yang ada tetap dipertahankan melalui rute lamanya sambil mengevaluasi hubungan penamaan publik MetaphyDE.",
@@ -1378,7 +1398,8 @@
         "pt-BR": "既存のダンジョンエディター基盤は、MetaphyDEとの公開名称の関係を評価する間、旧ルートで維持されます。",
         "ja": "Существующая основа редактора подземелий сохраняется по старому маршруту, пока оценивается публичная связь названия с MetaphyDE.",
         "ru": "คงรากฐานเอดิเตอร์ดันเจียนเดิมไว้ในเส้นทางเก่า ขณะประเมินความสัมพันธ์ด้านชื่อเรียก MetaphyDE ต่อสาธารณะ",
-        "th": "Nền tảng trình chỉnh sửa hầm ngục hiện có vẫn được giữ tại đường dẫn cũ trong khi đánh giá mối quan hệ tên gọi công khai với MetaphyDE."
+        "th": "Nền tảng trình chỉnh sửa hầm ngục hiện có vẫn được giữ tại đường dẫn cũ trong khi đánh giá mối quan hệ tên gọi công khai với MetaphyDE.",
+        "vi": "Nền tảng trình chỉnh sửa hầm ngục hiện có vẫn được giữ tại đường dẫn cũ trong khi đánh giá mối quan hệ tên gọi công khai với MetaphyDE."
     },
     "the rigging / texture-layer tool is still called MeraphyRE or possibly MetaphyRE internally. MetaphyDev also remains an unresolved concept. Neither is presented here as an approved public product.": {
         "id": "Alat rigging/lapisan tekstur masih disebut MeraphyRE atau mungkin MetaphyRE secara internal. MetaphyDev juga masih berupa konsep yang belum diputuskan. Keduanya tidak ditampilkan di sini sebagai produk publik yang telah disetujui.",
@@ -1390,7 +1411,8 @@
         "pt-BR": "リギング／テクスチャレイヤーツールは、内部では引き続きMeraphyRE、またはMetaphyREと呼ばれています。MetaphyDevも未確定の構想です。どちらも承認済みの公開製品としては紹介していません。",
         "ja": "Инструмент риггинга и текстурных слоёв внутри команды пока называется MeraphyRE или, возможно, MetaphyRE. MetaphyDev также остаётся неутверждённой концепцией. Ни один из них здесь не представлен как одобренный публичный продукт.",
         "ru": "เครื่องมือริกกิงและเลเยอร์พื้นผิวยังคงเรียกภายในว่า MeraphyRE หรืออาจเป็น MetaphyRE ส่วน MetaphyDev ยังเป็นแนวคิดที่ไม่ได้ข้อสรุป ทั้งสองอย่างไม่ได้ถูกนำเสนอในที่นี้ว่าเป็นผลิตภัณฑ์สาธารณะที่ได้รับอนุมัติแล้ว",
-        "th": "Công cụ rigging/lớp texture hiện vẫn được gọi nội bộ là MeraphyRE hoặc có thể là MetaphyRE. MetaphyDev cũng vẫn là một ý tưởng chưa được chốt. Không mục nào được giới thiệu ở đây như sản phẩm công khai đã phê duyệt."
+        "th": "Công cụ rigging/lớp texture hiện vẫn được gọi nội bộ là MeraphyRE hoặc có thể là MetaphyRE. MetaphyDev cũng vẫn là một ý tưởng chưa được chốt. Không mục nào được giới thiệu ở đây như sản phẩm công khai đã phê duyệt.",
+        "vi": "Công cụ rigging/lớp texture hiện vẫn được gọi nội bộ là MeraphyRE hoặc có thể là MetaphyRE. MetaphyDev cũng vẫn là một ý tưởng chưa được chốt. Không mục nào được giới thiệu ở đây như sản phẩm công khai đã phê duyệt."
     },
     "This existing route is retained for continuity. MetaphyDungeon is the legacy dungeon-editing foundation in the Metaphy development-tool ecosystem, not a separate game title under MetaphyProject.": {
         "id": "Rute yang sudah ada ini dipertahankan demi kesinambungan. MetaphyDungeon adalah fondasi penyuntingan dungeon lama dalam ekosistem alat pengembangan Metaphy, bukan judul game terpisah di bawah MetaphyProject.",
