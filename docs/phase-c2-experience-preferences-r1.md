@@ -106,9 +106,10 @@ Key implementation commits:
 - Initial experience layer: `902572e3235eb0dee2b0a83306a6cdfc23934ac5`.
 - Navigation translation catalogue: `df146e7f01c59194348777cc1efbb97718b7b445`.
 - Core product-summary translations across all twelve locales: `72c4f8e0d09ab425b0b13d24bd1022373f2c9f87`.
+- Documentation coverage update: `c69bf742cbd5875d96c7c52ad21d526263770af2`.
 - Twelve-language expansion and replacement of the previously supported Hindi locale: `cb8c69ef09f7706f2165ce8567806eb2e3c73785`.
 - Thai label correction: `f38d0d5ac4afff6965b50bd67b53302ce0e8c055`.
-- README language catalog update: `2b58220f5ae6b3d32d465fc3a5c58944e189f60d`.
+- README language catalog update: `2b58220f5ae6b3d32d465fc3a5c58944e189f60d`; 36-phrase coverage update: `0c9083baf78f6e0d1ee3f0da5ac627d1342e824a`.
 - C2 language table and simulated-flow verification update: `b59ef04b3241472c3503d725dae932d7ae579dec`.
 ## 8. Verification record
 
@@ -123,6 +124,7 @@ Key implementation commits:
 - The shared script passed a JavaScript syntax compilation check.
 - All twelve locale dictionaries contain all 26 required preferences-interface labels and descriptions.
 - Shared navigation and key actions are included in the localized text catalogue.
+- All 36 content-catalogue entries have a non-empty translation for each of the 11 non-English locales.
 - The source defines three appearance choices, four rendering choices, local-storage error handling, RTL direction for Arabic and the runtime preference-change event.
 
 **Simulated preference-flow checks (mock DOM / browser APIs):**
