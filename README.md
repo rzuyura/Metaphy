@@ -42,3 +42,20 @@ Public studio website for **UnRenatx**, the independent studio identity behind o
 - Product lifecycle, internal QA checkpoints and public review scores are distinct.
 - Do not invent release dates, store listings, ratings or implementation claims.
 - Planned names remain provisional until confirmed.
+
+## Experience preferences — Phase C2
+
+The shared experience layer is available on all 12 public routes:
+
+- Appearance: `System` (default), `Light` and `Dark`.
+- Languages: English, Simplified Chinese, Spanish, Hindi, French, Arabic, Brazilian Portuguese, Japanese and Indonesian.
+- Rendering preference: `Standard`, `Medium`, `High` and `Low-Remix`.
+- Preferences are stored locally in the browser under `unrenatx.experience-preferences.v1`. No account or server-side profile is used.
+- `System` follows the operating system's color-scheme preference. Locale defaults to a supported browser language, with English as fallback.
+- The website exposes `data-theme`, `data-theme-preference`, `data-locale` and `data-render-mode` on the document root. Runtime code can subscribe to `unrenatx:preferenceschange` or read `window.UnRenatxExperience.getPreferences()`.
+
+**Runtime boundary:** render-mode selection is a saved preference only. WebGPU activation, WebGL2 fallback and Low-Remix rendering behavior are not implemented in C2; they belong to the later runtime phase.
+
+**Localization boundary:** the preference UI, shared navigation and initial key headings/hero copy have localized entries. Text not yet present in the translation catalogue intentionally remains in English; this phase does not claim complete long-form translation coverage.
+
+Implementation record: [`docs/phase-c2-experience-preferences-r1.md`](docs/phase-c2-experience-preferences-r1.md).
