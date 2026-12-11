@@ -18,17 +18,20 @@
   });
 
   const STORAGE_KEY = 'unrenatx.experience-preferences.v1';
-  const LOCALES = ['en', 'zh-CN', 'es', 'hi', 'fr', 'ar', 'pt-BR', 'ja', 'id'];
+  const LOCALES = ['en', 'zh-CN', 'es', 'de', 'fr', 'ar', 'pt-BR', 'ja', 'id', 'ru', 'th', 'vi'];
   const localeNames = [
     ['en', 'English'],
     ['zh-CN', '简体中文'],
     ['es', 'Español'],
-    ['hi', 'हिन्दी'],
+    ['de', 'Deutsch'],
     ['fr', 'Français'],
     ['ar', 'العربية'],
     ['pt-BR', 'Português (Brasil)'],
     ['ja', '日本語'],
-    ['id', 'Bahasa Indonesia']
+    ['id', 'Bahasa Indonesia'],
+    ['ru', 'Русский'],
+    ['th', 'ไทย'],
+    ['vi', 'Tiếng Việt']
   ];
 
   const messages = {
@@ -144,33 +147,117 @@
       detailCopyNote: 'Algunos textos detallados del proyecto aún no están en el catálogo de traducción y permanecen en inglés.',
       settingsButton: 'Preferencias'
     },
-    hi: {
-      preferences: 'प्राथमिकताएँ',
-      siteExperience: 'वेबसाइट / अनुभव',
-      close: 'प्राथमिकताएँ बंद करें',
-      appearance: 'रूप',
-      appearanceHint: 'वेबसाइट का रूप चुनें।',
-      themeSystem: 'सिस्टम',
-      themeLight: 'हल्का',
-      themeDark: 'गहरा',
-      language: 'भाषा',
-      languageHint: 'वेबसाइट की भाषा चुनें।',
-      rendering: 'रेंडरिंग मोड',
-      renderingHint: 'आने वाली रनटाइम सुविधाओं के लिए दृश्य मोड की प्राथमिकता चुनें।',
-      standard: 'मानक',
-      standardDesc: 'व्यापक अनुकूलता वाला संतुलित आधार।',
-      medium: 'मध्यम',
-      mediumDesc: 'मध्यम स्तर का दृश्य विवरण और प्रभाव।',
-      high: 'उच्च',
-      highDesc: 'उच्च विवरण का लक्ष्य। रनटाइम चरण में WebGL2 फ़ॉलबैक के साथ WebGPU की योजना है।',
-      lowRemix: 'Low-Remix',
-      lowRemixDesc: 'कम प्रभावों और दृश्य भार वाला हल्का विकल्प।',
-      saved: 'इस ब्राउज़र में प्राथमिकताएँ सक्रिय हैं।',
-      storageLimited: 'ब्राउज़र स्टोरेज उपलब्ध नहीं है। प्राथमिकताएँ केवल इस सत्र तक रहेंगी।',
-      browserOnly: 'प्राथमिकताएँ इसी डिवाइस पर रहती हैं और सर्वर पर नहीं भेजी जातीं।',
-      runtimeNote: 'रेंडरिंग मोड अभी केवल प्राथमिकता के रूप में सहेजा जाता है। इस चरण में ग्राफ़िक्स इंजन सक्रिय नहीं होता।',
-      detailCopyNote: 'वर्तमान अनुवाद सूची में शामिल न किए गए कुछ विस्तृत प्रोजेक्ट विवरण अंग्रेज़ी में ही रहेंगे।',
-      settingsButton: 'प्राथमिकताएँ'
+    de: {
+      preferences: "Einstellungen",
+      siteExperience: "WEBSITE / ERLEBNIS",
+      close: "Einstellungen schließen",
+      appearance: "Erscheinungsbild",
+      appearanceHint: "Wählen Sie das Erscheinungsbild der Website.",
+      themeSystem: "System",
+      themeLight: "Hell",
+      themeDark: "Dunkel",
+      language: "Sprache",
+      languageHint: "Wählen Sie die Sprache der Website.",
+      rendering: "Rendering-Modus",
+      renderingHint: "Wählen Sie eine visuelle Voreinstellung für zukünftige Laufzeitfunktionen.",
+      standard: "Standard",
+      standardDesc: "Ausgewogene Basis mit breiter Kompatibilität.",
+      medium: "Mittel",
+      mediumDesc: "Mittlerer visueller Detailgrad und Effekte.",
+      high: "Hoch",
+      highDesc: "Ziel für hohe Details. WebGPU mit WebGL2-Fallback ist für die Runtime-Phase geplant.",
+      lowRemix: "Low-Remix",
+      lowRemixDesc: "Leichtgewichtige Option mit reduzierten Effekten und geringerer visueller Last.",
+      saved: "Einstellungen sind in diesem Browser aktiv.",
+      storageLimited: "Der Browserspeicher ist nicht verfügbar. Einstellungen gelten nur für diese Sitzung.",
+      browserOnly: "Einstellungen bleiben auf diesem Gerät und werden nicht an einen Server gesendet.",
+      runtimeNote: "Der Rendering-Modus wird nur als Voreinstellung gespeichert. Die Aktivierung der Engine gehört nicht zu dieser Phase.",
+      detailCopyNote: "Einige ausführliche Projekttexte sind noch nicht im Übersetzungskatalog enthalten und bleiben auf Englisch.",
+      settingsButton: "Einstellungen"
+    },
+    ru: {
+      preferences: "Настройки",
+      siteExperience: "САЙТ / ВПЕЧАТЛЕНИЯ",
+      close: "Закрыть настройки",
+      appearance: "Оформление",
+      appearanceHint: "Выберите оформление сайта.",
+      themeSystem: "Системная",
+      themeLight: "Светлая",
+      themeDark: "Тёмная",
+      language: "Язык",
+      languageHint: "Выберите язык сайта.",
+      rendering: "Режим отображения",
+      renderingHint: "Выберите визуальный режим для будущих функций runtime.",
+      standard: "Стандартный",
+      standardDesc: "Сбалансированный режим с широкой совместимостью.",
+      medium: "Средний",
+      mediumDesc: "Умеренная детализация и визуальные эффекты.",
+      high: "Высокий",
+      highDesc: "Режим высокой детализации. WebGPU с резервным переходом на WebGL2 запланирован для этапа runtime.",
+      lowRemix: "Low-Remix",
+      lowRemixDesc: "Облегчённый режим с уменьшенным количеством эффектов и визуальной нагрузкой.",
+      saved: "Настройки активны в этом браузере.",
+      storageLimited: "Хранилище браузера недоступно. Настройки будут действовать только в течение этой сессии.",
+      browserOnly: "Настройки сохраняются на этом устройстве и не отправляются на сервер.",
+      runtimeNote: "Режим отображения пока сохраняется только как настройка. Запуск графического движка не входит в этот этап.",
+      detailCopyNote: "Некоторые подробные описания проектов ещё не включены в каталог переводов и останутся на английском.",
+      settingsButton: "Настройки"
+    },
+    th: {
+      preferences: "การตั้งค่า",
+      siteExperience: "เว็บไซต์ / ประสบการณ์",
+      close: "ปิดการตั้งค่า",
+      appearance: "รูปแบบการแสดงผล",
+      appearanceHint: "เลือกรูปแบบการแสดงผลของเว็บไซต์",
+      themeSystem: "ตามระบบ",
+      themeLight: "สว่าง",
+      themeDark: "มืด",
+      language: "ภาษา",
+      languageHint: "เลือกภาษาที่ใช้บนเว็บไซต์",
+      rendering: "โหมดการเรนเดอร์",
+      renderingHint: "เลือกค่ากำหนดด้านภาพสำหรับฟีเจอร์ runtime ในอนาคต",
+      standard: "มาตรฐาน",
+      standardDesc: "สมดุลและรองรับการใช้งานได้อย่างกว้างขวาง",
+      medium: "ปานกลาง",
+      mediumDesc: "รายละเอียดภาพและเอฟเฟกต์ระดับปานกลาง",
+      high: "สูง",
+      highDesc: "เป้าหมายสำหรับรายละเอียดสูง โดยวางแผนใช้ WebGPU พร้อม WebGL2 fallback ในเฟส runtime",
+      lowRemix: "Low-Remix",
+      lowRemixDesc: "โหมดน้ำหนักเบา ลดเอฟเฟกต์และภาระด้านภาพ",
+      saved: "การตั้งค่าถูกเปิดใช้งานในเบราว์เซอร์นี้แล้ว",
+      storageLimited: "ไม่สามารถใช้พื้นที่จัดเก็บของเบราว์เซอร์ได้ การตั้งค่าจะมีผลเฉพาะเซสชันนี้",
+      browserOnly: "การตั้งค่าจะอยู่ในอุปกรณ์นี้และไม่ถูกส่งไปยังเซิร์ฟเวอร์",
+      runtimeNote: "ขณะนี้โหมดการเรนเดอร์เป็นเพียงค่ากำหนด ยังไม่มีการเปิดใช้งานเอนจินในเฟสนี้",
+      detailCopyNote: "รายละเอียดโครงการบางส่วนยังไม่มีในแค็ตตาล็อกคำแปลและจะแสดงเป็นภาษาอังกฤษ",
+      settingsButton: "การตั้งค่า"
+    },
+    vi: {
+      preferences: "Tuỳ chọn",
+      siteExperience: "WEBSITE / TRẢI NGHIỆM",
+      close: "Đóng tuỳ chọn",
+      appearance: "Giao diện",
+      appearanceHint: "Chọn giao diện hiển thị của website.",
+      themeSystem: "Theo hệ thống",
+      themeLight: "Sáng",
+      themeDark: "Tối",
+      language: "Ngôn ngữ",
+      languageHint: "Chọn ngôn ngữ sử dụng trên website.",
+      rendering: "Chế độ kết xuất",
+      renderingHint: "Chọn tuỳ chọn hiển thị cho các tính năng runtime trong tương lai.",
+      standard: "Tiêu chuẩn",
+      standardDesc: "Thiết lập cân bằng với khả năng tương thích rộng.",
+      medium: "Trung bình",
+      mediumDesc: "Mức độ chi tiết hình ảnh và hiệu ứng vừa phải.",
+      high: "Cao",
+      highDesc: "Mục tiêu hiển thị chi tiết cao. WebGPU cùng phương án dự phòng WebGL2 được lên kế hoạch cho giai đoạn runtime.",
+      lowRemix: "Low-Remix",
+      lowRemixDesc: "Thiết lập nhẹ với hiệu ứng và tải hình ảnh được giảm bớt.",
+      saved: "Tuỳ chọn đang hoạt động trong trình duyệt này.",
+      storageLimited: "Không thể sử dụng bộ nhớ trình duyệt. Tuỳ chọn chỉ có hiệu lực trong phiên này.",
+      browserOnly: "Tuỳ chọn được lưu trên thiết bị này và không gửi đến máy chủ.",
+      runtimeNote: "Chế độ kết xuất hiện chỉ được lưu dưới dạng tuỳ chọn. Việc kích hoạt engine không nằm trong giai đoạn này.",
+      detailCopyNote: "Một số nội dung chi tiết của dự án chưa có trong danh mục dịch thuật và sẽ vẫn hiển thị bằng tiếng Anh.",
+      settingsButton: "Tuỳ chọn"
     },
     fr: {
       preferences: 'Préférences',
@@ -287,85 +374,397 @@
   };
 
   const pageCopy = {
-    'Skip to content': { id: 'Lewati ke konten', 'zh-CN': '跳转到内容', es: 'Saltar al contenido', hi: 'मुख्य सामग्री पर जाएँ', fr: 'Aller au contenu', ar: 'انتقل إلى المحتوى', 'pt-BR': 'Pular para o conteúdo', ja: 'コンテンツへスキップ' },
-    'Studio': { id: 'Studio', 'zh-CN': '工作室', es: 'Estudio', hi: 'स्टूडियो', fr: 'Studio', ar: 'الاستوديو', 'pt-BR': 'Estúdio', ja: 'スタジオ' },
-    'Games': { id: 'Game', 'zh-CN': '游戏', es: 'Juegos', hi: 'गेम', fr: 'Jeux', ar: 'الألعاب', 'pt-BR': 'Jogos', ja: 'ゲーム' },
-    'Portfolio': { id: 'Portofolio', 'zh-CN': '作品集', es: 'Portafolio', hi: 'पोर्टफोलियो', fr: 'Portfolio', ar: 'الأعمال', 'pt-BR': 'Portfólio', ja: 'ポートフォリオ' },
-    'Status': { id: 'Status', 'zh-CN': '状态', es: 'Estado', hi: 'स्थिति', fr: 'État', ar: 'الحالة', 'pt-BR': 'Status', ja: 'ステータス' },
-    'Versions': { id: 'Versi', 'zh-CN': '版本', es: 'Versiones', hi: 'संस्करण', fr: 'Versions', ar: 'الإصدارات', 'pt-BR': 'Versões', ja: 'バージョン' },
-    'Explore the work ↗': { id: 'Jelajahi karya ↗', 'zh-CN': '探索作品 ↗', es: 'Explorar el trabajo ↗', hi: 'काम देखें ↗', fr: 'Explorer les projets ↗', ar: 'استكشف الأعمال ↗', 'pt-BR': 'Explore os trabalhos ↗', ja: '作品を見る ↗' },
-    'Explore tools ↗': { id: 'Jelajahi alat ↗', 'zh-CN': '探索工具 ↗', es: 'Explorar herramientas ↗', hi: 'टूल देखें ↗', fr: 'Explorer les outils ↗', ar: 'استكشف الأدوات ↗', 'pt-BR': 'Explorar ferramentas ↗', ja: 'ツールを見る ↗' },
-    'Explore Metaphy games ↗': { id: 'Jelajahi game Metaphy ↗', 'zh-CN': '探索 Metaphy 游戏 ↗', es: 'Explorar juegos de Metaphy ↗', hi: 'Metaphy गेम देखें ↗', fr: 'Explorer les jeux Metaphy ↗', ar: 'استكشف ألعاب Metaphy ↗', 'pt-BR': 'Explorar jogos Metaphy ↗', ja: 'Metaphyのゲームを見る ↗' },
-    'View selected work →': { id: 'Lihat karya pilihan →', 'zh-CN': '查看精选作品 →', es: 'Ver trabajos seleccionados →', hi: 'चुने हुए काम देखें →', fr: 'Voir les projets sélectionnés →', ar: 'عرض الأعمال المختارة →', 'pt-BR': 'Ver trabalhos selecionados →', ja: '注目作品を見る →' },
-    'All games ↗': { id: 'Semua game ↗', 'zh-CN': '全部游戏 ↗', es: 'Todos los juegos ↗', hi: 'सभी गेम ↗', fr: 'Tous les jeux ↗', ar: 'جميع الألعاب ↗', 'pt-BR': 'Todos os jogos ↗', ja: 'すべてのゲーム ↗' },
-    'Game profile ↗': { id: 'Profil game ↗', 'zh-CN': '游戏介绍 ↗', es: 'Perfil del juego ↗', hi: 'गेम प्रोफ़ाइल ↗', fr: 'Fiche du jeu ↗', ar: 'ملف اللعبة ↗', 'pt-BR': 'Perfil do jogo ↗', ja: 'ゲーム紹介 ↗' },
-    'See project status ↗': { id: 'Lihat status proyek ↗', 'zh-CN': '查看项目状态 ↗', es: 'Ver el estado del proyecto ↗', hi: 'प्रोजेक्ट स्थिति देखें ↗', fr: 'Voir l’état du projet ↗', ar: 'اعرض حالة المشروع ↗', 'pt-BR': 'Ver status do projeto ↗', ja: 'プロジェクト状況を見る ↗' },
-    'DevTools': { id: 'DevTools', 'zh-CN': '开发工具', es: 'DevTools', hi: 'डेवटूल्स', fr: 'DevTools', ar: 'أدوات التطوير', 'pt-BR': 'DevTools', ja: '開発ツール' },
-    'Build worlds.': {
-      id: 'Bangun dunia.', 'zh-CN': '构建世界。', es: 'Construye mundos.', hi: 'दुनियाएँ बनाइए।',
-      fr: 'Construire des mondes.', ar: 'ابنِ عوالم.', 'pt-BR': 'Construa mundos.', ja: '世界を創る。'
+    "Skip to content": {
+        "id": "Lewati ke konten",
+        "zh-CN": "跳转到内容",
+        "es": "Saltar al contenido",
+        "fr": "Aller au contenu",
+        "ar": "انتقل إلى المحتوى",
+        "pt-BR": "Pular para o conteúdo",
+        "ja": "コンテンツへスキップ",
+        "de": "Zum Inhalt springen",
+        "ru": "Перейти к содержимому",
+        "th": "ข้ามไปยังเนื้อหา",
+        "vi": "Chuyển đến nội dung"
     },
-    'Shape systems.': {
-      id: 'Rancang sistem.', 'zh-CN': '塑造系统。', es: 'Da forma a los sistemas.', hi: 'प्रणालियों को आकार दें।',
-      fr: 'Façonner des systèmes.', ar: 'صمّم الأنظمة.', 'pt-BR': 'Dê forma aos sistemas.', ja: 'システムを形にする。'
+    "Studio": {
+        "id": "Studio",
+        "zh-CN": "工作室",
+        "es": "Estudio",
+        "fr": "Studio",
+        "ar": "الاستوديو",
+        "pt-BR": "Estúdio",
+        "ja": "スタジオ",
+        "de": "Studio",
+        "ru": "Студия",
+        "th": "สตูดิโอ",
+        "vi": "Studio"
     },
-    'One studio.': {
-      id: 'Satu studio.', 'zh-CN': '一个工作室。', es: 'Un estudio.', hi: 'एक स्टूडियो।',
-      fr: 'Un studio.', ar: 'استوديو واحد.', 'pt-BR': 'Um estúdio.', ja: 'ひとつのスタジオ。'
+    "Games": {
+        "id": "Game",
+        "zh-CN": "游戏",
+        "es": "Juegos",
+        "fr": "Jeux",
+        "ar": "الألعاب",
+        "pt-BR": "Jogos",
+        "ja": "ゲーム",
+        "de": "Spiele",
+        "ru": "Игры",
+        "th": "เกม",
+        "vi": "Trò chơi"
     },
-    'Three product worlds.': {
-      id: 'Tiga dunia produk.', 'zh-CN': '三个产品世界。', es: 'Tres mundos de productos.', hi: 'उत्पादों की तीन दुनिया।',
-      fr: 'Trois univers de produits.', ar: 'ثلاثة عوالم من المنتجات.', 'pt-BR': 'Três universos de produtos.', ja: '3つのプロダクトの世界。'
+    "Portfolio": {
+        "id": "Portofolio",
+        "zh-CN": "作品集",
+        "es": "Portafolio",
+        "fr": "Portfolio",
+        "ar": "الأعمال",
+        "pt-BR": "Portfólio",
+        "ja": "ポートフォリオ",
+        "de": "Portfolio",
+        "ru": "Портфолио",
+        "th": "ผลงาน",
+        "vi": "Hồ sơ năng lực"
     },
-    'Three worlds.': {
-      id: 'Tiga dunia.', 'zh-CN': '三个世界。', es: 'Tres mundos.', hi: 'तीन दुनिया।',
-      fr: 'Trois mondes.', ar: 'ثلاثة عوالم.', 'pt-BR': 'Três mundos.', ja: '3つの世界。'
+    "Status": {
+        "id": "Status",
+        "zh-CN": "状态",
+        "es": "Estado",
+        "fr": "État",
+        "ar": "الحالة",
+        "pt-BR": "Status",
+        "ja": "ステータス",
+        "de": "Status",
+        "ru": "Статус",
+        "th": "สถานะ",
+        "vi": "Trạng thái"
     },
-    'One creative umbrella.': {
-      id: 'Satu payung kreatif.', 'zh-CN': '一个创意体系。', es: 'Un mismo paraguas creativo.', hi: 'एक साझा रचनात्मक छतरी।',
-      fr: 'Un même ensemble créatif.', ar: 'مظلة إبداعية واحدة.', 'pt-BR': 'Um só guarda-chuva criativo.', ja: 'ひとつのクリエイティブな傘。'
+    "Versions": {
+        "id": "Versi",
+        "zh-CN": "版本",
+        "es": "Versiones",
+        "fr": "Versions",
+        "ar": "الإصدارات",
+        "pt-BR": "Versões",
+        "ja": "バージョン",
+        "de": "Versionen",
+        "ru": "Версии",
+        "th": "เว版本",
+        "vi": "Phiên bản"
     },
-    'Original games': {
-      id: 'Game orisinal', 'zh-CN': '原创游戏', es: 'Juegos originales', hi: 'मौलिक गेम',
-      fr: 'Jeux originaux', ar: 'ألعاب أصلية', 'pt-BR': 'Jogos originais', ja: 'オリジナルゲーム'
+    "Explore the work ↗": {
+        "id": "Jelajahi karya ↗",
+        "zh-CN": "探索作品 ↗",
+        "es": "Explorar el trabajo ↗",
+        "fr": "Explorer les projets ↗",
+        "ar": "استكشف الأعمال ↗",
+        "pt-BR": "Explore os trabalhos ↗",
+        "ja": "作品を見る ↗",
+        "de": "Arbeiten entdecken ↗",
+        "ru": "Посмотреть проекты ↗",
+        "th": "สำรวจผลงาน ↗",
+        "vi": "Khám phá các dự án ↗"
     },
-    'Build the worlds behind the games.': {
-      id: 'Bangun dunia di balik game.', 'zh-CN': '构建游戏背后的世界。', es: 'Construye los mundos que dan vida a los juegos.', hi: 'गेम के पीछे की दुनिया बनाएँ।',
-      fr: 'Construire les mondes qui donnent vie aux jeux.', ar: 'ابنِ العوالم التي تقف خلف الألعاب.', 'pt-BR': 'Construa os mundos por trás dos jogos.', ja: 'ゲームを支える世界を創る。'
+    "Explore tools ↗": {
+        "id": "Jelajahi alat ↗",
+        "zh-CN": "探索工具 ↗",
+        "es": "Explorar herramientas ↗",
+        "fr": "Explorer les outils ↗",
+        "ar": "استكشف الأدوات ↗",
+        "pt-BR": "Explorar ferramentas ↗",
+        "ja": "ツールを見る ↗",
+        "de": "Tools entdecken ↗",
+        "ru": "Посмотреть инструменты ↗",
+        "th": "สำรวจเครื่องมือ ↗",
+        "vi": "Khám phá công cụ ↗"
     },
-    'Creative software. Independent purpose.': {
-      id: 'Perangkat lunak kreatif. Tujuan mandiri.', 'zh-CN': '创意软件，各有独立目标。', es: 'Software creativo. Propósito independiente.', hi: 'रचनात्मक सॉफ़्टवेयर। स्वतंत्र उद्देश्य।',
-      fr: 'Logiciels créatifs. Objectif indépendant.', ar: 'برمجيات إبداعية. هدف مستقل.', 'pt-BR': 'Software criativo. Propósito independente.', ja: '創造的なソフトウェア。それぞれの目的。'
+    "Explore Metaphy games ↗": {
+        "id": "Jelajahi game Metaphy ↗",
+        "zh-CN": "探索 Metaphy 游戏 ↗",
+        "es": "Explorar juegos de Metaphy ↗",
+        "fr": "Explorer les jeux Metaphy ↗",
+        "ar": "استكشف ألعاب Metaphy ↗",
+        "pt-BR": "Explorar jogos Metaphy ↗",
+        "ja": "Metaphyのゲームを見る ↗",
+        "de": "Metaphy-Spiele entdecken ↗",
+        "ru": "Исследовать игры Metaphy ↗",
+        "th": "สำรวจเกม Metaphy ↗",
+        "vi": "Khám phá trò chơi Metaphy ↗"
     },
-    'Worlds worth getting lost in.': {
-      id: 'Dunia untuk dijelajahi.', 'zh-CN': '值得沉浸其中的世界。', es: 'Mundos en los que vale la pena perderse.', hi: 'ऐसी दुनिया जिनमें खो जाना अच्छा लगे।',
-      fr: 'Des mondes où se perdre avec plaisir.', ar: 'عوالم تستحق أن تتوه فيها.', 'pt-BR': 'Mundos que merecem ser explorados.', ja: '夢中になれる世界。'
+    "View selected work →": {
+        "id": "Lihat karya pilihan →",
+        "zh-CN": "查看精选作品 →",
+        "es": "Ver trabajos seleccionados →",
+        "fr": "Voir les projets sélectionnés →",
+        "ar": "عرض الأعمال المختارة →",
+        "pt-BR": "Ver trabalhos selecionados →",
+        "ja": "注目作品を見る →",
+        "de": "Ausgewählte Arbeiten ansehen →",
+        "ru": "Посмотреть избранные проекты →",
+        "th": "ดูผลงานที่คัดสรร →",
+        "vi": "Xem các dự án tiêu biểu →"
     },
-    'A clear view of the work.': {
-      id: 'Gambaran karya yang jelas.', 'zh-CN': '清晰呈现创作进展。', es: 'Una visión clara del trabajo.', hi: 'काम की स्पष्ट झलक।',
-      fr: 'Une vision claire du travail.', ar: 'صورة واضحة عن العمل.', 'pt-BR': 'Uma visão clara do trabalho.', ja: '取り組みを明確に。'
+    "All games ↗": {
+        "id": "Semua game ↗",
+        "zh-CN": "全部游戏 ↗",
+        "es": "Todos los juegos ↗",
+        "fr": "Tous les jeux ↗",
+        "ar": "جميع الألعاب ↗",
+        "pt-BR": "Todos os jogos ↗",
+        "ja": "すべてのゲーム ↗",
+        "de": "Alle Spiele ↗",
+        "ru": "Все игры ↗",
+        "th": "เกมทั้งหมด ↗",
+        "vi": "Tất cả trò chơi ↗"
     },
-    'Built in iterations.': {
-      id: 'Dibangun bertahap.', 'zh-CN': '迭代构建。', es: 'Construido por iteraciones.', hi: 'चरणबद्ध तरीके से निर्मित।',
-      fr: 'Construit par itérations.', ar: 'يُبنى على مراحل متتابعة.', 'pt-BR': 'Construído em iterações.', ja: '反復を重ねて構築。'
+    "Game profile ↗": {
+        "id": "Profil game ↗",
+        "zh-CN": "游戏介绍 ↗",
+        "es": "Perfil del juego ↗",
+        "fr": "Fiche du jeu ↗",
+        "ar": "ملف اللعبة ↗",
+        "pt-BR": "Perfil do jogo ↗",
+        "ja": "ゲーム紹介 ↗",
+        "de": "Spielprofil ↗",
+        "ru": "Страница игры ↗",
+        "th": "ข้อมูลเกม ↗",
+        "vi": "Hồ sơ trò chơi ↗"
     },
-    'Different work. Clear identities.': {
-      id: 'Karya berbeda. Identitas jelas.', 'zh-CN': '不同的作品，清晰的身份。', es: 'Trabajos distintos. Identidades claras.', hi: 'अलग काम। स्पष्ट पहचान।',
-      fr: 'Des projets distincts. Des identités claires.', ar: 'أعمال مختلفة وهويات واضحة.', 'pt-BR': 'Trabalhos distintos. Identidades claras.', ja: '異なる仕事。それぞれの明確な個性。'
+    "See project status ↗": {
+        "id": "Lihat status proyek ↗",
+        "zh-CN": "查看项目状态 ↗",
+        "es": "Ver el estado del proyecto ↗",
+        "fr": "Voir l’état du projet ↗",
+        "ar": "اعرض حالة المشروع ↗",
+        "pt-BR": "Ver status do projeto ↗",
+        "ja": "プロジェクト状況を見る ↗",
+        "de": "Projektstatus ansehen ↗",
+        "ru": "Посмотреть статус проекта ↗",
+        "th": "ดูสถานะโครงการ ↗",
+        "vi": "Xem trạng thái dự án ↗"
     },
-    'One craft. Many disciplines.': {
-      id: 'Satu keahlian. Banyak disiplin.', 'zh-CN': '一门技艺，多种领域。', es: 'Un oficio. Muchas disciplinas.', hi: 'एक कौशल। अनेक विधाएँ।',
-      fr: 'Un savoir-faire. Plusieurs disciplines.', ar: 'حرفة واحدة ومجالات متعددة.', 'pt-BR': 'Um ofício. Muitas disciplinas.', ja: 'ひとつの技。広がる専門領域。'
+    "DevTools": {
+        "id": "DevTools",
+        "zh-CN": "开发工具",
+        "es": "DevTools",
+        "fr": "DevTools",
+        "ar": "أدوات التطوير",
+        "pt-BR": "DevTools",
+        "ja": "開発ツール",
+        "de": "Entwicklertools",
+        "ru": "Инструменты разработки",
+        "th": "เครื่องมือพัฒนา",
+        "vi": "Công cụ phát triển"
     },
-    'Three identities. Clear boundaries.': {
-      id: 'Tiga identitas. Batas yang jelas.', 'zh-CN': '三种身份，边界清晰。', es: 'Tres identidades. Límites claros.', hi: 'तीन पहचान। स्पष्ट सीमाएँ।',
-      fr: 'Trois identités. Des frontières claires.', ar: 'ثلاث هويات وحدود واضحة.', 'pt-BR': 'Três identidades. Limites claros.', ja: '3つのアイデンティティ。明確な境界。'
+    "Build worlds.": {
+        "id": "Bangun dunia.",
+        "zh-CN": "构建世界。",
+        "es": "Construye mundos.",
+        "fr": "Construire des mondes.",
+        "ar": "ابنِ عوالم.",
+        "pt-BR": "Construa mundos.",
+        "ja": "世界を創る。",
+        "de": "Welten erschaffen.",
+        "ru": "Создавайте миры.",
+        "th": "สร้างโลก",
+        "vi": "Kiến tạo thế giới."
     },
-    'Follow the work as it takes shape.': {
-      id: 'Ikuti proses saat karya berkembang.', 'zh-CN': '关注作品逐步成形的过程。', es: 'Sigue el proceso mientras el trabajo toma forma.', hi: 'काम को आकार लेते हुए देखें।',
-      fr: 'Suivez le travail au fil de sa création.', ar: 'تابع العمل وهو يتشكل.', 'pt-BR': 'Acompanhe o trabalho enquanto ganha forma.', ja: '形になっていく制作の歩みを追う。'
+    "Shape systems.": {
+        "id": "Rancang sistem.",
+        "zh-CN": "塑造系统。",
+        "es": "Da forma a los sistemas.",
+        "fr": "Façonner des systèmes.",
+        "ar": "صمّم الأنظمة.",
+        "pt-BR": "Dê forma aos sistemas.",
+        "ja": "システムを形にする。",
+        "de": "Systeme gestalten.",
+        "ru": "Формируйте системы.",
+        "th": "ออกแบบระบบ",
+        "vi": "Định hình hệ thống."
+    },
+    "One studio.": {
+        "id": "Satu studio.",
+        "zh-CN": "一个工作室。",
+        "es": "Un estudio.",
+        "fr": "Un studio.",
+        "ar": "استوديو واحد.",
+        "pt-BR": "Um estúdio.",
+        "ja": "ひとつのスタジオ。",
+        "de": "Ein Studio.",
+        "ru": "Одна студия.",
+        "th": "หนึ่งสตูดิโอ",
+        "vi": "Một studio."
+    },
+    "Three product worlds.": {
+        "id": "Tiga dunia produk.",
+        "zh-CN": "三个产品世界。",
+        "es": "Tres mundos de productos.",
+        "fr": "Trois univers de produits.",
+        "ar": "ثلاثة عوالم من المنتجات.",
+        "pt-BR": "Três universos de produtos.",
+        "ja": "3つのプロダクトの世界。",
+        "de": "Drei Produktwelten.",
+        "ru": "Три мира продуктов.",
+        "th": "สามโลกของผลิตภัณฑ์",
+        "vi": "Ba thế giới sản phẩm."
+    },
+    "Three worlds.": {
+        "id": "Tiga dunia.",
+        "zh-CN": "三个世界。",
+        "es": "Tres mundos.",
+        "fr": "Trois mondes.",
+        "ar": "ثلاثة عوالم.",
+        "pt-BR": "Três mundos.",
+        "ja": "3つの世界。",
+        "de": "Drei Welten.",
+        "ru": "Три мира.",
+        "th": "สามโลก",
+        "vi": "Ba thế giới."
+    },
+    "One creative umbrella.": {
+        "id": "Satu payung kreatif.",
+        "zh-CN": "一个创意体系。",
+        "es": "Un mismo paraguas creativo.",
+        "fr": "Un même ensemble créatif.",
+        "ar": "مظلة إبداعية واحدة.",
+        "pt-BR": "Um só guarda-chuva criativo.",
+        "ja": "ひとつのクリエイティブな傘。",
+        "de": "Ein gemeinsames kreatives Dach.",
+        "ru": "Единая творческая экосистема.",
+        "th": "ร่มสร้างสรรค์เดียวกัน",
+        "vi": "Một hệ sinh thái sáng tạo chung."
+    },
+    "Original games": {
+        "id": "Game orisinal",
+        "zh-CN": "原创游戏",
+        "es": "Juegos originales",
+        "fr": "Jeux originaux",
+        "ar": "ألعاب أصلية",
+        "pt-BR": "Jogos originais",
+        "ja": "オリジナルゲーム",
+        "de": "Originalspiele",
+        "ru": "Оригинальные игры",
+        "th": "เกมต้นฉบับ",
+        "vi": "Trò chơi nguyên bản"
+    },
+    "Build the worlds behind the games.": {
+        "id": "Bangun dunia di balik game.",
+        "zh-CN": "构建游戏背后的世界。",
+        "es": "Construye los mundos que dan vida a los juegos.",
+        "fr": "Construire les mondes qui donnent vie aux jeux.",
+        "ar": "ابنِ العوالم التي تقف خلف الألعاب.",
+        "pt-BR": "Construa os mundos por trás dos jogos.",
+        "ja": "ゲームを支える世界を創る。",
+        "de": "Erschaffe die Welten hinter den Spielen.",
+        "ru": "Создавайте миры, стоящие за играми.",
+        "th": "สร้างโลกเบื้องหลังเกม",
+        "vi": "Xây dựng thế giới phía sau trò chơi."
+    },
+    "Creative software. Independent purpose.": {
+        "id": "Perangkat lunak kreatif. Tujuan mandiri.",
+        "zh-CN": "创意软件，各有独立目标。",
+        "es": "Software creativo. Propósito independiente.",
+        "fr": "Logiciels créatifs. Objectif indépendant.",
+        "ar": "برمجيات إبداعية. هدف مستقل.",
+        "pt-BR": "Software criativo. Propósito independente.",
+        "ja": "創造的なソフトウェア。それぞれの目的。",
+        "de": "Kreative Software. Eigenständiger Zweck.",
+        "ru": "Творческие программы. Самостоятельное назначение.",
+        "th": "ซอฟต์แวร์สร้างสรรค์ เพื่อเป้าหมายที่เป็นอิสระ",
+        "vi": "Phần mềm sáng tạo. Mục tiêu độc lập."
+    },
+    "Worlds worth getting lost in.": {
+        "id": "Dunia untuk dijelajahi.",
+        "zh-CN": "值得沉浸其中的世界。",
+        "es": "Mundos en los que vale la pena perderse.",
+        "fr": "Des mondes où se perdre avec plaisir.",
+        "ar": "عوالم تستحق أن تتوه فيها.",
+        "pt-BR": "Mundos que merecem ser explorados.",
+        "ja": "夢中になれる世界。",
+        "de": "Welten, in denen man sich gern verliert.",
+        "ru": "Миры, в которых хочется затеряться.",
+        "th": "โลกที่ควรค่าแก่การหลงใหล",
+        "vi": "Những thế giới đáng để đắm mình khám phá."
+    },
+    "A clear view of the work.": {
+        "id": "Gambaran karya yang jelas.",
+        "zh-CN": "清晰呈现创作进展。",
+        "es": "Una visión clara del trabajo.",
+        "fr": "Une vision claire du travail.",
+        "ar": "صورة واضحة عن العمل.",
+        "pt-BR": "Uma visão clara do trabalho.",
+        "ja": "取り組みを明確に。",
+        "de": "Ein klarer Überblick über die Arbeit.",
+        "ru": "Понятная картина текущей работы.",
+        "th": "ภาพรวมของผลงานอย่างชัดเจน",
+        "vi": "Cái nhìn rõ ràng về công việc."
+    },
+    "Built in iterations.": {
+        "id": "Dibangun bertahap.",
+        "zh-CN": "迭代构建。",
+        "es": "Construido por iteraciones.",
+        "fr": "Construit par itérations.",
+        "ar": "يُبنى على مراحل متتابعة.",
+        "pt-BR": "Construído em iterações.",
+        "ja": "反復を重ねて構築。",
+        "de": "Schrittweise entwickelt.",
+        "ru": "Создаётся итерациями.",
+        "th": "พัฒนาเป็นรอบ",
+        "vi": "Được xây dựng qua từng vòng lặp."
+    },
+    "Different work. Clear identities.": {
+        "id": "Karya berbeda. Identitas jelas.",
+        "zh-CN": "不同的作品，清晰的身份。",
+        "es": "Trabajos distintos. Identidades claras.",
+        "fr": "Des projets distincts. Des identités claires.",
+        "ar": "أعمال مختلفة وهويات واضحة.",
+        "pt-BR": "Trabalhos distintos. Identidades claras.",
+        "ja": "異なる仕事。それぞれの明確な個性。",
+        "de": "Unterschiedliche Arbeiten. Klare Identitäten.",
+        "ru": "Разные проекты. Чёткие идентичности.",
+        "th": "ผลงานต่างกัน อัตลักษณ์ชัดเจน",
+        "vi": "Các dự án khác nhau. Bản sắc rõ ràng."
+    },
+    "One craft. Many disciplines.": {
+        "id": "Satu keahlian. Banyak disiplin.",
+        "zh-CN": "一门技艺，多种领域。",
+        "es": "Un oficio. Muchas disciplinas.",
+        "fr": "Un savoir-faire. Plusieurs disciplines.",
+        "ar": "حرفة واحدة ومجالات متعددة.",
+        "pt-BR": "Um ofício. Muitas disciplinas.",
+        "ja": "ひとつの技。広がる専門領域。",
+        "de": "Ein Handwerk. Viele Disziplinen.",
+        "ru": "Одно мастерство. Множество направлений.",
+        "th": "หนึ่งทักษะ หลายสาขา",
+        "vi": "Một chuyên môn. Nhiều lĩnh vực."
+    },
+    "Three identities. Clear boundaries.": {
+        "id": "Tiga identitas. Batas yang jelas.",
+        "zh-CN": "三种身份，边界清晰。",
+        "es": "Tres identidades. Límites claros.",
+        "fr": "Trois identités. Des frontières claires.",
+        "ar": "ثلاث هويات وحدود واضحة.",
+        "pt-BR": "Três identidades. Limites claros.",
+        "ja": "3つのアイデンティティ。明確な境界。",
+        "de": "Drei Identitäten. Klare Grenzen.",
+        "ru": "Три идентичности. Чёткие границы.",
+        "th": "สามอัตลักษณ์ ขอบเขตชัดเจน",
+        "vi": "Ba bản sắc. Ranh giới rõ ràng."
+    },
+    "Follow the work as it takes shape.": {
+        "id": "Ikuti proses saat karya berkembang.",
+        "zh-CN": "关注作品逐步成形的过程。",
+        "es": "Sigue el proceso mientras el trabajo toma forma.",
+        "fr": "Suivez le travail au fil de sa création.",
+        "ar": "تابع العمل وهو يتشكل.",
+        "pt-BR": "Acompanhe o trabalho enquanto ganha forma.",
+        "ja": "形になっていく制作の歩みを追う。",
+        "de": "Verfolge, wie die Arbeit Gestalt annimmt.",
+        "ru": "Следите, как формируется работа.",
+        "th": "ติดตามผลงานที่ค่อย ๆ เป็นรูปเป็นร่าง",
+        "vi": "Theo dõi quá trình hình thành các dự án."
     }
-  };
+};
 
   function detectLocale() {
     const candidates = Array.isArray(navigator.languages) && navigator.languages.length
