@@ -245,3 +245,15 @@
   text-decoration-thickness:1px;
   text-underline-offset:3px;
 }
+
+
+/* Phase D2: optional WebGL2 orbital field for the Medium portfolio scene. */
+.pf-gl-canvas{position:absolute;inset:0;z-index:0;display:block;width:100%;height:100%;opacity:0;pointer-events:none;transition:opacity .25s ease}
+.pf-visual-index,.pf-visual-coordinate{z-index:1}
+.pf-visual-core{z-index:2}
+:root[data-render-backend="webgl2"] .pf-gl-canvas{opacity:1}
+:root[data-render-backend="webgl2"] .pf-orbit,
+:root[data-render-backend="webgl2"] .pf-orbit-node{opacity:0}
+:root[data-render-backend="webgl2"] .pf-visual-core{box-shadow:0 0 54px rgba(144,116,222,.13)}
+:root[data-effective-render-mode="low-remix"] .pf-gl-canvas{display:none}
+@media(prefers-reduced-motion:reduce){.pf-gl-canvas{transition:none}}

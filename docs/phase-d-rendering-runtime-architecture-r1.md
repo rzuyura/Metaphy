@@ -191,9 +191,9 @@ These checks validate the D0/D1 state contract and CSS-only behavior, not GPU ha
 
 ## 13. Remaining milestones
 
-1. **D2 — Medium:** implement WebGL2 only after a concrete visual scene demonstrates the need; test context creation, loss, resize and cleanup.
-2. **D3 — High:** implement WebGPU with WebGL2/DOM fallback only after D2 is stable.
-3. **D4 — Stabilization:** gather real performance, accessibility and physical low-memory evidence.
+1. **D2 — Medium:** implemented for the Portfolio orbital scene with WebGL2, bounded pixel ratio, 30 fps cap, reduced-motion handling, visibility suspension and DOM/CSS fallback.
+2. **D3 — High:** implement WebGPU only after D2 is stable and a scene justifies the additional renderer; retain WebGL2/DOM fallback.
+3. **D4 — Stabilization:** gather representative performance, accessibility and physical low-memory evidence.
 
 Production, Cloudflare settings and Actions workflows were not touched by D0/D1.
 
@@ -229,3 +229,43 @@ axe-core 4.10.3 (WCAG 2.1 A/AA and best-practice tags) scanned all 12 routes in 
 Low-Remix was additionally scanned on the Home, Portfolio and Status routes, at 390×844 and 320×844, in both themes. Across the six route/width cases, it reported 246 summed passes per theme, zero automated violations per theme, and no page-level horizontal overflow. This smaller Low-Remix scan does not claim every route has been manually reviewed.
 
 These are isolated-browser automated results, not a WCAG conformance certification, physical-device test, or GPU benchmark. No Cloudflare deployment, production change or GitHub Actions workflow was performed.
+
+
+## 15. D2 — Medium WebGL2 scene
+
+### Scene selection
+
+The Portfolio hero orbital artwork is the first and only D2 scene. Its existing three orbital paths and nodes provide a bounded visualization of connected creative systems. Other routes retain their current DOM/CSS presentation.
+
+Medium enhances this one scene with a procedural WebGL2 orbital field. The central identity mark and editorial labels remain semantic HTML. The original CSS orbit rings and nodes remain the fallback.
+
+### Adapter and lifecycle
+
+- Portfolio-only adapter: `assets/js/portfolio-renderer.js`, loaded only by `portfolio.html`.
+- WebGL2 is requested only when Medium is selected on that page.
+- The adapter uses a transparent WebGL2 canvas and one full-screen triangle; no image/texture downloads or third-party rendering library are required.
+- Adapter methods: `initialize`, `resize`, `pause`, `resume`, `setReducedMotion`, `dispose`.
+- Context loss emits `unrenatx:renderadapterfailure`; the runtime releases the adapter and returns to Standard DOM/CSS.
+- If WebGL2 is absent or shader/program initialization fails, the CSS orbital artwork remains visible with a diagnostic fallback reason.
+- The runtime exposes `window.UnRenatxRenderRuntime.retry()` to retry after a failure or capability change.
+
+### Resource guardrails
+
+- The scene is page-scoped; no WebGL context is created on routes without the portfolio scene.
+- Render loop is capped at 30 fps.
+- Device pixel ratio is capped at 1.25 and the drawing buffer is capped at approximately one megapixel.
+- Animation pauses when the document is hidden or the scene leaves the viewport.
+- Reduced motion draws one static frame and suppresses the continuous render loop.
+- No GPU vendor/device identifiers, hardware memory probes or telemetry are collected.
+- Standard and Low-Remix do not request WebGL2. High remains unimplemented and resolves to Standard.
+
+### User-facing behavior
+
+- Medium: WebGL2 orbital scene on Portfolio when supported; all other routes and unsupported browsers use Standard.
+- High: not implemented; Standard fallback.
+- The selected mode is preserved across fallback and reload.
+- Preferences descriptions and fallback notes are updated in all twelve locales.
+
+### Verification boundary
+
+D2 checks cover route behavior, shader/context availability in the isolated Chromium environment, fallback simulation, lifecycle, reduced motion, page visibility, responsive sizing and axe-core scans. A WebGL2 success in an isolated browser is not a substitute for representative physical hardware testing, including the developer's low-memory PC.
