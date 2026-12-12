@@ -75,3 +75,16 @@ The current development source includes a keyboard and contrast hardening pass:
 This is not a full WCAG conformance statement. Screen-reader, forced-colors, 200%/400% zoom, remaining keyboard paths, incomplete axe review and physical low-memory device checks remain open. Tests ran in isolated Chromium against immutable development source; no production branch, Cloudflare deployment or GitHub Actions workflow was changed.
 
 Detailed record: [`docs/phase-c2-accessibility-follow-up-r1.md`](docs/phase-c2-accessibility-follow-up-r1.md).
+
+## Final accessibility verification — 12 Dec 2026
+
+The current development source adds keyboard-operable horizontal regions: ArrowLeft/ArrowRight scroll, while Home/End move to the beginning/end. The portfolio focus strip and both status tables provide localizable accessible names; the localization resolver now applies page-copy translations to aria-label attributes as well as visible page text.
+
+**Clean isolated Chromium results:**
+
+- All 12 routes passed the keyboard matrix at 390×844: skip link visibility, mobile menu activation and Escape/focus return, Preferences open, Tab/Shift+Tab boundary behavior, Escape closure and focus return. No JavaScript errors.
+- axe-core 4.10.3, WCAG 2.1 A/AA and best-practice tags: at both 390×844 and 1440×900, each 12-route theme matrix reported 472 passes, zero automated violations, and 25 incomplete checks per theme. Incomplete checks require human review.
+- Responsive reflow equivalents at 640×800 and 320×800 across all 12 routes (24 cases) found no page horizontal scrolling and no visible focusable controls outside the viewport. The skip link became visible when focused.
+- At 320×800 the Preferences dialog fit within the viewport. Horizontal scrolling in the portfolio signal strip and status table responded to ArrowRight/Home.
+
+These are automated/source-injected tests, not a full WCAG conformance claim. Actual browser-level 200%/400% zoom, screen readers, forced-colors, manual review of axe incomplete checks and physical low-memory device testing remain open. Production was not changed and no Actions workflow was run.
