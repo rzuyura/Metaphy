@@ -196,3 +196,36 @@ These checks validate the D0/D1 state contract and CSS-only behavior, not GPU ha
 3. **D4 — Stabilization:** gather real performance, accessibility and physical low-memory evidence.
 
 Production, Cloudflare settings and Actions workflows were not touched by D0/D1.
+
+
+## 14. Verified D0/D1 route and preference matrix
+
+**Source commit:** `d4e81d7eb004d0072c61f40e78e47bfbcaf5808d`  
+**Browser:** isolated Chromium, 390×844 by default; responsive Low-Remix checks also at 320×844.  
+**Source handling:** linked production scripts/styles were stripped from each HTML fixture; immutable development CSS/JS were injected into the page's main execution context.
+
+- 12/12 public routes initialized the runtime with requested/effective `standard` and backend `dom-css`.
+- Standard remains the default and retains the existing CSS ticker animation.
+- Low-Remix resolves to `low-remix`, switches the ticker to static wrapped content, removes duplicate loop-only ticker items, and keeps all distinct ticker labels visible.
+- Medium and High resolve to effective Standard with `renderer-not-implemented`; the requested preference remains stored as Medium/High.
+- Standard, Low-Remix, Medium and High each survived a simulated page reload with the requested mode restored and effective mode recalculated correctly.
+- Light theme and Indonesian locale selection did not alter the requested/effective render mode.
+- The Preferences dialog explanation for active and fallback modes was exercised in all 12 language options; all 12 messages were distinct and the outdated C2 wording was absent.
+- The reduced-motion query was emulated from no-preference → reduce → no-preference; the runtime state changed `false → true → false` accordingly.
+- Capability snapshot example in this Chromium session: DOM/CSS/SVG true; Canvas2D and WebGL2 `not-probed`; WebGPU API `exposed-unverified`; WebGPU adapter `not-probed`.
+- The D0 module does not call Canvas `getContext`, WebGL context creation, `navigator.gpu.requestAdapter` or `requestDevice`. This is API-surface reporting only, not a hardware-performance or GPU-adapter test.
+- Page JavaScript error list was empty in the isolated route and interaction tests.
+
+### Post-D1 accessibility scan
+
+axe-core 4.10.3 (WCAG 2.1 A/AA and best-practice tags) scanned all 12 routes in Light and Dark themes at 390×844:
+
+| Result | Dark | Light |
+|---|---:|---:|
+| Summed passing checks | 472 | 472 |
+| Automated violations | 0 | 0 |
+| Incomplete checks requiring human review | 25 | 25 |
+
+Low-Remix was additionally scanned on the Home, Portfolio and Status routes, at 390×844 and 320×844, in both themes. Across the six route/width cases, it reported 246 summed passes per theme, zero automated violations per theme, and no page-level horizontal overflow. This smaller Low-Remix scan does not claim every route has been manually reviewed.
+
+These are isolated-browser automated results, not a WCAG conformance certification, physical-device test, or GPU benchmark. No Cloudflare deployment, production change or GitHub Actions workflow was performed.

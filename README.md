@@ -92,3 +92,6 @@ These are automated/source-injected tests, not a full WCAG conformance claim. Ac
 ## Next phase — Rendering Runtime
 
 The D0 runtime state/capability contract and D1 Standard + Low-Remix CSS implementation are now present on the development branch. Standard is the GPU-free baseline; Low-Remix uses a compact static DOM/CSS treatment. Medium and High remain unimplemented and resolve to Standard without overwriting the saved preference. No Canvas2D/WebGL2/WebGPU context is created in D0/D1. See [`docs/phase-d-rendering-runtime-architecture-r1.md`](docs/phase-d-rendering-runtime-architecture-r1.md).
+
+
+D0/D1 implementation evidence: [`docs/phase-d0-d1-runtime-foundation-r1.md`](docs/phase-d0-d1-runtime-foundation-r1.md).
