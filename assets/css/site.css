@@ -130,3 +130,7 @@ html,body{max-width:100%;overflow-x:hidden}
   outline-offset:3px;
 }
 .skip-link:focus-visible{outline-color:#14150d;outline-offset:3px}
+
+
+/* Light-theme notice text must remain readable on its pale surface. */
+:root[data-theme="light"] .notice{color:#465b0b;background:rgba(115,87,184,.06)}
