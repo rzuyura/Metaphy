@@ -91,7 +91,7 @@ Preferences stay in local browser storage. They are not sent to an account or se
 - One native \`dialog\` contains appearance, language and four render-mode cards.
 - Theme and render choices expose their current state through \`aria-pressed\`.
 - The language selector is a native \`select\`.
-- The dialog supports native Escape behavior and returns focus through the browser's dialog behavior.
+- The native dialog supports Escape and returns focus to its Preferences trigger. Explicit Tab / Shift+Tab boundary handling keeps keyboard focus cycling between the first and last focusable controls inside the dialog.
 - Arabic sets document direction to RTL; other supported locales use LTR.
 - Existing reduced-motion CSS remains in place; the new controls do not add animation-dependent behavior.
 
@@ -120,6 +120,7 @@ Key implementation commits:
 - C2 language table and simulated-flow verification update: `b59ef04b3241472c3503d725dae932d7ae579dec`.
 - Mobile ticker overflow hardening: final CSS commit `4cb4a72ba8a78613cffc6a5c3fb51d6023cd95c5` (intermediate investigation commit `313ffd56093bcaa858b47d3a1534013c793263b8`).
 - Priority short-label, page-title, meta-description, Open Graph and accessibility-label translations plus client-side attribute application: `b93ed2fc9207b355321792d80c6aa9b36369e0f5`.
+- Preferences dialog keyboard focus-loop hardening after isolated Chromium exposed a focus-boundary escape: `86106ab56454bd85f85d2baa6a82a46b8b4c6acb`.
 ## 8. Verification record
 
 **Source-level observations:**
@@ -163,13 +164,15 @@ Key implementation commits:
 - The shared home, navigation-toggle and primary-navigation accessible names changed to German and Arabic; the studio-focus and game-profile accessible names were also verified. Arabic retained `dir="rtl"`.
 - The browser displayed the localized heading and CTA in German and Indonesian. The 12-language selector still contained no Hindi option.
 - No JavaScript page errors were recorded during this latest metadata/accessibility-label regression run.
+- No page errors were recorded.
+- Keyboard test on implementation commit `86106ab56454bd85f85d2baa6a82a46b8b4c6acb`: the Preferences dialog opened with Enter from its trigger; Tab traversed the close button, theme controls, language selector and four render choices without leaving the dialog; the last-to-first and first-to-last boundaries wrapped correctly; Escape closed the dialog and restored focus to the Preferences trigger. No page errors were recorded.
 - A second route-matrix regression loaded all 12 public HTML routes from the same immutable source commit, opened Preferences, selected German, and compared the document title, meta description, Open Graph title/description and root locale/direction. All 12/12 routes passed: `lang="de"`, LTR direction, localized title equals Open Graph title, and localized meta description equals Open Graph description. No page errors were recorded.
 
 These browser checks used an isolated Chromium session and source fetched from immutable GitHub commits. They do not constitute QA on the user's 4 GB PC.
 
 **Not verified yet:**
 
-- Full keyboard-only navigation through the whole site, screen-reader behavior, contrast checks and manual visual QA across all 12 routes.
+- Full-site keyboard-only navigation and focus order beyond the Preferences dialog, screen-reader behavior, contrast checks and manual visual QA across all 12 routes. The dialog's own keyboard loop has been checked separately.
 - A further pass over decorative identifiers, product tokens, secondary captions and split inline text fragments. These are not yet claimed as fully localized.
 - Search/social crawler previews in non-English languages. The current metadata translation is client-side; static HTML still contains the English fallback, so locale-specific URLs or server-side rendering would be required for crawler-visible localized previews.
 - QA on the user's low-memory PC or a representative physical low-memory device.
