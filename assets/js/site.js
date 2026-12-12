@@ -2311,6 +2311,25 @@
       if (event.target === dialog && typeof dialog.close === 'function') dialog.close();
     });
 
+    dialog.addEventListener('keydown', event => {
+      if (event.key !== 'Tab') return;
+      const focusable = Array.from(dialog.querySelectorAll(
+        'button:not([disabled]), select:not([disabled]), input:not([disabled]), textarea:not([disabled]), a[href], [tabindex]:not([tabindex="-1"])'
+      )).filter(node => node.getClientRects().length > 0 && node.getAttribute('aria-hidden') !== 'true');
+      if (!focusable.length) return;
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      const active = document.activeElement;
+
+      if (event.shiftKey && (active === first || active === dialog)) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && (active === last || active === dialog)) {
+        event.preventDefault();
+        first.focus();
+      }
+    }, true);
+
     dialog.querySelectorAll('[data-theme-choice]').forEach(button => {
       button.addEventListener('click', () => {
         preferences.theme = button.dataset.themeChoice;
