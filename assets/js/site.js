@@ -24,6 +24,30 @@
     });
   }
 
+  // Let keyboard users scroll horizontally overflowed content regions.
+  document.querySelectorAll('[data-keyboard-scroll-x]').forEach(region => {
+    region.addEventListener('keydown', event => {
+      if (event.altKey || event.ctrlKey || event.metaKey) return;
+      const maxScroll = region.scrollWidth - region.clientWidth;
+      if (maxScroll <= 1) return;
+
+      const step = Math.max(48, Math.round(region.clientWidth * 0.2));
+      if (event.key === 'ArrowRight') {
+        event.preventDefault();
+        region.scrollLeft = Math.min(maxScroll, region.scrollLeft + step);
+      } else if (event.key === 'ArrowLeft') {
+        event.preventDefault();
+        region.scrollLeft = Math.max(0, region.scrollLeft - step);
+      } else if (event.key === 'Home') {
+        event.preventDefault();
+        region.scrollLeft = 0;
+      } else if (event.key === 'End') {
+        event.preventDefault();
+        region.scrollLeft = maxScroll;
+      }
+    });
+  });
+
   document.querySelectorAll('[data-year]').forEach(node => {
     node.textContent = String(new Date().getFullYear());
   });
@@ -2106,7 +2130,9 @@
     "View MetaphyUnMemorized": Object.fromEntries(supplementaryLocaleOrder.map((locale, index) => [locale, ["Lihat MetaphyUnMemorized","查看 MetaphyUnMemorized","Ver MetaphyUnMemorized","MetaphyUnMemorized ansehen","Voir MetaphyUnMemorized","اعرض MetaphyUnMemorized","Ver MetaphyUnMemorized","MetaphyUnMemorizedを見る","Посмотреть MetaphyUnMemorized","ดู MetaphyUnMemorized","Xem MetaphyUnMemorized"][index]])),
     "View MetaphyRPG": Object.fromEntries(supplementaryLocaleOrder.map((locale, index) => [locale, ["Lihat MetaphyRPG","查看 MetaphyRPG","Ver MetaphyRPG","MetaphyRPG ansehen","Voir MetaphyRPG","اعرض MetaphyRPG","Ver MetaphyRPG","MetaphyRPGを見る","Посмотреть MetaphyRPG","ดู MetaphyRPG","Xem MetaphyRPG"][index]])),
     "Abstract orbital artwork representing connected creative systems": Object.fromEntries(supplementaryLocaleOrder.map((locale, index) => [locale, ["Ilustrasi orbit abstrak yang mewakili sistem kreatif saling terhubung","象征相互连接的创意系统的抽象轨道图","Ilustración orbital abstracta que representa sistemas creativos conectados","Abstrakte Orbitalgrafik für miteinander verbundene kreative Systeme","Illustration orbitale abstraite représentant des systèmes créatifs connectés","عمل فني مداري تجريدي يرمز إلى أنظمة إبداعية مترابطة","Arte orbital abstrata que representa sistemas criativos conectados","つながる創造的システムを表す抽象的な軌道アート","Абстрактное орбитальное изображение взаимосвязанных творческих систем","งานศิลป์วงโคจรนามธรรมที่สื่อถึงระบบสร้างสรรค์ที่เชื่อมโยงกัน","Hình minh họa quỹ đạo trừu tượng thể hiện các hệ thống sáng tạo liên kết"][index]])),
-    "Areas of focus": Object.fromEntries(supplementaryLocaleOrder.map((locale, index) => [locale, ["Bidang fokus","重点领域","Áreas de enfoque","Schwerpunkte","Domaines d’intérêt","مجالات التركيز","Áreas de foco","重点分野","Области внимания","ด้านที่มุ่งเน้น","Các lĩnh vực trọng tâm"][index]]))
+    "Areas of focus": Object.fromEntries(supplementaryLocaleOrder.map((locale, index) => [locale, ["Bidang fokus","重点领域","Áreas de enfoque","Schwerpunkte","Domaines d’intérêt","مجالات التركيز","Áreas de foco","重点分野","Области внимания","ด้านที่มุ่งเน้น","Các lĩnh vực trọng tâm"][index]])),
+    "Scrollable game title dashboard": Object.fromEntries(supplementaryLocaleOrder.map((locale, index) => [locale, ["Dasbor judul game yang dapat digulir","可水平滚动的游戏标题面板","Panel de títulos de juegos desplazable","Horizontal scrollbares Spieletitel-Dashboard","Tableau des titres de jeux défilant horizontalement","لوحة عناوين الألعاب القابلة للتمرير","Painel de títulos de jogos roláveis","横スクロール可能なゲーム一覧","Прокручиваемая таблица игровых проектов","แดชบอร์ดรายชื่อเกมที่เลื่อนได้","Bảng danh sách trò chơi có thể cuộn"][index]])),
+    "Scrollable product families": Object.fromEntries(supplementaryLocaleOrder.map((locale, index) => [locale, ["Keluarga produk yang dapat digulir","可水平滚动的产品系列","Familias de productos desplazables","Horizontal scrollbare Produktfamilien","Familles de produits défilant horizontalement","عائلات المنتجات القابلة للتمرير","Famílias de produtos roláveis","横スクロール可能な製品一覧","Прокручиваемые семейства продуктов","กลุ่มผลิตภัณฑ์ที่เลื่อนได้","Các nhóm sản phẩm có thể cuộn"][index]]))
   };
   Object.entries(supplementaryPageCopy).forEach(([key, translations]) => {
     if (!pageCopy[key]) pageCopy[key] = translations;
