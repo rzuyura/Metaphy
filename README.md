@@ -98,3 +98,5 @@ D0/D1 implementation evidence: [`docs/phase-d0-d1-runtime-foundation-r1.md`](doc
 
 
 D2 Medium WebGL2 implementation and isolated verification: [`docs/phase-d2-medium-webgl2-r1.md`](docs/phase-d2-medium-webgl2-r1.md).
+
+D2 Medium WebGL2 implementation and verification limits: [`docs/phase-d2-medium-webgl2-r1.md`](docs/phase-d2-medium-webgl2-r1.md).

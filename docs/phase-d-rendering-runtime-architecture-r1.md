@@ -1,7 +1,7 @@
 # Phase D Rendering Runtime Architecture R1
 
 **Date:** 12 December 2026  
-**Status:** D0 runtime state/capability contract and D1 Standard + Low-Remix are implemented on the development branch. Medium/WebGL2 and High/WebGPU remain unimplemented and safely resolve to Standard. Automated isolated Chromium verification is complete; this is not a production deployment or GPU performance certification.  
+**Status:** D0/D1 are implemented. D2 adds the Portfolio Medium WebGL2 adapter and CSS fallback on the development branch. Adapter lifecycle and fallback paths were verified with a deterministic mock driver; the isolated Chromium host does not expose WebGL2, so real shader compilation, GPU output and hardware performance remain unverified. High/WebGPU is not implemented. Nothing is deployed to production.  
 **Scope:** UnRenatx / Metaphy studio website visual runtime, consuming the Phase C2 experience-preference API. This is not the MetaphyProject RPG game renderer.
 
 ## 1. Design goals
@@ -268,4 +268,4 @@ Medium enhances this one scene with a procedural WebGL2 orbital field. The centr
 
 ### Verification boundary
 
-D2 checks cover route behavior, shader/context availability in the isolated Chromium environment, fallback simulation, lifecycle, reduced motion, page visibility, responsive sizing and axe-core scans. A WebGL2 success in an isolated browser is not a substitute for representative physical hardware testing, including the developer's low-memory PC.
+D2 route behavior, lazy initialization, unsupported-browser fallback, adapter lifecycle, simulated shader failure/context loss, reduced motion, visibility suspension, responsive buffer limits and axe-core checks were exercised. The isolated Chromium host reports WebGL2 unavailable. The success path was therefore exercised with a deterministic mock WebGL2 driver only: this verifies adapter orchestration and cleanup, not GLSL compilation, rendered GPU output or performance. Representative WebGL2-enabled browser and physical-device validation remain open, including the developer's low-memory PC.
