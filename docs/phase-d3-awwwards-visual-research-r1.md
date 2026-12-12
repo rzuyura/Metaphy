@@ -222,6 +222,47 @@ https://701b0370.metaphy.pages.dev/preview/field-atlas.html
 
 The preview deployment completed successfully. It is not the production deployment. No production branch merge, production promotion, or production deployment was performed for D3B.
 
+## 6. D3B verification update — 12 December 2026
+
+### Updated preview
+
+- Latest prototype commit: `d4beb27694469140c47d08f87c255928aadecbc7`.
+- Updated Cloudflare preview: https://80fdd7ed.metaphy.pages.dev/preview/field-atlas.html
+- Deployment ID: `80fdd7ed-b4bf-4265-a570-985dbac2fdf8`.
+- Cloudflare queued, initialized, cloned, built, and deployed successfully.
+- Environment: `preview`, branch: `metaphy-portfolio-dev-v2-x`.
+- Production branch was not changed and production was not redeployed.
+
+### Visual and functional checks
+
+| Check | Result | Evidence / boundary |
+|---|---|---|
+| Desktop composition | Reviewed | Full-page browser capture at 1440 px |
+| Mobile Indonesian heading | Corrected | 390 px capture no longer crops the hero headline |
+| Mobile Arabic RTL | Reviewed | 390 px capture shows RTL navigation and copy layout |
+| Responsive widths | No horizontal overflow | DOM width checks at 320, 390, 768, 1440, and 1920 px |
+| Feature capture | Loaded | Browser confirmed natural image width greater than zero |
+| Duplicate image use | Removed | Main work card no longer repeats the hero capture |
+| Nine-language selector | Confirmed | EN, zh-CN, ES, DE, FR, AR, PT-BR, JA, ID |
+| Project-detail translations | Confirmed | Terrain, layers, map workflow, and capture label switch in all nine |
+| Arabic direction | Confirmed | `document.documentElement.dir === "rtl"` |
+| Theme control | Confirmed | System default, Dark and Light modes; computed backgrounds changed |
+| Reduced-motion | Not fully tested | CSS preference rule exists; runtime behavior still needs a dedicated test |
+| Automated accessibility | Not completed | axe-core was unavailable in the isolated browser; do not claim an accessibility pass |
+| Screen-reader / keyboard review | Not completed | Remains in the quality-review phase |
+
+### Corrections made after visual inspection
+
+- Removed the duplicate MetaphyDungeon screenshot from the project card. Its card now presents verified capabilities as an editorial text/specification panel.
+- Added minimum-width handling to the work grid and project cards to prevent mobile intrinsic-width overflow.
+- Reduced and constrained the mobile hero headline so longer Indonesian text does not clip.
+- Added localized capability and capture labels across the nine requested languages.
+- Verified that the single product screenshot remains correctly labelled as a development capture, not gameplay footage.
+
+### Current readiness
+
+D3B is a reviewable design prototype, not an approved replacement for the homepage. The direction is worth continuing, but D3C should begin only after authentic visual material for the wider Metaphy project family is available and the nine-language layout is reviewed beyond the first-screen copy. No production deployment is authorized by this report.
+
 ## 7. Work plan
 
 ### D3A — Asset inventory and content truth
