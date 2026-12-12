@@ -59,3 +59,19 @@ The shared experience layer is available on all 12 public routes:
 **Localization boundary:** the preference UI has all 26 interface labels/descriptions translated across all 12 languages. The shared page-copy catalogue contains 229 unique entries, each translated in all 11 non-English locales. This includes 94 long-form page strings, priority short labels and calls to action, all 12 page titles and descriptions (including Open Graph title/description values), and 10 shared accessibility labels/alt descriptions. Decorative identifiers, product tokens and some split inline fragments remain outside the completed coverage. Metadata and accessible attributes update client-side when a visitor changes locale; the static HTML fallback remains English for crawlers that do not execute the page script.
 
 Implementation record: [`docs/phase-c2-experience-preferences-r1.md`](docs/phase-c2-experience-preferences-r1.md).
+
+## Accessibility follow-up — Phase C2 R1
+
+The current development source includes a keyboard and contrast hardening pass:
+
+- The skip link moves focus to the main landmark on all 12 routes.
+- The mobile navigation opens with the keyboard, closes with Escape, and restores focus to its toggle.
+- Interactive controls have a visible 3px focus-visible outline.
+- Light and dark modes use adjusted muted/accent text tokens; the portfolio surfaces and notice panels now adapt to Light mode instead of retaining dark-only text/surface combinations.
+- Native control color-scheme follows the selected appearance.
+
+**Automated verification:** axe-core 4.10.3 ran WCAG 2.1 A/AA and best-practice tags on all 12 public routes in both themes at a 1440×900 viewport: 472 passes per theme, zero automated violations, and 50 incomplete checks requiring human review across both scans. A separate 390×844 Chromium keyboard matrix verified skip-link target, one H1 per route, menu open/close and focus restoration on all 12 routes. Preferences-dialog Tab/Shift+Tab boundaries and Escape focus restoration were also checked.
+
+This is not a full WCAG conformance statement. Screen-reader, forced-colors, 200%/400% zoom, remaining keyboard paths, incomplete axe review and physical low-memory device checks remain open. Tests ran in isolated Chromium against immutable development source; no production branch, Cloudflare deployment or GitHub Actions workflow was changed.
+
+Detailed record: [`docs/phase-c2-accessibility-follow-up-r1.md`](docs/phase-c2-accessibility-follow-up-r1.md).

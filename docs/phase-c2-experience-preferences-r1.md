@@ -1,6 +1,6 @@
 # Phase C2 — Experience Preferences & Localization Foundation R1
 
-**Status:** C2 preferences and core localization implemented on the development branch. Isolated Chromium interaction checks completed; broader accessibility and low-memory device QA remain pending.  
+**Status:** C2 preferences and core localization implemented on the development branch. All 12 public routes passed the current isolated Chromium keyboard matrix and axe-core WCAG 2.1 A/AA + best-practice scans in both themes with zero automated violations. Screen-reader, forced-colors, zoom and physical low-memory QA remain pending.  
 **Branch:** \`metaphy-portfolio-dev-v2-x\`  
 **Production boundary:** No production branch, Cloudflare setting, stable URL or deployment was changed.
 
@@ -92,6 +92,8 @@ Preferences stay in local browser storage. They are not sent to an account or se
 - Theme and render choices expose their current state through \`aria-pressed\`.
 - The language selector is a native \`select\`.
 - The native dialog supports Escape and returns focus to its Preferences trigger. Explicit Tab / Shift+Tab boundary handling keeps keyboard focus cycling between the first and last focusable controls inside the dialog.
+- All 12 route mains are programmatically focusable for the shared skip link. The mobile navigation closes on Escape and returns focus to its toggle.
+- Global interactive controls expose a visible 3px focus outline; light and dark native form control color schemes follow the selected theme.
 - Arabic sets document direction to RTL; other supported locales use LTR.
 - Existing reduced-motion CSS remains in place; the new controls do not add animation-dependent behavior.
 
@@ -172,7 +174,7 @@ These browser checks used an isolated Chromium session and source fetched from i
 
 **Not verified yet:**
 
-- Full-site keyboard-only navigation and focus order beyond the Preferences dialog, screen-reader behavior, contrast checks and manual visual QA across all 12 routes. The dialog's own keyboard loop has been checked separately.
+- Full keyboard traversal through every page control beyond the tested skip link, mobile navigation and Preferences dialog boundaries; screen-reader behavior, forced-colors/high-contrast mode, 200%/400% zoom and manual visual QA. Automated color contrast scans are complete for the current route/theme matrix, with 50 axe checks marked incomplete for human review.
 - A further pass over decorative identifiers, product tokens, secondary captions and split inline text fragments. These are not yet claimed as fully localized.
 - Search/social crawler previews in non-English languages. The current metadata translation is client-side; static HTML still contains the English fallback, so locale-specific URLs or server-side rendering would be required for crawler-visible localized previews.
 - QA on the user's low-memory PC or a representative physical low-memory device.
@@ -189,3 +191,18 @@ This is a source and isolated-browser validation record, not a full cross-device
 3. Decide whether future localized search/social previews require locale-specific URLs or server-rendered metadata. Current C2 metadata changes apply in the browser only.
 4. Begin the separate renderer phase only after the C2 preference and accessibility contract is signed off: Standard / Medium / High, WebGPU with WebGL2 fallback, and Low-Remix behavior.
 
+
+## 10. Accessibility and contrast follow-up R1 (12 Dec 2026)
+
+The follow-up implementation and browser evidence are recorded in [`docs/phase-c2-accessibility-follow-up-r1.md`](phase-c2-accessibility-follow-up-r1.md).
+
+**Implementation commits:**
+
+- `36013d4ff839a0dcb2c764273451cb5a14970fec` — skip-link main focus target, mobile-navigation Escape and focus restoration, 3px global focus-visible outline, semantic theme tokens and native color-scheme synchronization.
+- `67c217cd49e1c2f2341e16465e2008766d6eb039` — fine-print color contrast correction.
+- `24aa2bffd857d06f3ba5af6b64a1f88b14b604e8` — light-theme notice and portfolio surface/text contrast corrections.
+- `c95c2fd40cfb0af968a91fc136b877c6070a8b47` — visible underline treatment for breadcrumb links, so color is not the only identifying cue.
+
+**Isolated Chromium evidence:** all 12 public HTML routes passed the mobile keyboard/skip-link/navigation matrix. axe-core 4.10.3 was run at a 1440×900 viewport for all 12 routes in Dark and Light themes using WCAG 2.1 A/AA and best-practice tags: 472 passing rules per theme, zero automated violations in either theme, and 50 incomplete/manual-review checks across the two theme scans. Incomplete checks are not reported as passes or failures.
+
+These are automated/source-injected checks in an isolated browser, not screen-reader certification, a complete WCAG conformance claim, physical-device testing or a production deployment. No Actions workflow or Cloudflare deployment was used.
