@@ -33,7 +33,7 @@ Deliver a shared website experience layer that works across the 12 public routes
 
 When no saved locale exists, the site attempts to match a supported browser language. English is the fallback when no supported browser language is found. The selector itself offers the twelve locales above.
 
-**Localization coverage boundary:** all 26 preference-interface labels/descriptions are translated for the twelve locales. The page-copy catalogue contains 124 entries, including 94 unique long-form text strings extracted from the 12 public routes. Every one of those 94 long-form strings has a non-empty translation in all 11 non-English locales. Some short labels, SEO metadata, page titles, Open Graph descriptions, and text fragments not present in the catalogue may still remain in English; a full metadata and short-label localization audit is still pending.
+**Localization coverage boundary (updated 12 Dec 2026):** the merged page-copy catalogue contains 229 unique entries, each with a non-empty translation in all 11 non-English locales. This includes the 94 previously audited long-form page strings, priority short labels and calls to action, all 12 page titles, all 12 meta descriptions (also used as Open Graph descriptions), the corresponding Open Graph titles, and 10 shared accessibility labels/alt descriptions. The 26 preferences-interface labels/descriptions remain complete across all 12 locales. Some decorative identifiers, product names, short split inline fragments and secondary captions are intentionally not translated or still need a separate polish pass. Metadata and accessible attributes are switched client-side when the selected locale is applied; the static HTML fallback remains English for crawlers that do not execute the page script. Locale-specific URLs or server-rendered metadata are not part of C2.
 ## 3. Appearance behavior
 
 - Fresh preference default: \`system\`.
@@ -119,6 +119,7 @@ Key implementation commits:
 - README language catalog update: `2b58220f5ae6b3d32d465fc3a5c58944e189f60d`; 36-phrase coverage update: `0c9083baf78f6e0d1ee3f0da5ac627d1342e824a`.
 - C2 language table and simulated-flow verification update: `b59ef04b3241472c3503d725dae932d7ae579dec`.
 - Mobile ticker overflow hardening: final CSS commit `4cb4a72ba8a78613cffc6a5c3fb51d6023cd95c5` (intermediate investigation commit `313ffd56093bcaa858b47d3a1534013c793263b8`).
+- Priority short-label, page-title, meta-description, Open Graph and accessibility-label translations plus client-side attribute application: `b93ed2fc9207b355321792d80c6aa9b36369e0f5`.
 ## 8. Verification record
 
 **Source-level observations:**
@@ -132,19 +133,9 @@ Key implementation commits:
 - The shared script passed a JavaScript syntax compilation check.
 - All twelve locale dictionaries contain all 26 required preferences-interface labels and descriptions.
 - Shared navigation and key actions are included in the localized text catalogue.
-- The source catalogue contains 124 page-copy entries; all 94 unique long-form text nodes extracted from the 12 public routes are mapped.
-- All 124 catalogue entries have non-empty values for all 11 non-English locales.
+- The merged source catalogue contains 229 unique page-copy entries, all with non-empty translations in each of the 11 non-English locales. All 94 previously extracted long-form page strings remain mapped.
+- All 229 catalogue entries have non-empty values for all 11 non-English locales. Twelve page titles, twelve meta descriptions, the matching Open Graph titles/descriptions, and 10 shared accessibility labels/alt descriptions are represented in the catalogue.
 - The source defines three appearance choices, four rendering choices, local-storage error handling, RTL direction for Arabic and the runtime preference-change event.
-
-**Simulated preference-flow checks (mock DOM / browser APIs):**
-
-- Fresh browser locale `de-DE` resolves to `de`.
-- Choosing Dark, Russian and Low-Remix updates the preference state and stores the expected JSON under the local storage key.
-- Reinitializing the script with the same storage restores Dark / Russian / Low-Remix.
-- Selecting Arabic applies document direction `rtl`.
-- A browser storage exception is handled and the session-only warning is surfaced.
-- A legacy saved `hi` locale is rejected and falls back to a supported locale; no Hindi locale option or Hindi translation entries remain in the code.
-- System appearance responds to a simulated operating-system color-scheme change.
 
 **Simulated preference-flow checks (mock DOM / browser APIs):**
 
@@ -167,13 +158,19 @@ Key implementation commits:
 - At a 390×844 viewport the preferences dialog remained within the viewport. The animated ticker enlarged the document's reported `scrollWidth`, but root clipping and `.site-shell` clipping kept horizontal scroll position at zero.
 - A 1440px desktop viewport also reported no horizontal page movement during the scroll attempt.
 - No JavaScript page errors were recorded in the isolated browser run.
+- The latest isolated Chromium regression run injected immutable source commit `b93ed2fc9207b355321792d80c6aa9b36369e0f5` into a local page context. German, Indonesian and Arabic were selected through the actual Preferences dialog.
+- In all three tested locales, `document.title`, `meta[name="description"]` and `og:title` changed to the expected translation. German and Arabic `og:description` also matched the localized page description.
+- The shared home, navigation-toggle and primary-navigation accessible names changed to German and Arabic; the studio-focus and game-profile accessible names were also verified. Arabic retained `dir="rtl"`.
+- The browser displayed the localized heading and CTA in German and Indonesian. The 12-language selector still contained no Hindi option.
+- No JavaScript page errors were recorded during this latest metadata/accessibility-label regression run.
 
 These browser checks used an isolated Chromium session and source fetched from immutable GitHub commits. They do not constitute QA on the user's 4 GB PC.
 
 **Not verified yet:**
 
 - Full keyboard-only navigation through the whole site, screen-reader behavior, contrast checks and manual visual QA across all 12 routes.
-- Full localization of page titles, SEO/Open Graph metadata, all short labels and every split inline text fragment. The 94 long-form content strings are translated, but this remaining audit is not complete.
+- A further pass over decorative identifiers, product tokens, secondary captions and split inline text fragments. These are not yet claimed as fully localized.
+- Search/social crawler previews in non-English languages. The current metadata translation is client-side; static HTML still contains the English fallback, so locale-specific URLs or server-side rendering would be required for crawler-visible localized previews.
 - QA on the user's low-memory PC or a representative physical low-memory device.
 - GPU capability detection, WebGPU activation, WebGL2 fallback or actual Low-Remix rendering behavior.
 - No GitHub Actions workflow was run.
@@ -183,7 +180,8 @@ This is a source and isolated-browser validation record, not a full cross-device
 
 ## 9. Next slice
 
-1. Finish the metadata and remaining short-label localization audit.
-2. Run accessibility and broader viewport checks in a supported browser/device environment; keep heavy runtime tests off the user's 4 GB PC.
-3. Begin the separate renderer phase only after the C2 preference and accessibility contract is signed off: Standard / Medium / High, WebGPU with WebGL2 fallback, and Low-Remix behavior.
+1. Continue the remaining decorative-label and split-fragment polish pass without translating product names, identifiers or technical tokens unnecessarily.
+2. Run full keyboard-only, focus-order, screen-reader, contrast and broader route/viewport checks in a supported browser/device environment. Keep heavy runtime tests off the user's 4 GB PC.
+3. Decide whether future localized search/social previews require locale-specific URLs or server-rendered metadata. Current C2 metadata changes apply in the browser only.
+4. Begin the separate renderer phase only after the C2 preference and accessibility contract is signed off: Standard / Medium / High, WebGPU with WebGL2 fallback, and Low-Remix behavior.
 
