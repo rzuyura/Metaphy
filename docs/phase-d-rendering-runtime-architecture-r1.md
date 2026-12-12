@@ -146,3 +146,53 @@ Implementation order is intentionally incremental. D0/D1 must work before D2, an
 4. What user-facing fallback notice wording should appear when High resolves to Medium or Standard?
 
 Until these decisions are confirmed by actual scene requirements, this document remains an architecture plan. It does not claim that WebGPU, WebGL2 or any renderer has been implemented or tested.
+
+## 10. D0 implementation — capability/state contract
+
+**Implementation:** `assets/js/render-runtime.js`, loaded after the shared preference layer on all 12 routes.
+
+- Reads `window.UnRenatxExperience.getPreferences()`; it does not duplicate the local-storage preference source.
+- Listens to `unrenatx:preferenceschange` and `prefers-reduced-motion` changes.
+- Publishes immutable state through `window.UnRenatxRenderRuntime.getState()` and `getCapabilities()`.
+- Exposes `data-effective-render-mode`, `data-render-backend`, `data-render-fallback-reason` and `data-render-motion` on the document root.
+- Emits `unrenatx:renderstatechange` with the resolved state.
+- Reports DOM/CSS/SVG availability and labels Canvas2D, WebGL2 and WebGPU adapter support as not probed. It only reports whether the WebGPU API surface is exposed; it does not request an adapter or device.
+- Keeps requested mode separate from effective mode. Medium and High resolve to Standard with reason `renderer-not-implemented`; the saved preference is preserved.
+
+## 11. D1 implementation — Standard and Low-Remix
+
+**Standard:** keeps the existing semantic HTML/CSS/SVG site presentation as the default. It opens no canvas, WebGL or WebGPU context.
+
+**Low-Remix:** uses the same DOM/CSS backend with a CSS-only lightweight treatment:
+
+- Stops continuous CSS animation and transitions.
+- Reflows the home ticker into a compact static row and removes duplicated loop-only ticker items, retaining each distinct label once.
+- Removes selected decorative glow/shadow/filter work.
+- Removes backdrop blur on the Preferences dialog backdrop.
+- Preserves text, navigation, project information, focus indicators, theme, locale, RTL and interactive controls.
+
+No Canvas2D implementation was added because the first scene does not require one; the current visuals are already CSS/DOM-based. This avoids introducing a canvas solely to claim that a renderer exists.
+
+The Preferences dialog now explains in all 12 languages that Standard and Low-Remix are active while Medium and High currently fall back to Standard.
+
+## 12. D0/D1 isolated verification record
+
+- All 12 public routes load the new runtime module after the shared preference script.
+- Fresh/default Standard resolves to effective Standard and the `dom-css` backend.
+- Low-Remix resolves to effective Low-Remix; the ticker becomes static and wraps rather than animating across the viewport.
+- Medium and High preserve their requested values while reporting effective Standard and `renderer-not-implemented`.
+- Theme and language changes do not overwrite the render-mode selection.
+- A simulated reduced-motion preference is reflected in runtime state and updates live when the media query changes.
+- Runtime capability reporting does not call `getContext`, `requestAdapter` or request a GPU device. Canvas2D/WebGL2 remain `not-probed`; WebGPU is reported only as API exposed/not exposed.
+- No external runtime library, large asset, build step or GPU context was added.
+- Isolated Chromium route checks completed without JavaScript page errors.
+
+These checks validate the D0/D1 state contract and CSS-only behavior, not GPU hardware performance. No WebGL2/WebGPU implementation is claimed.
+
+## 13. Remaining milestones
+
+1. **D2 — Medium:** implement WebGL2 only after a concrete visual scene demonstrates the need; test context creation, loss, resize and cleanup.
+2. **D3 — High:** implement WebGPU with WebGL2/DOM fallback only after D2 is stable.
+3. **D4 — Stabilization:** gather real performance, accessibility and physical low-memory evidence.
+
+Production, Cloudflare settings and Actions workflows were not touched by D0/D1.

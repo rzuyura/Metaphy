@@ -95,7 +95,7 @@
       saved: 'Preferences are active in this browser.',
       storageLimited: 'Browser storage is unavailable. Preferences will last for this session only.',
       browserOnly: 'Preferences stay on this device and are not sent to a server.',
-      runtimeNote: 'Rendering mode is saved as a preference only. Engine activation is not part of this phase.',
+      runtimeNote: 'Standard and Low-Remix are active. Medium and High currently use the Standard fallback until their renderers are implemented.',
       detailCopyNote: 'Some detailed project copy is not in the current translation catalogue and remains in English.',
       settingsButton: 'Preferences'
     },
@@ -123,7 +123,7 @@
       saved: 'Preferensi aktif di browser ini.',
       storageLimited: 'Penyimpanan browser tidak tersedia. Preferensi hanya berlaku selama sesi ini.',
       browserOnly: 'Preferensi tersimpan di perangkat ini dan tidak dikirim ke server.',
-      runtimeNote: 'Mode rendering hanya disimpan sebagai preferensi. Aktivasi engine belum termasuk fase ini.',
+      runtimeNote: 'Standard dan Low-Remix sudah aktif. Medium dan High sementara menggunakan fallback Standard hingga renderer-nya diimplementasikan.',
       detailCopyNote: 'Sebagian teks detail proyek belum masuk katalog terjemahan dan tetap ditampilkan dalam bahasa Inggris.',
       settingsButton: 'Preferensi'
     },
@@ -151,7 +151,7 @@
       saved: '偏好设置已在此浏览器中启用。',
       storageLimited: '浏览器存储不可用，偏好设置仅在本次会话中有效。',
       browserOnly: '偏好设置仅保存在此设备上，不会发送到服务器。',
-      runtimeNote: '渲染模式目前仅作为偏好设置保存。本阶段尚未启用图形引擎。',
+      runtimeNote: 'Standard 和 Low-Remix 已启用。Medium 与 High 目前回退到 Standard，直到对应渲染器实现。',
       detailCopyNote: '尚未纳入当前翻译目录的项目详细内容将继续以英文显示。',
       settingsButton: '偏好'
     },
@@ -179,7 +179,7 @@
       saved: 'Preferencias activas en este navegador.',
       storageLimited: 'El almacenamiento del navegador no está disponible. Las preferencias solo durarán esta sesión.',
       browserOnly: 'Las preferencias permanecen en este dispositivo y no se envían a un servidor.',
-      runtimeNote: 'El modo de renderizado solo se guarda como preferencia. La activación del motor no forma parte de esta fase.',
+      runtimeNote: 'Standard y Low-Remix están activos. Medium y High usan actualmente el modo Standard como alternativa hasta que se implementen sus renderizadores.',
       detailCopyNote: 'Algunos textos detallados del proyecto aún no están en el catálogo de traducción y permanecen en inglés.',
       settingsButton: 'Preferencias'
     },
@@ -207,7 +207,7 @@
       saved: "Einstellungen sind in diesem Browser aktiv.",
       storageLimited: "Der Browserspeicher ist nicht verfügbar. Einstellungen gelten nur für diese Sitzung.",
       browserOnly: "Einstellungen bleiben auf diesem Gerät und werden nicht an einen Server gesendet.",
-      runtimeNote: "Der Rendering-Modus wird nur als Voreinstellung gespeichert. Die Aktivierung der Engine gehört nicht zu dieser Phase.",
+      runtimeNote: "Standard und Low-Remix sind aktiv. Medium und High verwenden derzeit den Standard-Fallback, bis ihre Renderer implementiert sind.",
       detailCopyNote: "Einige ausführliche Projekttexte sind noch nicht im Übersetzungskatalog enthalten und bleiben auf Englisch.",
       settingsButton: "Einstellungen"
     },
@@ -235,7 +235,7 @@
       saved: "Настройки активны в этом браузере.",
       storageLimited: "Хранилище браузера недоступно. Настройки будут действовать только в течение этой сессии.",
       browserOnly: "Настройки сохраняются на этом устройстве и не отправляются на сервер.",
-      runtimeNote: "Режим отображения пока сохраняется только как настройка. Запуск графического движка не входит в этот этап.",
+      runtimeNote: "Режимы Standard и Low-Remix активны. Medium и High пока используют Standard как резервный режим до реализации соответствующих средств рендеринга.",
       detailCopyNote: "Некоторые подробные описания проектов ещё не включены в каталог переводов и останутся на английском.",
       settingsButton: "Настройки"
     },
@@ -263,7 +263,7 @@
       saved: "การตั้งค่าถูกเปิดใช้งานในเบราว์เซอร์นี้แล้ว",
       storageLimited: "ไม่สามารถใช้พื้นที่จัดเก็บของเบราว์เซอร์ได้ การตั้งค่าจะมีผลเฉพาะเซสชันนี้",
       browserOnly: "การตั้งค่าจะอยู่ในอุปกรณ์นี้และไม่ถูกส่งไปยังเซิร์ฟเวอร์",
-      runtimeNote: "ขณะนี้โหมดการเรนเดอร์เป็นเพียงค่ากำหนด ยังไม่มีการเปิดใช้งานเอนจินในเฟสนี้",
+      runtimeNote: "Standard และ Low-Remix ใช้งานได้แล้ว ส่วน Medium และ High จะย้อนกลับไปใช้ Standard จนกว่าจะพัฒนาระบบเรนเดอร์ของโหมดเหล่านั้นเสร็จ",
       detailCopyNote: "รายละเอียดโครงการบางส่วนยังไม่มีในแค็ตตาล็อกคำแปลและจะแสดงเป็นภาษาอังกฤษ",
       settingsButton: "การตั้งค่า"
     },
@@ -291,7 +291,7 @@
       saved: "Tuỳ chọn đang hoạt động trong trình duyệt này.",
       storageLimited: "Không thể sử dụng bộ nhớ trình duyệt. Tuỳ chọn chỉ có hiệu lực trong phiên này.",
       browserOnly: "Tuỳ chọn được lưu trên thiết bị này và không gửi đến máy chủ.",
-      runtimeNote: "Chế độ kết xuất hiện chỉ được lưu dưới dạng tuỳ chọn. Việc kích hoạt engine không nằm trong giai đoạn này.",
+      runtimeNote: "Standard và Low-Remix đã hoạt động. Medium và High hiện dùng Standard làm phương án dự phòng cho đến khi bộ kết xuất tương ứng được triển khai.",
       detailCopyNote: "Một số nội dung chi tiết của dự án chưa có trong danh mục dịch thuật và sẽ vẫn hiển thị bằng tiếng Anh.",
       settingsButton: "Tuỳ chọn"
     },
@@ -319,7 +319,7 @@
       saved: 'Les préférences sont actives dans ce navigateur.',
       storageLimited: 'Le stockage du navigateur est indisponible. Les préférences ne dureront que pendant cette session.',
       browserOnly: 'Les préférences restent sur cet appareil et ne sont pas envoyées à un serveur.',
-      runtimeNote: 'Le mode de rendu est uniquement enregistré comme préférence. L’activation du moteur ne fait pas partie de cette phase.',
+      runtimeNote: 'Standard et Low-Remix sont actifs. Medium et High utilisent actuellement le mode Standard comme solution de repli, jusqu’à l’implémentation de leurs moteurs de rendu.',
       detailCopyNote: 'Certains textes détaillés du projet ne figurent pas encore dans le catalogue de traduction et restent en anglais.',
       settingsButton: 'Préférences'
     },
@@ -347,7 +347,7 @@
       saved: 'التفضيلات نشطة في هذا المتصفح.',
       storageLimited: 'تخزين المتصفح غير متاح. ستظل التفضيلات صالحة لهذه الجلسة فقط.',
       browserOnly: 'تبقى التفضيلات على هذا الجهاز ولا تُرسل إلى أي خادم.',
-      runtimeNote: 'يُحفظ وضع العرض كتفضيل فقط. تفعيل محرك الرسوميات ليس ضمن هذه المرحلة.',
+      runtimeNote: 'وضعا Standard وLow-Remix متاحان. يستخدم Medium وHigh حالياً الوضع Standard كخيار احتياطي حتى تنفيذ عارضي الرسومات الخاصين بهما.',
       detailCopyNote: 'ستظل بعض تفاصيل المشروع غير المدرجة في كتالوج الترجمة الحالي باللغة الإنجليزية.',
       settingsButton: 'التفضيلات'
     },
@@ -375,7 +375,7 @@
       saved: 'As preferências estão ativas neste navegador.',
       storageLimited: 'O armazenamento do navegador está indisponível. As preferências durarão apenas nesta sessão.',
       browserOnly: 'As preferências ficam neste dispositivo e não são enviadas a um servidor.',
-      runtimeNote: 'O modo de renderização é salvo apenas como preferência. A ativação da engine não faz parte desta fase.',
+      runtimeNote: 'Standard e Low-Remix estão ativos. Medium e High usam atualmente o modo Standard como alternativa até que seus renderizadores sejam implementados.',
       detailCopyNote: 'Alguns textos detalhados do projeto ainda não estão no catálogo de tradução e permanecem em inglês.',
       settingsButton: 'Preferências'
     },
@@ -403,7 +403,7 @@
       saved: 'このブラウザーで設定が有効です。',
       storageLimited: 'ブラウザーの保存領域を利用できません。設定はこのセッション中のみ有効です。',
       browserOnly: '設定はこの端末に保存され、サーバーには送信されません。',
-      runtimeNote: 'レンダリングモードは設定値として保存されるだけです。この段階では描画エンジンは有効化されません。',
+      runtimeNote: 'Standard と Low-Remix は利用できます。Medium と High は各レンダラーが実装されるまで Standard にフォールバックします。',
       detailCopyNote: '翻訳カタログにまだ含まれていない詳細なプロジェクト文章は英語のまま表示されます。',
       settingsButton: '設定'
     }

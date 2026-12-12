@@ -91,4 +91,4 @@ These are automated/source-injected tests, not a full WCAG conformance claim. Ac
 
 ## Next phase — Rendering Runtime
 
-The Phase D plan is architecture-only at this point. It keeps Standard as the GPU-free baseline, makes Medium/WebGL2 and High/WebGPU optional with graceful fallback, and defines Low-Remix as a lightweight DOM/CSS/SVG/Canvas 2D path. No renderer has been implemented yet. See [`docs/phase-d-rendering-runtime-architecture-r1.md`](docs/phase-d-rendering-runtime-architecture-r1.md).
+The D0 runtime state/capability contract and D1 Standard + Low-Remix CSS implementation are now present on the development branch. Standard is the GPU-free baseline; Low-Remix uses a compact static DOM/CSS treatment. Medium and High remain unimplemented and resolve to Standard without overwriting the saved preference. No Canvas2D/WebGL2/WebGPU context is created in D0/D1. See [`docs/phase-d-rendering-runtime-architecture-r1.md`](docs/phase-d-rendering-runtime-architecture-r1.md).

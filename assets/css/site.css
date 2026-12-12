@@ -134,3 +134,45 @@ html,body{max-width:100%;overflow-x:hidden}
 
 /* Light-theme notice text must remain readable on its pale surface. */
 :root[data-theme="light"] .notice{color:#465b0b;background:rgba(115,87,184,.06)}
+
+
+/* Phase D1: Low-Remix keeps the semantic DOM and reduces decorative work. */
+:root[data-effective-render-mode="low-remix"] * ,
+:root[data-effective-render-mode="low-remix"] *::before,
+:root[data-effective-render-mode="low-remix"] *::after{
+  animation:none!important;
+  transition:none!important;
+  scroll-behavior:auto!important;
+}
+:root[data-effective-render-mode="low-remix"] .ticker{
+  height:auto;
+  min-height:59px;
+  padding:10px 22px;
+  overflow:visible;
+  white-space:normal;
+}
+:root[data-effective-render-mode="low-remix"] .ticker-track{
+  min-width:0;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:8px 18px;
+  animation:none!important;
+  transform:none!important;
+  white-space:normal;
+}
+:root[data-effective-render-mode="low-remix"] .ticker-track>:nth-child(n+10){display:none}
+:root[data-effective-render-mode="low-remix"] .eyebrow .pulse-dot,
+:root[data-effective-render-mode="low-remix"] .live-label i,
+:root[data-effective-render-mode="low-remix"] .art-core,
+:root[data-effective-render-mode="low-remix"] .art-metaphyproject:after,
+:root[data-effective-render-mode="low-remix"] .dungeon-rings,
+:root[data-effective-render-mode="low-remix"] .timeline-item:before,
+:root[data-effective-render-mode="low-remix"] .pf-live-dot,
+:root[data-effective-render-mode="low-remix"] .pf-status i,
+:root[data-effective-render-mode="low-remix"] .pf-visual-core{
+  box-shadow:none!important;
+  filter:none!important;
+}
+:root[data-effective-render-mode="low-remix"] .experience-dialog::backdrop{
+  backdrop-filter:none;
+}
