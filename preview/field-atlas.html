@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en" data-theme="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>UnRenatx / Field Atlas — Design Study</title>
+<meta name="description" content="A visual direction study for UnRenatx and Metaphy.">
+<style>
+:root{
+  --paper:#eae8df;--paper-2:#f4f2ea;--ink:#17181b;--muted:#6d6c67;--line:rgba(23,24,27,.18);
+  --accent:#6846f5;--acid:#d8f45e;--card:#f2f0e8;--shadow:0 28px 70px rgba(20,18,36,.13);
+  --serif:Georgia,"Times New Roman",serif;--sans:Arial,Helvetica,sans-serif;--mono:"Courier New",monospace;
+}
+:root[data-theme="dark"]{--paper:#101115;--paper-2:#17191f;--ink:#f1efe8;--muted:#a0a0a1;--line:rgba(241,239,232,.2);--accent:#a58cff;--acid:#d8f45e;--card:#1a1c22;--shadow:0 28px 70px rgba(0,0,0,.35)}
+@media(prefers-color-scheme:dark){:root[data-theme="system"]{--paper:#101115;--paper-2:#17191f;--ink:#f1efe8;--muted:#a0a0a1;--line:rgba(241,239,232,.2);--accent:#a58cff;--acid:#d8f45e;--card:#1a1c22;--shadow:0 28px 70px rgba(0,0,0,.35)}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.5 var(--sans);transition:background .25s,color .25s}
+a{color:inherit;text-decoration:none}
+button,select{font:inherit;color:inherit}
+button{cursor:pointer}
+.shell{width:min(1440px,calc(100% - 64px));margin:auto}
+.topbar{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);gap:20px}
+.brand{display:flex;align-items:center;gap:12px;font-size:13px;font-weight:800;letter-spacing:.12em}
+.brand-mark{width:31px;height:31px;border:1px solid var(--ink);border-radius:50%;display:grid;place-items:center;font:700 12px var(--mono)}
+.brand small{display:block;color:var(--muted);font:10px var(--mono);letter-spacing:.08em;margin-top:2px}
+.nav{display:flex;align-items:center;gap:30px;font:11px var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.nav a{position:relative;padding:8px 0}
+.nav a:after{content:"";position:absolute;left:0;bottom:0;width:0;height:1px;background:var(--accent);transition:width .2s}
+.nav a:hover:after{width:100%}
+.controls{display:flex;align-items:center;gap:7px}
+.control{border:1px solid var(--line);background:transparent;border-radius:999px;padding:8px 12px;font:10px var(--mono);letter-spacing:.06em}
+.control:hover{border-color:var(--accent)}
+.control select{border:0;outline:0;background:transparent;font:inherit;max-width:90px}
+.hero{padding:50px 0 58px}
+.hero-meta{display:flex;justify-content:space-between;gap:20px;align-items:center;font:10px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding-bottom:20px}
+.hero-meta .dot{display:inline-block;width:7px;height:7px;background:var(--acid);border-radius:50%;margin-right:8px;box-shadow:0 0 0 4px color-mix(in srgb,var(--acid) 22%,transparent)}
+.hero-title{font-size:clamp(62px,9.4vw,142px);line-height:.82;letter-spacing:-.085em;font-weight:900;margin:0;max-width:1120px;text-transform:uppercase}
+.hero-title .serif{font:italic 400 1.02em/.8 var(--serif);letter-spacing:-.09em;color:var(--accent);text-transform:none}
+.hero-bottom{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:end;margin-top:38px}
+.hero-copy{max-width:470px;font-size:16px;line-height:1.65;color:var(--muted)}
+.hero-copy strong{color:var(--ink);font-weight:700}
+.hero-side{display:flex;justify-content:space-between;align-items:end;gap:16px}
+.hero-side p{font:10px/1.55 var(--mono);color:var(--muted);max-width:180px;text-transform:uppercase;letter-spacing:.06em}
+.hero-side a{background:var(--acid);color:#17181b;border-radius:999px;padding:14px 19px;font:11px var(--mono);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap;transition:transform .2s}
+.hero-side a:hover{transform:translateY(-3px)}
+.feature{position:relative;margin:0 0 110px}
+.feature-frame{position:relative;background:#15171c;padding:12px;box-shadow:var(--shadow);overflow:hidden}
+.feature-frame img{display:block;width:100%;aspect-ratio:1400/820;object-fit:cover;object-position:center}
+.frame-index{position:absolute;left:26px;top:25px;background:var(--acid);color:#17181b;padding:8px 12px;font:10px var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.frame-stamp{position:absolute;right:26px;bottom:24px;color:#fff;background:rgba(13,14,18,.82);padding:10px 13px;font:10px var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.feature-caption{display:flex;justify-content:space-between;gap:20px;align-items:start;padding:16px 2px;border-bottom:1px solid var(--line)}
+.feature-caption strong{font-size:14px;letter-spacing:-.02em}
+.feature-caption span{font:10px var(--mono);color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+.section-head{display:flex;justify-content:space-between;align-items:end;border-bottom:1px solid var(--ink);padding-bottom:17px;margin-bottom:32px}
+.section-head h2{margin:0;font-size:clamp(38px,6vw,76px);line-height:.9;letter-spacing:-.07em;text-transform:uppercase}
+.section-head p{font:10px var(--mono);color:var(--muted);letter-spacing:.08em;text-transform:uppercase;max-width:190px;text-align:right}
+.work{padding-bottom:110px}
+.work-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:24px}
+.work-main{background:var(--card);border:1px solid var(--line);padding:22px}
+.work-main img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover}
+.work-main .work-meta{display:flex;justify-content:space-between;gap:12px;margin-top:18px;font:10px var(--mono);text-transform:uppercase;color:var(--muted);letter-spacing:.08em}
+.work-main h3{font-size:clamp(30px,4vw,54px);line-height:.94;letter-spacing:-.07em;text-transform:uppercase;margin:14px 0 10px}
+.work-main p{max-width:530px;color:var(--muted);line-height:1.65;margin:0}
+.work-stack{display:flex;flex-direction:column;gap:14px}
+.work-note{background:var(--paper-2);border:1px solid var(--line);padding:24px;display:flex;flex-direction:column;justify-content:space-between;min-height:210px}
+.work-note .num{font:10px var(--mono);color:var(--accent);letter-spacing:.12em}
+.work-note h3{font-size:clamp(28px,3.1vw,42px);line-height:.94;letter-spacing:-.065em;text-transform:uppercase;margin:22px 0 9px}
+.work-note p{font-size:14px;line-height:1.6;color:var(--muted);margin:0;max-width:440px}
+.work-note .status{margin-top:20px;padding-top:12px;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:10px;font:10px var(--mono);text-transform:uppercase;letter-spacing:.08em}
+.pill{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);border-radius:999px;padding:7px 10px;font:10px var(--mono);text-transform:uppercase;letter-spacing:.08em}
+.pill:before{content:"";width:6px;height:6px;background:var(--acid);border-radius:50%}
+.statement{padding:60px 0 86px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:100px}
+.statement p{margin:0;font-size:clamp(36px,6.4vw,88px);line-height:.97;letter-spacing:-.075em;font-weight:800;max-width:1120px}
+.statement em{font:italic 400 1.04em var(--serif);color:var(--accent)}
+.ecosystem{display:grid;grid-template-columns:1fr 2fr;gap:60px;padding-bottom:100px}
+.ecosystem h2{font-size:clamp(35px,4vw,54px);line-height:.9;letter-spacing:-.07em;text-transform:uppercase;margin:0}
+.eco-list{border-top:1px solid var(--line)}
+.eco-row{display:grid;grid-template-columns:150px 1fr 22px;gap:18px;align-items:center;padding:19px 0;border-bottom:1px solid var(--line)}
+.eco-row b{font:11px var(--mono);letter-spacing:.08em}
+.eco-row span{color:var(--muted);font-size:14px}
+.eco-row i{font-style:normal;color:var(--accent);font-size:20px}
+.footer{border-top:1px solid var(--line);padding:26px 0 38px;display:flex;justify-content:space-between;gap:20px;color:var(--muted);font:10px var(--mono);letter-spacing:.08em;text-transform:uppercase}
+[dir="rtl"] .hero-meta,[dir="rtl"] .feature-caption,[dir="rtl"] .work-main .work-meta,[dir="rtl"] .work-note .status,[dir="rtl"] .footer{direction:rtl}
+[dir="rtl"] .hero-copy{text-align:right}
+@media(max-width:900px){.shell{width:min(100% - 36px,700px)}.topbar{height:auto;min-height:70px;flex-wrap:wrap;padding:14px 0}.nav{order:3;width:100%;justify-content:space-between;gap:10px}.hero{padding-top:38px}.hero-bottom{grid-template-columns:1fr;gap:20px}.hero-side{justify-content:flex-start}.work-grid{grid-template-columns:1fr}.work-stack{display:grid;grid-template-columns:1fr 1fr}.ecosystem{grid-template-columns:1fr;gap:26px}}
+@media(max-width:560px){.shell{width:calc(100% - 28px)}.brand{font-size:11px}.brand small{font-size:9px}.controls{margin-left:auto}.control{padding:7px 9px}.control select{max-width:76px}.nav{font-size:9px}.hero{padding:30px 0 42px}.hero-meta{align-items:start;font-size:8px}.hero-title{font-size:clamp(52px,16vw,88px)}.hero-bottom{margin-top:27px}.hero-copy{font-size:14px}.hero-side{align-items:start;flex-direction:column}.feature{margin-bottom:78px}.feature-frame{padding:5px}.frame-index{left:13px;top:13px;font-size:8px;padding:6px 8px}.frame-stamp{right:13px;bottom:13px;font-size:8px;padding:7px 8px}.feature-caption{flex-direction:column;gap:7px}.section-head{align-items:start}.section-head p{max-width:120px;font-size:8px}.work{padding-bottom:78px}.work-main{padding:12px}.work-main .work-meta{font-size:8px;flex-wrap:wrap}.work-stack{grid-template-columns:1fr}.work-note{min-height:180px;padding:19px}.statement{padding:42px 0 52px;margin-bottom:70px}.ecosystem{padding-bottom:70px}.eco-row{grid-template-columns:96px 1fr 18px;gap:9px}.eco-row span{font-size:12px}.footer{flex-direction:column;gap:8px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}}
+</style>
+</head>
+<body>
+<div class="shell">
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="UnRenatx home">
+      <span class="brand-mark" aria-hidden="true">U/</span>
+      <span>UNRENATX<small>INDEPENDENT STUDIO</small></span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#work" data-t="navWork">WORK</a><a href="#tools" data-t="navTools">TOOLS</a><a href="#studio" data-t="navStudio">STUDIO</a>
+    </nav>
+    <div class="controls">
+      <button class="control" id="themeBtn" type="button" aria-label="Change color theme">THEME: SYSTEM</button>
+      <label class="control" for="langSelect">LANG
+        <select id="langSelect" aria-label="Language">
+          <option value="en">EN</option><option value="zh-CN">中文</option><option value="es">ES</option><option value="de">DE</option><option value="fr">FR</option><option value="ar">AR</option><option value="pt-BR">PT-BR</option><option value="ja">日本語</option><option value="id">ID</option>
+        </select>
+      </label>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-meta"><span><i class="dot"></i><span data-t="eyebrow">INDEPENDENT GAME & TOOL STUDIO / INDONESIA</span></span><span>FIELD ATLAS / DESIGN STUDY R1</span></div>
+      <h1 class="hero-title"><span data-t="h1a">WE BUILD</span><br><span class="serif" data-t="h1b">worlds.</span><br><span data-t="h1c">AND THE TOOLS</span><br><span data-t="h1d">BEHIND THEM.</span></h1>
+      <div class="hero-bottom">
+        <p class="hero-copy" data-t="intro">UnRenatx is an independent studio. <strong>Metaphy</strong> is our original game label. We build the worlds, systems, and creative tools around them.</p>
+        <div class="hero-side"><p data-t="sideNote">A small studio archive of original games, production tools, and independent software.</p><a href="#work" data-t="cta">EXPLORE SELECTED WORK ↘</a></div>
+      </div>
+    </section>
+
+    <figure class="feature">
+      <div class="feature-frame">
+        <span class="frame-index">01 / REAL PRODUCT CAPTURE</span>
+        <img src="../assets/previews/metaphydungeon-editor-wide.png" alt="MetaphyDungeon 2D map editor showing its central grid canvas, room terrain, tool rail, asset browser and layer inspector" loading="eager">
+        <span class="frame-stamp">METAPHYDUNGEON / MAP EDITOR / DEVELOPMENT BUILD</span>
+      </div>
+      <figcaption class="feature-caption"><strong data-t="featureTitle">MetaphyDungeon / a world-authoring tool</strong><span data-t="featureCaption">DEVELOPMENT CAPTURE · NOT GAMEPLAY FOOTAGE</span></figcaption>
+    </figure>
+
+    <section class="work" id="work">
+      <div class="section-head"><h2 data-t="selected">SELECTED<br>WORK.</h2><p data-t="selectedNote">PROJECTS IN DIFFERENT STAGES OF MAKING</p></div>
+      <div class="work-grid">
+        <article class="work-main">
+          <img src="../assets/previews/metaphydungeon-editor-wide.png" alt="A real development capture of the MetaphyDungeon map editor" loading="lazy">
+          <div class="work-meta"><span>01 / DEV TOOL</span><span>2D MAP AUTHORING</span><span>V0.05 FOUNDATION</span></div>
+          <h3>MetaphyDungeon</h3>
+          <p data-t="dungeonDesc">A dedicated 2D dungeon-authoring environment for terrain, tiles, props, layers, and map data that can feed the Metaphy game pipeline.</p>
+        </article>
+        <div class="work-stack">
+          <article class="work-note">
+            <span class="num">02 / ORIGINAL GAME</span>
+            <div><h3>MetaphyProject RPG</h3><p data-t="rpgDesc">A real-time top-down action dungeon RPG in active development. The current public case study will show confirmed systems and design decisions, not an invented gameplay screen.</p></div>
+            <div class="status"><span data-t="rpgStatus">ACTIVE DEVELOPMENT</span><span>01</span></div>
+          </article>
+          <article class="work-note">
+            <span class="num">03 / CREATIVE TOOL</span>
+            <div><h3>Universal Character Controller</h3><p data-t="uccDesc">A character authoring and animation workflow. The current capture still needs revision and visual verification before it can be presented as a finished tool image.</p></div>
+            <div class="status"><span data-t="uccStatus">CAPTURE REVIEW PENDING</span><span>02</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="statement" id="tools"><p data-t="statement">A game is a <em>world.</em><br>A tool is how we learn to build it better.</p></section>
+
+    <section class="ecosystem" id="studio">
+      <div><h2 data-t="ecosystemTitle">ONE STUDIO.<br>SEPARATE<br>WORLDS.</h2></div>
+      <div class="eco-list">
+        <div class="eco-row"><b>UNRENATX</b><span data-t="eco1">The independent studio behind the work.</span><i>↗</i></div>
+        <div class="eco-row"><b>METAPHY</b><span data-t="eco2">The original game label and connected game worlds.</span><i>↗</i></div>
+        <div class="eco-row"><b>DEVTOOLS</b><span data-t="eco3">Authoring tools that support the game-production pipeline.</span><i>↗</i></div>
+        <div class="eco-row"><b>ASTPROJECT</b><span data-t="eco4">A separate independent software family.</span><i>↗</i></div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer"><span>UNRENATX / FIELD ATLAS / VISUAL STUDY</span><span data-t="footer">REAL CAPTURES. CLEAR STATUS. NO INVENTED RELEASE CLAIMS.</span></footer>
+</div>
+<script>
+const copy={
+en:{navWork:"WORK",navTools:"TOOLS",navStudio:"STUDIO",eyebrow:"INDEPENDENT GAME & TOOL STUDIO / INDONESIA",h1a:"WE BUILD",h1b:"worlds.",h1c:"AND THE TOOLS",h1d:"BEHIND THEM.",intro:"UnRenatx is an independent studio. Metaphy is our original game label. We build the worlds, systems, and creative tools around them.",sideNote:"A small studio archive of original games, production tools, and independent software.",cta:"EXPLORE SELECTED WORK ↘",featureTitle:"MetaphyDungeon / a world-authoring tool",featureCaption:"DEVELOPMENT CAPTURE · NOT GAMEPLAY FOOTAGE",selected:"SELECTED<br>WORK.",selectedNote:"PROJECTS IN DIFFERENT STAGES OF MAKING",dungeonDesc:"A dedicated 2D dungeon-authoring environment for terrain, tiles, props, layers, and map data that can feed the Metaphy game pipeline.",rpgDesc:"A real-time top-down action dungeon RPG in active development. The current case study will show confirmed systems and design decisions, not an invented gameplay screen.",rpgStatus:"ACTIVE DEVELOPMENT",uccDesc:"A character authoring and animation workflow. The current capture still needs revision and visual verification before it can be presented as a finished tool image.",uccStatus:"CAPTURE REVIEW PENDING",statement:"A game is a <em>world.</em><br>A tool is how we learn to build it better.",ecosystemTitle:"ONE STUDIO.<br>SEPARATE<br>WORLDS.",eco1:"The independent studio behind the work.",eco2:"The original game label and connected game worlds.",eco3:"Authoring tools that support the game-production pipeline.",eco4:"A separate independent software family.",footer:"REAL CAPTURES. CLEAR STATUS. NO INVENTED RELEASE CLAIMS."},
+id:{navWork:"KARYA",navTools:"PERANGKAT",navStudio:"STUDIO",eyebrow:"STUDIO GAME & PERANGKAT INDEPENDEN / INDONESIA",h1a:"KAMI MEMBANGUN",h1b:"dunia.",h1c:"DAN PERANGKAT",h1d:"DI BALIKNYA.",intro:"UnRenatx adalah studio independen. Metaphy adalah label game orisinal kami. Kami membangun dunia, sistem, dan perangkat kreatif yang mendukungnya.",sideNote:"Arsip kecil studio untuk game orisinal, perangkat produksi, dan perangkat lunak independen.",cta:"JELAJAHI KARYA ↘",featureTitle:"MetaphyDungeon / perangkat pembuat dunia",featureCaption:"CAPTURE PENGEMBANGAN · BUKAN REKAMAN GAMEPLAY",selected:"KARYA<br>PILIHAN.",selectedNote:"PROYEK DENGAN TAHAP PENGEMBANGAN BERBEDA",dungeonDesc:"Lingkungan authoring dungeon 2D untuk terrain, tile, prop, layer, dan data peta yang dapat masuk ke pipeline game Metaphy.",rpgDesc:"Action dungeon RPG top-down real-time yang sedang dikembangkan. Studi kasus saat ini akan menunjukkan sistem dan keputusan desain yang terkonfirmasi, bukan layar gameplay rekaan.",rpgStatus:"DALAM PENGEMBANGAN",uccDesc:"Alur kerja authoring karakter dan animasi. Capture saat ini masih perlu revisi dan verifikasi visual sebelum ditampilkan sebagai gambar tool final.",uccStatus:"REVIEW CAPTURE TERTUNDA",statement:"Game adalah sebuah <em>dunia.</em><br>Perangkat membantu kita membangunnya lebih baik.",ecosystemTitle:"SATU STUDIO.<br>DUNIA<br>BERBEDA.",eco1:"Studio independen di balik karya-karya ini.",eco2:"Label game orisinal dan dunia game yang terhubung.",eco3:"Perangkat authoring untuk mendukung pipeline produksi game.",eco4:"Keluarga perangkat lunak independen yang terpisah.",footer:"CAPTURE ASLI. STATUS JELAS. TANPA KLAIM RILIS REKAAN."},
+"zh-CN":{navWork:"作品",navTools:"工具",navStudio:"工作室",eyebrow:"独立游戏与工具工作室 / 印度尼西亚",h1a:"我们创造",h1b:"世界。",h1c:"也创造那些",h1d:"构建世界的工具。",intro:"UnRenatx 是一家独立工作室。Metaphy 是我们的原创游戏品牌。我们创造游戏世界、系统及相关创作工具。",sideNote:"收录原创游戏、制作工具与独立软件的工作室档案。",cta:"探索精选作品 ↘",featureTitle:"MetaphyDungeon / 世界构建工具",featureCaption:"开发实机截图 · 非游戏画面",selected:"精选<br>作品。",selectedNote:"处于不同开发阶段的项目",dungeonDesc:"用于地形、图块、道具、图层与地图数据的 2D 地牢编辑环境，可接入 Metaphy 游戏制作流程。",rpgDesc:"正在开发中的实时俯视角动作地牢 RPG。案例只展示已确认的系统与设计决定，不会伪造游戏画面。",rpgStatus:"开发中",uccDesc:"角色制作与动画工作流程。当前截图仍需修订和视觉验证，暂不作为最终工具展示。",uccStatus:"截图审核中",statement:"游戏是一个<em>世界。</em><br>工具让我们学会更好地构建它。",ecosystemTitle:"一个工作室。<br>不同的<br>世界。",eco1:"创作背后的独立工作室。",eco2:"原创游戏品牌及其相关游戏世界。",eco3:"支持游戏制作流程的创作工具。",eco4:"独立的软件产品系列。",footer:"真实截图。清晰状态。不虚构发布信息。"},
+es:{navWork:"TRABAJO",navTools:"HERRAMIENTAS",navStudio:"ESTUDIO",eyebrow:"ESTUDIO INDEPENDIENTE DE JUEGOS Y HERRAMIENTAS / INDONESIA",h1a:"CREAMOS",h1b:"mundos.",h1c:"Y LAS HERRAMIENTAS",h1d:"PARA CONSTRUIRLOS.",intro:"UnRenatx es un estudio independiente. Metaphy es nuestra marca de juegos originales. Creamos mundos, sistemas y herramientas creativas.",sideNote:"Un archivo de estudio de juegos originales, herramientas de producción y software independiente.",cta:"EXPLORAR PROYECTOS ↘",featureTitle:"MetaphyDungeon / herramienta para crear mundos",featureCaption:"CAPTURA DE DESARROLLO · NO ES GAMEPLAY",selected:"TRABAJO<br>SELECCIONADO.",selectedNote:"PROYECTOS EN DISTINTAS FASES",dungeonDesc:"Un entorno 2D para crear mazmorras, terrenos, mosaicos, objetos, capas y datos de mapas para el flujo de trabajo de Metaphy.",rpgDesc:"Un RPG de acción y mazmorras en tiempo real y vista cenital, en desarrollo activo. El caso mostrará sistemas confirmados, no pantallas de juego inventadas.",rpgStatus:"EN DESARROLLO",uccDesc:"Flujo de creación de personajes y animación. La captura actual requiere revisión antes de presentarse como imagen final.",uccStatus:"CAPTURA PENDIENTE",statement:"Un juego es un <em>mundo.</em><br>Las herramientas nos enseñan a construirlo mejor.",ecosystemTitle:"UN ESTUDIO.<br>DIFERENTES<br>MUNDOS.",eco1:"El estudio independiente detrás del trabajo.",eco2:"La marca de juegos originales y sus mundos.",eco3:"Herramientas de creación para la producción de juegos.",eco4:"Una familia independiente de software.",footer:"CAPTURAS REALES. ESTADOS CLAROS. SIN LANZAMIENTOS INVENTADOS."},
+de:{navWork:"ARBEITEN",navTools:"TOOLS",navStudio:"STUDIO",eyebrow:"UNABHÄNGIGES SPIELE- UND TOOL-STUDIO / INDONESIEN",h1a:"WIR BAUEN",h1b:"welten.",h1c:"UND DIE TOOLS",h1d:"DAHINTER.",intro:"UnRenatx ist ein unabhängiges Studio. Metaphy ist unser eigenes Spielelabel. Wir entwickeln Welten, Systeme und die passenden kreativen Werkzeuge.",sideNote:"Ein Studioarchiv für eigene Spiele, Produktionstools und unabhängige Software.",cta:"AUSGEWÄHLTE ARBEITEN ↘",featureTitle:"MetaphyDungeon / ein Tool zur Welterstellung",featureCaption:"ENTWICKLUNGSAUFNAHME · KEIN GAMEPLAY",selected:"AUSGEWÄHLTE<br>ARBEITEN.",selectedNote:"PROJEKTE IN UNTERSCHIEDLICHEN ENTWICKLUNGSPHASEN",dungeonDesc:"Eine 2D-Umgebung zur Erstellung von Dungeons, Terrain, Tiles, Objekten, Ebenen und Kartendaten für die Metaphy-Pipeline.",rpgDesc:"Ein Echtzeit-Action-Dungeon-RPG in Top-down-Perspektive, das aktiv entwickelt wird. Der Eintrag zeigt bestätigte Systeme statt erfundener Gameplay-Screens.",rpgStatus:"IN ENTWICKLUNG",uccDesc:"Ein Workflow für Charaktererstellung und Animation. Die aktuelle Aufnahme muss vor einer finalen Präsentation noch geprüft werden.",uccStatus:"AUFNAHME ZU PRÜFEN",statement:"Ein Spiel ist eine <em>Welt.</em><br>Tools helfen uns, sie besser zu bauen.",ecosystemTitle:"EIN STUDIO.<br>GETRENNTE<br>WELTEN.",eco1:"Das unabhängige Studio hinter den Projekten.",eco2:"Das originale Spielelabel und seine Spielwelten.",eco3:"Authoring-Tools für die Spieleproduktion.",eco4:"Eine eigenständige Softwarefamilie.",footer:"ECHTE AUFNAHMEN. KLARE STATUSANGABEN. KEINE ERFUNDENEN RELEASES."},
+fr:{navWork:"PROJETS",navTools:"OUTILS",navStudio:"STUDIO",eyebrow:"STUDIO INDÉPENDANT DE JEUX ET D’OUTILS / INDONÉSIE",h1a:"NOUS CRÉONS",h1b:"des mondes.",h1c:"ET LES OUTILS",h1d:"POUR LES BÂTIR.",intro:"UnRenatx est un studio indépendant. Metaphy est notre label de jeux originaux. Nous créons des mondes, des systèmes et les outils créatifs qui les accompagnent.",sideNote:"Une archive de studio réunissant jeux originaux, outils de production et logiciels indépendants.",cta:"EXPLORER LES PROJETS ↘",featureTitle:"MetaphyDungeon / outil de création de mondes",featureCaption:"CAPTURE DE DÉVELOPPEMENT · PAS DU GAMEPLAY",selected:"PROJETS<br>CHOISIS.",selectedNote:"PROJETS À DIFFÉRENTS STADES DE CRÉATION",dungeonDesc:"Un environnement 2D de création de donjons, terrains, tuiles, objets, calques et données cartographiques pour le pipeline Metaphy.",rpgDesc:"Un RPG d’action et de donjon en temps réel, en vue de dessus, en développement actif. La présentation montrera des systèmes confirmés, pas des images de jeu inventées.",rpgStatus:"EN DÉVELOPPEMENT",uccDesc:"Un flux de création de personnages et d’animation. La capture actuelle doit encore être révisée avant toute présentation finale.",uccStatus:"CAPTURE À VÉRIFIER",statement:"Un jeu est un <em>monde.</em><br>Les outils nous apprennent à mieux le construire.",ecosystemTitle:"UN STUDIO.<br>DES MONDES<br>DISTINCTS.",eco1:"Le studio indépendant derrière ces projets.",eco2:"Le label de jeux originaux et ses univers.",eco3:"Des outils de création pour la production de jeux.",eco4:"Une famille de logiciels indépendante.",footer:"CAPTURES RÉELLES. STATUTS CLAIRS. AUCUNE SORTIE INVENTÉE."},
+ar:{navWork:"الأعمال",navTools:"الأدوات",navStudio:"الاستوديو",eyebrow:"استوديو مستقل للألعاب والأدوات / إندونيسيا",h1a:"نصنع",h1b:"عوالم.",h1c:"ونصنع الأدوات",h1d:"التي تبنيها.",intro:"UnRenatx استوديو مستقل. Metaphy هو اسم ألعابنا الأصلية. نصمم العوالم والأنظمة والأدوات الإبداعية المحيطة بها.",sideNote:"أرشيف استوديو للألعاب الأصلية وأدوات الإنتاج والبرمجيات المستقلة.",cta:"استكشف الأعمال ↘",featureTitle:"MetaphyDungeon / أداة لبناء العوالم",featureCaption:"لقطة من التطوير · ليست مشاهد لعب",selected:"أعمال<br>مختارة.",selectedNote:"مشاريع في مراحل تطوير مختلفة",dungeonDesc:"بيئة ثنائية الأبعاد لإنشاء الأبراج والأرضيات والبلاطات والعناصر والطبقات وبيانات الخرائط ضمن مسار إنتاج Metaphy.",rpgDesc:"لعبة تقمص أدوار وحركة فورية بمنظور علوي داخل الأبراج، ما زالت قيد التطوير. سنعرض الأنظمة المؤكدة لا مشاهد لعب مختلقة.",rpgStatus:"قيد التطوير",uccDesc:"سير عمل لتصميم الشخصيات والرسوم المتحركة. تحتاج اللقطة الحالية إلى مراجعة قبل تقديمها كصورة نهائية للأداة.",uccStatus:"بانتظار مراجعة اللقطة",statement:"اللعبة هي <em>عالم.</em><br>والأدوات تساعدنا على بنائه بشكل أفضل.",ecosystemTitle:"استوديو واحد.<br>عوالم<br>مختلفة.",eco1:"الاستوديو المستقل وراء هذه الأعمال.",eco2:"علامة الألعاب الأصلية وعوالمها.",eco3:"أدوات التأليف التي تدعم إنتاج الألعاب.",eco4:"عائلة برمجيات مستقلة منفصلة.",footer:"لقطات حقيقية. حالات واضحة. دون ادعاءات إطلاق مختلقة."},
+"pt-BR":{navWork:"TRABALHOS",navTools:"FERRAMENTAS",navStudio:"ESTÚDIO",eyebrow:"ESTÚDIO INDEPENDENTE DE JOGOS E FERRAMENTAS / INDONÉSIA",h1a:"CRIAMOS",h1b:"mundos.",h1c:"E AS FERRAMENTAS",h1d:"POR TRÁS DELES.",intro:"UnRenatx é um estúdio independente. Metaphy é nossa marca de jogos originais. Criamos mundos, sistemas e ferramentas criativas para eles.",sideNote:"Um arquivo de estúdio com jogos originais, ferramentas de produção e software independente.",cta:"EXPLORAR TRABALHOS ↘",featureTitle:"MetaphyDungeon / ferramenta de criação de mundos",featureCaption:"CAPTURA DE DESENVOLVIMENTO · NÃO É GAMEPLAY",selected:"TRABALHOS<br>SELECIONADOS.",selectedNote:"PROJETOS EM DIFERENTES FASES DE CRIAÇÃO",dungeonDesc:"Um ambiente 2D para criar masmorras, terrenos, tiles, objetos, camadas e dados de mapa para o pipeline Metaphy.",rpgDesc:"Um RPG de ação em masmorras, em tempo real e visão superior, em desenvolvimento ativo. O estudo mostrará sistemas confirmados, não telas de jogo inventadas.",rpgStatus:"EM DESENVOLVIMENTO",uccDesc:"Um fluxo de criação de personagens e animação. A captura atual precisa de revisão antes de ser apresentada como imagem final.",uccStatus:"CAPTURA AGUARDANDO REVISÃO",statement:"Um jogo é um <em>mundo.</em><br>As ferramentas nos ajudam a construí-lo melhor.",ecosystemTitle:"UM ESTÚDIO.<br>MUNDOS<br>DISTINTOS.",eco1:"O estúdio independente por trás dos projetos.",eco2:"A marca de jogos originais e seus mundos.",eco3:"Ferramentas de autoria para a produção de jogos.",eco4:"Uma família de software independente.",footer:"CAPTURAS REAIS. STATUS CLAROS. SEM LANÇAMENTOS INVENTADOS."},
+ja:{navWork:"作品",navTools:"ツール",navStudio:"スタジオ",eyebrow:"インディーゲーム＆ツールスタジオ / インドネシア",h1a:"世界を",h1b:"つくる。",h1c:"そして、その世界を",h1d:"つくる道具も。",intro:"UnRenatx は独立系スタジオです。Metaphy はオリジナルゲームのブランドです。世界、システム、それを支える制作ツールを開発しています。",sideNote:"オリジナルゲーム、制作ツール、独立系ソフトウェアのスタジオアーカイブ。",cta:"作品を見る ↘",featureTitle:"MetaphyDungeon / ワールド制作ツール",featureCaption:"開発中の画面 · ゲームプレイ映像ではありません",selected:"ピックアップ<br>作品。",selectedNote:"異なる開発段階のプロジェクト",dungeonDesc:"Metaphy の制作パイプラインにつながる、地形・タイル・小物・レイヤー・マップデータ用の2Dダンジョン制作環境です。",rpgDesc:"現在開発中のリアルタイム・トップダウン型アクションダンジョンRPGです。実在しないゲーム画面ではなく、確認済みのシステムを紹介します。",rpgStatus:"開発中",uccDesc:"キャラクター制作とアニメーションのワークフローです。現在のキャプチャは最終的なツール画像として掲載する前に再確認が必要です。",uccStatus:"キャプチャ確認待ち",statement:"ゲームはひとつの<em>世界。</em><br>ツールは、その世界をより良く作るためのもの。",ecosystemTitle:"ひとつのスタジオ。<br>異なる<br>世界。",eco1:"作品を生み出す独立系スタジオ。",eco2:"オリジナルゲームブランドとその世界。",eco3:"ゲーム制作を支えるオーサリングツール。",eco4:"独立したソフトウェアシリーズ。",footer:"実際のキャプチャ。明確な状態。架空のリリース表記なし。"}
+};
+const root=document.documentElement;
+const themeBtn=document.getElementById("themeBtn");
+const langSelect=document.getElementById("langSelect");
+let theme="system";
+try{theme=localStorage.getItem("unrenatx.d3.theme")||"system"}catch(e){}
+function setTheme(next){theme=next;root.dataset.theme=theme;const label=theme.toUpperCase();themeBtn.textContent="THEME: "+label;try{localStorage.setItem("unrenatx.d3.theme",theme)}catch(e){}}
+themeBtn.addEventListener("click",()=>setTheme(theme==="system"?"dark":theme==="dark"?"light":"system"));
+setTheme(theme);
+function setLang(lang){const d=copy[lang]||copy.en;document.documentElement.lang=lang;document.documentElement.dir=lang==="ar"?"rtl":"ltr";document.querySelectorAll("[data-t]").forEach(el=>{const k=el.dataset.t;if(d[k])el.innerHTML=d[k]});}
+langSelect.addEventListener("change",()=>setLang(langSelect.value));
+setLang(langSelect.value);
+</script>
+</body>
+</html>
