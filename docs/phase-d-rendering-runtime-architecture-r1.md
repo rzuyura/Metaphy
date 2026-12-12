@@ -1,7 +1,7 @@
 # Phase D Rendering Runtime Architecture R1
 
 **Date:** 12 December 2026  
-**Status:** Design baseline only. No renderer implementation or GPU capability claim is included in this document.  
+**Status:** D0 runtime state/capability contract and D1 Standard + Low-Remix are implemented on the development branch. Medium/WebGL2 and High/WebGPU remain unimplemented and safely resolve to Standard. Automated isolated Chromium verification is complete; this is not a production deployment or GPU performance certification.  
 **Scope:** UnRenatx / Metaphy studio website visual runtime, consuming the Phase C2 experience-preference API. This is not the MetaphyProject RPG game renderer.
 
 ## 1. Design goals
