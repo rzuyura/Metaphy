@@ -2199,7 +2199,7 @@
 
   function translated(key) {
     const dictionary = messages[preferences.locale] || messages.en;
-    return dictionary[key] || messages.en[key] || key;
+    return dictionary[key] || (pageCopy[key] && pageCopy[key][preferences.locale]) || messages.en[key] || key;
   }
 
   function applyLanguage() {
