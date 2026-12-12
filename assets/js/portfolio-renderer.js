@@ -283,7 +283,12 @@
     },
     setReducedMotion(value) {
       reducedMotion = Boolean(value);
-      updateLoop();
+      if (reducedMotion) {
+        stopLoop();
+        draw(0);
+      } else {
+        updateLoop();
+      }
     },
     dispose,
     getFailureReason() {
