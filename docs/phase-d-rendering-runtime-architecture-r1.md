@@ -1,0 +1,148 @@
+# Phase D Rendering Runtime Architecture R1
+
+**Date:** 12 December 2026  
+**Status:** Design baseline only. No renderer implementation or GPU capability claim is included in this document.  
+**Scope:** UnRenatx / Metaphy studio website visual runtime, consuming the Phase C2 experience-preference API. This is not the MetaphyProject RPG game renderer.
+
+## 1. Design goals
+
+1. Keep the website readable, navigable and visually complete without WebGPU, WebGL or Canvas support.
+2. Treat Standard, Medium, High and Low-Remix as quality preferences, never as permission to break content or accessibility.
+3. Load advanced graphics only when a page has a visual scene that needs them and the visitor has selected a mode that uses them.
+4. Preserve the chosen preference even if the runtime must use a lower-capability fallback. Report requested and effective modes separately.
+5. Keep the implementation suitable for ordinary laptops and constrained devices, including the project's current 4 GB RAM development constraint.
+6. Keep appearance, locale, RTL layout and reduced-motion preferences independent from rendering quality.
+
+## 2. Non-goals and hard constraints
+
+- WebGPU is not mandatory. WebGL2 is not mandatory. Neither API may be required to load, navigate or read the site.
+- No automatic camera access, microphone access, audio playback or permission prompt.
+- No forced fullscreen, no blocking startup shader compilation, and no large graphics download before the user reaches a relevant visual scene.
+- No mandatory autoplay. Visual motion is selective and user-controlled; reduced-motion settings take precedence over quality mode.
+- No silent upgrade of Standard to High. Standard remains the predictable default.
+- No analytics or device fingerprinting based on GPU identifiers, adapter names or memory probing.
+
+## 3. Mode contract
+
+| Requested mode | Preferred implementation | Degrade path | Visual intent |
+|---|---|---|---|
+| Standard (default) | Existing HTML/CSS/SVG; Canvas 2D only for small, bounded effects | Static HTML/CSS/SVG | Quiet, dependable baseline. No 3D context. |
+| Medium | WebGL2 for a scene that benefits from GPU compositing | Canvas 2D, then CSS/SVG | Controlled depth and moderate motion with conservative budgets. |
+| High | WebGPU when available and initialization succeeds | WebGL2, then Canvas 2D/CSS/SVG | Richest supported treatment, but never required for content. |
+| Low-Remix | Lightweight Canvas 2D or CSS/SVG | Static CSS/SVG | Reduced layers, low-resolution rendering and restrained effects. |
+
+Mode resolution must return both values, for example `{ requestedMode: 'high', effectiveMode: 'medium', reason: 'webgpu-unavailable' }`. A fallback must not overwrite the saved preference. The UI may show a small, dismissible note when a user-selected mode cannot be honored.
+
+## 4. Runtime components
+
+### 4.1 Preference adapter
+
+Subscribe to `unrenatx:preferenceschange` and read `window.UnRenatxExperience.getPreferences()`. Treat `theme`, `locale` and `renderMode` as separate inputs. Do not create a second source of truth or duplicate localStorage state.
+
+### 4.2 Capability probe
+
+Probe only the minimum APIs needed by the selected scene:
+
+- WebGPU: check `navigator.gpu`, request an adapter only when a High scene is actually needed, then request a device with explicit failure handling.
+- WebGL2: request a test context only for Medium or as a High fallback; handle context loss and failed context creation.
+- Canvas 2D: use as the broad lightweight path; retain a DOM/SVG fallback if even Canvas 2D is unavailable.
+- Reduced motion: observe `prefers-reduced-motion`; disable continuous loops and use static scene states when reduction is requested.
+
+Do not treat missing `navigator.deviceMemory` or non-standard performance fields as evidence of a specific hardware class. Capability APIs are hints, not a full benchmark.
+
+### 4.3 Renderer registry
+
+Keep renderer-specific code behind a small adapter contract:
+
+```ts
+type RenderMode = 'standard' | 'medium' | 'high' | 'low-remix';
+type EffectiveRenderer = 'dom' | 'canvas2d' | 'webgl2' | 'webgpu';
+
+interface RendererAdapter {
+  readonly kind: EffectiveRenderer;
+  initialize(root: HTMLElement, options: SceneOptions): Promise<void>;
+  resize(width: number, height: number, pixelRatio: number): void;
+  pause(reason: string): void;
+  resume(): void;
+  dispose(): void;
+}
+
+interface RenderResolution {
+  requestedMode: RenderMode;
+  effectiveRenderer: EffectiveRenderer;
+  fallbackReason?: string;
+  reducedMotion: boolean;
+}
+```
+
+Every adapter must support `pause`, `resume` and `dispose`. The page must not hold more than one active graphics context for the same scene.
+
+### 4.4 Scene lifecycle
+
+1. Keep the default site shell and semantic content in the DOM.
+2. Defer capability probing until a scene enters or approaches the viewport, or until the visitor activates a relevant interactive visual.
+3. Load only the selected renderer adapter and only the assets required by that scene.
+4. Pause animation when the document is hidden or the scene leaves the active viewport.
+5. Release listeners, GPU resources, textures and contexts on teardown or route departure.
+6. On any initialization or context-loss failure, reveal the static fallback immediately and keep site navigation usable.
+
+## 5. Resource and motion policy
+
+These are initial engineering guardrails, not measured performance guarantees. They must be validated with actual assets before being treated as acceptance budgets.
+
+| Mode | Pixel ratio ceiling | Frame policy | Effects policy |
+|---|---:|---|---|
+| Standard | Native DOM layout | No continuous render loop | CSS transitions only when motion is allowed |
+| Low-Remix | 1.0 | 30 fps ceiling for explicitly animated scenes | No blur chains, no depth-of-field, few layers, simple palette |
+| Medium | 1.25 | Target 30–45 fps; pause when hidden | Limited shader passes, no default MSAA, bounded texture atlases |
+| High | 1.5 initial ceiling | Target 60 fps where available; downgrade if frame pacing stays poor | WebGPU path may use richer shaders, but post-processing remains opt-in |
+
+Shared policies:
+
+- Clamp device-pixel ratio before allocating render targets. Recalculate on resize without allocating duplicate buffers.
+- Load scene assets on demand. Reuse decoded textures and release unused ones.
+- Avoid repeated large canvas allocations; use one active render surface per scene.
+- No busy loop when a scene is static. Use a render-on-demand model where practical.
+- Use `requestAnimationFrame` only for active visual change; cap or stop loops for reduced motion, hidden tabs and idle scenes.
+- `prefers-reduced-motion: reduce` overrides all frame policies and removes parallax, looping particles, camera drift and auto-advancing sequences.
+- Preserve keyboard access, focus order, readable contrast and screen-reader content even when the visual layer is disabled.
+
+## 6. Theme, locale and accessibility
+
+- Theme switches may update scene palette tokens but must not recreate the entire renderer unless required.
+- Language changes update DOM labels and accessible names without resetting the selected rendering preference.
+- Arabic RTL changes document layout and text direction; canvas scenes must not become the only source of meaning.
+- Scene controls require keyboard alternatives, visible focus, clear labels and a non-canvas route to the same information.
+- Avoid color-only status, flashing content and motion that cannot be paused.
+- Keep audio, camera and microphone entirely outside this phase's requirements.
+
+## 7. Proposed implementation milestones
+
+| Milestone | Deliverable | Exit evidence |
+|---|---|---|
+| D0 — Runtime contract | Capability model, mode resolution and adapter interfaces | Unit-level contract checks; requested/effective mode fallback matrix documented |
+| D1 — Standard + Low-Remix | DOM/SVG baseline and lightweight Canvas 2D path | No GPU API needed; reduced-motion and no-Canvas fallbacks tested |
+| D2 — Medium | WebGL2 adapter with context-loss recovery | Creation failure, context loss, resize, pause/resume and disposal checks |
+| D3 — High | WebGPU adapter with WebGL2 fallback | No-adapter, device-request failure and runtime loss all degrade cleanly |
+| D4 — Stabilization | Performance, accessibility and low-memory evidence | Repeatable metrics by mode, route and viewport; no unsupported PASS claims |
+
+Implementation order is intentionally incremental. D0/D1 must work before D2, and D2 must work before D3. Do not build all three graphics paths at once.
+
+## 8. Verification strategy
+
+- Continue on `metaphy-portfolio-dev-v2-x`; do not change the production branch or deploy previews without an explicit request.
+- Use isolated browser checks and small deterministic fixtures first. Avoid large local builds or stress runs on the user's 4 GB RAM PC.
+- Test every requested mode against each fallback branch, including simulated API absence and initialization failure.
+- Check representative widths around 320, 390, 640 and desktop; include Light, Dark, System, RTL Arabic and reduced motion.
+- Record actual startup time, asset bytes, texture bytes, frame-time distribution, memory observations where the browser exposes reliable metrics, and context-loss recovery. Distinguish observed data from targets.
+- No GitHub Actions workflow until the user authorizes final stabilization and the available quota/account is agreed.
+- A mode is not marked PASS until the documented test actually ran and its evidence is recorded.
+
+## 9. Open decisions before implementation
+
+1. Which actual website visual scene should be the first runtime consumer? The architecture must not introduce a graphics engine without a concrete scene.
+2. Should Medium remain WebGL2-first, or should the first Medium scene use Canvas 2D until a demonstrated GPU benefit exists?
+3. What visual assets and animation budget are approved for Low-Remix? Establish these from a real scene, not arbitrary benchmarks.
+4. What user-facing fallback notice wording should appear when High resolves to Medium or Standard?
+
+Until these decisions are confirmed by actual scene requirements, this document remains an architecture plan. It does not claim that WebGPU, WebGL2 or any renderer has been implemented or tested.

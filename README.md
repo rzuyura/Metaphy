@@ -88,3 +88,7 @@ The current development source adds keyboard-operable horizontal regions: ArrowL
 - At 320×800 the Preferences dialog fit within the viewport. Horizontal scrolling in the portfolio signal strip and status table responded to ArrowRight/Home.
 
 These are automated/source-injected tests, not a full WCAG conformance claim. Actual browser-level 200%/400% zoom, screen readers, forced-colors, manual review of axe incomplete checks and physical low-memory device testing remain open. Production was not changed and no Actions workflow was run.
+
+## Next phase — Rendering Runtime
+
+The Phase D plan is architecture-only at this point. It keeps Standard as the GPU-free baseline, makes Medium/WebGL2 and High/WebGPU optional with graceful fallback, and defines Low-Remix as a lightweight DOM/CSS/SVG/Canvas 2D path. No renderer has been implemented yet. See [`docs/phase-d-rendering-runtime-architecture-r1.md`](docs/phase-d-rendering-runtime-architecture-r1.md).
