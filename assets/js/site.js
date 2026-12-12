@@ -3,14 +3,25 @@
   const nav = document.querySelector('.nav');
 
   if (toggle && nav) {
-    toggle.addEventListener('click', () => {
-      const open = nav.classList.toggle('open');
+    const setNavigationOpen = open => {
+      nav.classList.toggle('open', open);
       toggle.setAttribute('aria-expanded', String(open));
+    };
+
+    toggle.addEventListener('click', () => {
+      setNavigationOpen(!nav.classList.contains('open'));
     });
+
     nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
-      nav.classList.remove('open');
-      toggle.setAttribute('aria-expanded', 'false');
+      setNavigationOpen(false);
     }));
+
+    document.addEventListener('keydown', event => {
+      if (event.key !== 'Escape' || !nav.classList.contains('open')) return;
+      event.preventDefault();
+      setNavigationOpen(false);
+      toggle.focus();
+    });
   }
 
   document.querySelectorAll('[data-year]').forEach(node => {
