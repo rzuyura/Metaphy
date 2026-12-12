@@ -189,7 +189,7 @@ A prototype can still have a compelling case study. The page should show what ex
 - Keep the site static-first. No mandatory WebGL, WebGPU, autoplay audio, microphone, or camera.
 - Do not introduce a large rendering framework merely for decorative motion.
 - Preserve System / Light / Dark, with System as the default.
-- Preserve the site's twelve-language experience: English, Simplified Chinese, Spanish, German, French, Arabic, Brazilian Portuguese, Japanese, Indonesian, Russian, Thai, and Vietnamese.
+- Use the latest requested nine-language set: English, Simplified Chinese, Spanish, German, French, Arabic, Brazilian Portuguese, Japanese, and Indonesian. The previous codebase had twelve locales; reconcile this during the localization pass without silently adding or removing language support.
 - Arabic must retain correct RTL layout.
 - Keep motion optional and respect reduced-motion preferences.
 - Do not replace the native cursor with an intrusive cursor follower.
@@ -200,7 +200,29 @@ A prototype can still have a compelling case study. The page should show what ex
 
 ---
 
-## 6. Work plan
+## 6. Implementation progress: D3A and D3B
+
+### D3A — Asset inventory
+
+The full inventory is in [phase-d3a-asset-inventory-r1.md](phase-d3a-asset-inventory-r1.md).
+
+- Three real MetaphyDungeon editor captures were inspected: wide, medium, and narrow.
+- The wide editor capture is approved for the D3B product-image prototype, labelled clearly as a development capture and not gameplay.
+- A verified browser gameplay capture for the current CP-010E RPG snapshot is not available. The RPG must not be illustrated with a fabricated battle screen.
+- The character sample sheet is not a confirmed unique Metaphy character key visual.
+- Third-party asset packs and reference artwork with unresolved provenance are excluded from public imagery.
+- The UCC preview artifact has a filename / embedded CP-version mismatch and needs a current capture before promotion.
+
+### D3B — First Field Atlas prototype
+
+A standalone static prototype is available at [preview/field-atlas.html](../preview/field-atlas.html). It uses the authentic MetaphyDungeon editor capture, project-specific editorial hierarchy, truthful project states, a System / Light / Dark control, reduced-motion-safe CSS, and a nine-language first-screen copy study (EN, zh-CN, ES, DE, FR, AR, PT-BR, JA, ID).
+
+A Cloudflare **preview** deployment was created for visual review:
+https://701b0370.metaphy.pages.dev/preview/field-atlas.html
+
+The preview deployment completed successfully. It is not the production deployment. No production branch merge, production promotion, or production deployment was performed for D3B.
+
+## 7. Work plan
 
 ### D3A — Asset inventory and content truth
 
@@ -235,7 +257,7 @@ Check:
 - First-screen hierarchy and clarity.
 - Navigation and keyboard access.
 - Light / Dark / System.
-- All twelve languages and Arabic RTL.
+- All nine requested languages (EN, zh-CN, es, de, fr, ar, pt-BR, ja, id) and correct Arabic RTL.
 - Reduced motion and no-autoplay behavior.
 - No horizontal overflow or broken project images.
 - No runtime errors.
@@ -246,7 +268,7 @@ Only after D3E should a static production release be considered.
 
 ---
 
-## 7. Acceptance criteria
+## 8. Acceptance criteria
 
 The redesign is not complete merely because the CSS is different.
 
@@ -256,11 +278,11 @@ The redesign is not complete merely because the CSS is different.
 - Visitors can understand the studio, game brand, and software-family boundaries without reading repeated explanations.
 - Each featured project can be understood from its case-study page without relying on placeholder copy.
 - The site remains usable without WebGL and without motion.
-- Light/Dark/System and all twelve languages remain functional.
+- Light/Dark/System and all nine requested languages remain functional.
 - The site is still lightweight enough for low-memory devices.
 - No production change occurs until a reviewable static build has been checked.
 
-## 8. Sources
+## 9. Sources
 
 1. Awwwards — Lustre award entry: https://www.awwwards.com/sites/lustre
 2. Locomotive — Pangram Pangram Foundry case study: https://locomotive.ca/en/work/pangram-pangram-foundry
