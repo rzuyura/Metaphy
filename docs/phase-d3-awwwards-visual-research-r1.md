@@ -247,8 +247,8 @@ The preview deployment completed successfully. It is not the production deployme
 | Project-detail translations | Confirmed | Terrain, layers, map workflow, and capture label switch in all nine |
 | Arabic direction | Confirmed | `document.documentElement.dir === "rtl"` |
 | Theme control | Confirmed | System default, Dark and Light modes; computed backgrounds changed |
-| Reduced-motion | Not fully tested | CSS preference rule exists; runtime behavior still needs a dedicated test |
-| Automated accessibility | Not completed | axe-core was unavailable in the isolated browser; do not claim an accessibility pass |
+| Reduced-motion | Checked | Browser emulation confirmed `prefers-reduced-motion: reduce`, root scroll behavior becomes `auto`, and CTA transition reduces to `0.00001s` |
+| Basic semantics and names | Checked | One H1; internal anchors resolve; image has descriptive alt text and loads; theme button has an accessible name; language select has a label; IDs are unique |\n| Automated accessibility | Not completed | axe-core was unavailable in the isolated browser; do not claim an accessibility pass |
 | Screen-reader / keyboard review | Not completed | Remains in the quality-review phase |
 
 ### Corrections made after visual inspection
