@@ -163,6 +163,7 @@ Key implementation commits:
 - The shared home, navigation-toggle and primary-navigation accessible names changed to German and Arabic; the studio-focus and game-profile accessible names were also verified. Arabic retained `dir="rtl"`.
 - The browser displayed the localized heading and CTA in German and Indonesian. The 12-language selector still contained no Hindi option.
 - No JavaScript page errors were recorded during this latest metadata/accessibility-label regression run.
+- A second route-matrix regression loaded all 12 public HTML routes from the same immutable source commit, opened Preferences, selected German, and compared the document title, meta description, Open Graph title/description and root locale/direction. All 12/12 routes passed: `lang="de"`, LTR direction, localized title equals Open Graph title, and localized meta description equals Open Graph description. No page errors were recorded.
 
 These browser checks used an isolated Chromium session and source fetched from immutable GitHub commits. They do not constitute QA on the user's 4 GB PC.
 
